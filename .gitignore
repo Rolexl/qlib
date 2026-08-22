@@ -4,6 +4,12 @@ __pycache__/
 data/courage_strict_v1/
 artifacts/courage_strict_v1/
 
+# Local governed research data and generated experiment outputs.
+/.work/
+/data/absolute_return_direct_v1/
+/data/cross_sectional_alpha_v*/
+/artifacts/cross_sectional_alpha_v*/
+
 *.pyc
 *.pyd
 *.so

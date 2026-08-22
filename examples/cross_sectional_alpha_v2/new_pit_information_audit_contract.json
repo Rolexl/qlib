@@ -1,0 +1,68 @@
+{
+  "schema_version": "cross_sectional_alpha_v2_new_pit_information_audit_contract_v1",
+  "experiment_id": "cross_sectional_alpha_v2",
+  "purpose": "NEW_PIT_INFORMATION_LOCAL_AVAILABILITY_AND_TIMING_AUDIT_ONLY",
+  "study_end_exclusive": "2026-04-01",
+  "segments": {
+    "train": "train_predictions.parquet",
+    "select_valid": "select_valid_predictions.parquet",
+    "february": "february_predictions.parquet",
+    "march": "march_predictions.parquet"
+  },
+  "inputs": {
+    "route_config": "examples/cross_sectional_alpha_v1/config.json",
+    "route_config_sha256": "9a35232c6c29a3fc30f821dfbf0658b0bc2e59f17eb2328acd3ca53288c32d63",
+    "provider_catalog": "data/absolute_return_direct_v1/qlib_provider/_courage_strict_v1_qlib_catalog.json",
+    "provider_catalog_sha256": "f82c5d5a3d6f71ba3ab510d179b685e7952e8dd28397b1f6150ce5bc15a0025a",
+    "minute_source_manifest": "data/absolute_return_direct_v1/source/minute_snapshot/_source_identity_manifest.json",
+    "minute_source_manifest_sha256": "87bd5d642496ec08cffaeedb8545cb50cca40d7e26f8acac680f752403fe6763",
+    "normalized_daily": "data/absolute_return_direct_v1/source/normalized_daily/normalized_daily.parquet",
+    "normalized_daily_sha256": "d366e224d5df729f40e51321a29fada995684747ccc04cf4a0a2627ad1ad4155",
+    "normalized_status": "data/absolute_return_direct_v1/source/normalized_status/effective_dated_status.parquet",
+    "normalized_status_sha256": "66abfa772c89341757dcf4bee17a12e62a03862c327ea86d279405f868e790d9",
+    "accepted_actions": "data/absolute_return_direct_v1/source/accepted_actions/accepted_effective_dated_corporate_actions.parquet",
+    "accepted_actions_sha256": "c1e29658f577ac5ec52eb9d9f9be327e6c121d23dd7ad8d7fffaf76639e279b4",
+    "upstream_factor_verification": "artifacts/cross_sectional_alpha_v2/run_v3/factor_neutralization_forensics/verification_manifest.json"
+  },
+  "candidate_families": [
+    "transaction_and_orderbook_flow",
+    "opening_auction_state",
+    "limit_halt_resume_state",
+    "general_announcement_events",
+    "accepted_corporate_action_events",
+    "external_index_etf_state"
+  ],
+  "opening_auction": {
+    "clock": "09:30:00",
+    "usable_from": "09:31:00_after_source_row_finalization",
+    "required_price_positive": true,
+    "informative_requires_positive_volume_and_amount": true,
+    "coverage_gate": 0.95,
+    "distribution_fields": [
+      "auction_gap_to_T_minus_1_close",
+      "auction_volume_over_T_minus_1_daily_volume",
+      "auction_amount_over_T_minus_1_market_cap"
+    ]
+  },
+  "status_timing": {
+    "same_session_intraday_requires_authorized_flag": true,
+    "otherwise_only_T_minus_1_state_is_admissible": true
+  },
+  "event_timing": {
+    "conservative_announcement_timestamp": true,
+    "same_announcement_day_intraday_use": false,
+    "lookback_calendar_days": 20
+  },
+  "decision_rule": {
+    "training_requires_genuinely_new_source": true,
+    "training_requires_full_PIT_timestamp_semantics": true,
+    "training_requires_population_coverage_at_least": 0.95,
+    "same_OHLCVA_reencoding_does_not_qualify_as_new_source": true,
+    "availability_pass_only_earns_univariate_probe_not_training": true
+  },
+  "training": false,
+  "checkpoint_selection_or_promotion": false,
+  "target_or_future_return_used": false,
+  "april_or_later_model_population": false,
+  "strategy_backtest_trading_remote_push": false
+}

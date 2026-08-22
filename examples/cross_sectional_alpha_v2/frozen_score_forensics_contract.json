@@ -1,0 +1,58 @@
+{
+  "schema_version": "cross_sectional_alpha_v2_frozen_score_forensics_contract_v1",
+  "experiment_id": "cross_sectional_alpha_v2",
+  "purpose": "FROZEN_SCORE_HEAD_AND_TAIL_ATTRIBUTION_ONLY",
+  "inputs": {
+    "config": "examples/cross_sectional_alpha_v2/config.json",
+    "config_sha256": "b58e2d14199532413bfeb9bd1c7370058b09ed13d03c2158fc24e7e9e2c383b3",
+    "training_manifest": "artifacts/cross_sectional_alpha_v2/run_v3/training_120m/manifest.json",
+    "training_manifest_sha256": "e3f4b90cd7513e57384597d06df8b80606aa451025e0f11e0a93d0782eeebe19",
+    "verification_manifest": "artifacts/cross_sectional_alpha_v2/run_v3/training_120m/verification_manifest.json",
+    "verification_manifest_sha256": "9c4f31baea5171bdef717d9adc7b32ac9bd3344c177a6b354f4f9bb8bd90605a",
+    "prediction_sha256": {
+      "select_valid": "db0c77cf99eaac96e8b5a93e5cc27b48009b99442c8a185ab9690c1d733074ed",
+      "february": "bbeb763bbafb11fc25ea8dc054c71c670d3d7d1fefe38d50b398a883fc74a765",
+      "march": "fea829e627b6b13a042001a923652f56a56a646a47434b56c117e3d760d667df"
+    }
+  },
+  "segments": ["select_valid", "february", "march"],
+  "scores": {
+    "final_score": "prediction",
+    "industry_head": "industry_prediction",
+    "residual_head": "residual_prediction",
+    "industry_neutralized_final": "prediction_minus_same_signal_active_industry_median_prediction_with_sparse_unknown_fallback_to_prediction"
+  },
+  "active_industry_minimum_members": 5,
+  "primary_target": "pool_relative_120m_return",
+  "within_industry_target": "stock_residual_120m_return",
+  "diagnostics": [
+    "daily_rank_ic_and_5day_block_confidence_bounds",
+    "top10_and_top20_minus_middle_with_5day_block_confidence_bounds",
+    "decile_monotonicity",
+    "actual_top10_overlap_precision_and_lift",
+    "top10_overlap_with_final_score",
+    "within_industry_rank_and_tail",
+    "top10_industry_hhi_and_max_share",
+    "top10_market_cap_and_turnover_quintile_exposure"
+  ],
+  "bootstrap": {
+    "block_length_sessions": 5,
+    "replicates": 5000,
+    "lower_quantile": 0.05,
+    "seed": 20260822
+  },
+  "v3_training_qualification": {
+    "eligible_scores": ["residual_head", "industry_neutralized_final"],
+    "all_three_segments_daily_rank_ic_block_lower_positive": true,
+    "all_three_segments_top10_minus_middle_positive": true,
+    "all_three_segments_top20_minus_middle_positive": true,
+    "all_three_segments_top10_block_lower_positive": true,
+    "all_three_segments_top20_block_lower_positive": true,
+    "failure_decision": "NO_V3_TRAINING_EARNED_COMMON_TAIL_UNDERLEARNING"
+  },
+  "post_hoc_research_only": true,
+  "checkpoint_selection_or_promotion": false,
+  "training": false,
+  "april_or_later_read": false,
+  "multi_horizon_refit_strategy_backtest_trading_push": false
+}

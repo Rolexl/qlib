@@ -1,0 +1,131 @@
+{
+  "schema_version": "cross_sectional_alpha_v2_config_v3",
+  "experiment_id": "cross_sectional_alpha_v2",
+  "purpose": "HIERARCHICAL_INDUSTRY_COMPONENT_PLUS_STOCK_RESIDUAL_RANKING",
+  "immutable_v1_inputs": {
+    "v1_config": "examples/cross_sectional_alpha_v1/config.json",
+    "v1_config_sha256": "9a35232c6c29a3fc30f821dfbf0658b0bc2e59f17eb2328acd3ca53288c32d63",
+    "v1_overlay": "data/cross_sectional_alpha_v1/overlay_v2/manifest.json",
+    "v1_overlay_sha256": "b4255cf97df1169b97bfe6afd27928668db420d10c296dfe345f847c6348eced",
+    "v1_forensics": "artifacts/cross_sectional_alpha_v1/run_v1/postterminal_forensics/manifest.json",
+    "v1_forensics_sha256": "454409f9b608b464eeb2e2fc12be0ad7b7f5cf22117a751e48c5f370e9d4cebc",
+    "v1_train_scalers": "artifacts/cross_sectional_alpha_v1/run_v1/preparation/train_scalers.json",
+    "v1_train_scalers_sha256": "ac8442de45d5ae03ff0bdfe8b122410e561185d6e080b1edd32a5bde8e0ededb",
+    "scaler_reuse_basis": "exact_same_train_reference_and_deterministic_feature_transform"
+  },
+  "roots": {
+    "project_root": "/data1/lxl/workspace/datasets/.tmp/qlib",
+    "v2_overlay_root": "data/cross_sectional_alpha_v2/overlay_v3",
+    "artifact_root": "artifacts/cross_sectional_alpha_v2/run_v3",
+    "documentation_root": "docs/cross_sectional_alpha_v2"
+  },
+  "population": {
+    "identity": "same_as_v1_strict_T_minus_1_60_session_mean_turnover_inclusive_5_15",
+    "minimum_industry_members_for_active_component": 5,
+    "sparse_or_unknown_industry_fallback": "industry_component_zero_and_stock_residual_equals_pool_relative_return",
+    "preserve_exact_v1_sample_population": true,
+    "off_pool_history_remains_lookback_eligible": true
+  },
+  "time_protocol": {
+    "train": ["2025-07-01", "2026-01-05"],
+    "select_valid": ["2026-01-05", "2026-02-02"],
+    "temporal_transfer": {
+      "february": ["2026-02-02", "2026-03-02"],
+      "march": ["2026-03-02", "2026-04-01"]
+    },
+    "signal_stride": 5,
+    "checkpoint_selected_only_on_select_valid": true,
+    "same_frozen_checkpoint_for_transfer": true,
+    "april_or_later_read": false
+  },
+  "target": {
+    "horizon": 120,
+    "industry_component": "same_signal_same_industry_future_return_median_minus_pool_future_return_median",
+    "stock_residual": "stock_future_return_minus_same_signal_same_industry_future_return_median",
+    "final_pool_relative": "industry_component_plus_stock_residual",
+    "component_identity_must_sum_exactly": true,
+    "target_scalers_fit_from_v2_train_only": true,
+    "target_clipping": false
+  },
+  "features": {
+    "identity": "exact_v1_dynamic12_slow5_and_industry_embedding",
+    "feature_additions": [],
+    "new_external_information": false,
+    "scalers_fit_from_v2_train_only": true
+  },
+  "model": {
+    "lookback": 480,
+    "patch_length": 30,
+    "patch_stride": 15,
+    "d_model": 64,
+    "encoder_layers": 2,
+    "attention_heads": 4,
+    "dropout": 0.1,
+    "outputs": ["industry_component", "stock_residual"],
+    "final_score": "sum_of_two_outputs"
+  },
+  "loss": {
+    "final_pool_relative_huber_weight": 1.0,
+    "industry_component_huber_weight": 0.5,
+    "stock_residual_huber_weight": 0.5,
+    "within_signal_pairwise_logistic_weight": 0.2,
+    "pair_minimum_rank_distance": 0.4,
+    "pairwise_temperature": 1.0,
+    "huber_delta": 1.0
+  },
+  "training": {
+    "seed": 20260822,
+    "world_size": 8,
+    "batch_size_per_rank": 128,
+    "workers_per_rank": 8,
+    "precision": "BF16",
+    "epochs": 1,
+    "peak_learning_rate": 0.0001,
+    "warmup_fraction": 0.05,
+    "schedule": "linear_warmup_then_cosine_to_zero",
+    "weight_decay": 0.01,
+    "gradient_clip_norm": 1.0,
+    "validation_interval_steps": 250,
+    "full_fixed_valid_each_interval": true,
+    "validation_pairwise_population": "4096_deterministic_pairs_per_full_valid_signal_time",
+    "validation_pairwise_pairs_per_signal": 4096,
+    "validation_pairwise_seed": 20260822,
+    "sample_order": "shuffle_time_cells_then_stocks_inside_cell",
+    "selection": "maximum_daily_rank_ic_among_checkpoints_with_positive_top20_minus_middle_else_maximum_daily_rank_ic",
+    "save_best_and_latest_recovery_checkpoint": true
+  },
+  "continuation_gate": {
+    "all_three_development_segments_daily_rank_ic_block_lower_positive": true,
+    "all_three_development_segments_top20_minus_middle_positive": true,
+    "all_three_development_segments_top10_minus_middle_positive": true,
+    "all_three_development_segments_within_industry_rank_ic_block_lower_positive": true,
+    "at_least_two_of_three_segments_beat_v1_ridge_rank_ic": true,
+    "mean_rank_ic_increment_over_v1_ridge_minimum": 0.002,
+    "top10_absolute_return_is_diagnostic_not_gate": true,
+    "failure_action": "STOP_V2_NO_MULTI_HORIZON_NO_APRIL"
+  },
+  "diagnostics": {
+    "reuse_v1_label_recomputation_only_after_exact_label_identity_audit": true,
+    "new_component_sum_and_industry_center_recomputation": true,
+    "new_small_sample_overfit": true,
+    "new_shuffled_label_null": false,
+    "shuffled_label_reuse_requires_same_inputs_backbone_and_final_label": true,
+    "all_v1_baselines_and_grouped_metrics": true,
+    "mandatory_training_artifacts": [
+      "loss_curve.json",
+      "TRAIN_VALID_LOSS_CURVE.png",
+      "PER_HEAD_TRAIN_VALID_LOSS_CURVES.png",
+      "BEST_CHECKPOINT_GROUPED_METRICS.csv"
+    ]
+  },
+  "authority": {
+    "pre_april_read": true,
+    "overlay_materialization": true,
+    "baseline_and_runtime": true,
+    "single_120m_training": true,
+    "february_march_transfer": true,
+    "multi_horizon": false,
+    "april_or_later_read": false,
+    "refit_strategy_backtest_trading_push": false
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "schema_version": "cross_sectional_alpha_v1_baseline_contract_v1",
+  "experiment_id": "cross_sectional_alpha_v1",
+  "config": "examples/cross_sectional_alpha_v1/config.json",
+  "config_sha256": "9a35232c6c29a3fc30f821dfbf0658b0bc2e59f17eb2328acd3ca53288c32d63",
+  "preparation_manifest": "artifacts/cross_sectional_alpha_v1/run_v1/preparation/manifest.json",
+  "preparation_manifest_sha256": "a80aba6421cc4dc74f00571c1ed8e2a1fb6583f53fae346170dc0fcbe68f2e50",
+  "train_scalers": "artifacts/cross_sectional_alpha_v1/run_v1/preparation/train_scalers.json",
+  "train_scalers_sha256": "ac8442de45d5ae03ff0bdfe8b122410e561185d6e080b1edd32a5bde8e0ededb",
+  "horizon": 120,
+  "ridge": {
+    "alpha_on_average_gram_candidates": [0.001, 0.01, 0.1, 1.0],
+    "selection_population": "select_valid",
+    "selection_metric": "daily_equal_signal_cross_sectional_rank_ic",
+    "tie_break": "smaller_alpha",
+    "design": "scaled_endpoint_values_plus_usable_masks_plus_effective_industry_one_hot_plus_intercept"
+  },
+  "estimators": [
+    "zero_prediction",
+    "train_mean",
+    "train_median",
+    "stock_ret_5_momentum",
+    "stock_ret_5_reversal",
+    "streaming_Ridge"
+  ],
+  "bootstrap": {
+    "unit": "official_session",
+    "block_length_sessions": 5,
+    "replicates": 5000,
+    "seed": 20260822,
+    "one_sided_confidence": 0.95
+  },
+  "authority": {
+    "read_before_exclusive": "2026-04-01",
+    "baseline_fit": true,
+    "prediction_write": true,
+    "patchtst_training": false,
+    "april_or_later_read": false,
+    "refit": false,
+    "strategy": false,
+    "backtest": false,
+    "trading": false,
+    "remote_push": false
+  }
+}
