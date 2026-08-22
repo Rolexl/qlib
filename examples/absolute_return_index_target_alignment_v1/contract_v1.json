@@ -1,0 +1,32 @@
+{
+  "schema_version": "absolute_return_index_target_alignment_contract_v1",
+  "experiment_id": "absolute_return_index_target_alignment_v1",
+  "purpose": "diagnose whether realized future broad-index returns can represent the PIT-pool market-common target",
+  "deployable_prediction": false,
+  "target": "equal_weight_mean_of_valid_absolute_return_in_signal_time_pit_pool",
+  "index_return_proxy": "future_close_at_stock_label_entry_plus_H_official_slots_over_entry_close_minus_one",
+  "index_codes": ["000001.SH", "399001.SZ", "000300.SH", "000905.SH", "000852.SH"],
+  "horizons_minutes": [5, 15, 30, 60, 120, 240, 480],
+  "fit": "train_only_ols_with_intercept_over_same_horizon_five_realized_index_returns",
+  "origin": {
+    "train": ["2025-07-01", "2026-01-05"],
+    "valid": ["2026-01-05", "2026-02-02"]
+  },
+  "focus_horizons": [240, 480],
+  "alignment_gate": {
+    "minimum_valid_pearson_each": 0.70,
+    "minimum_rmse_skill_vs_best_no_information_each": 0.20,
+    "all_focus_horizons_must_pass": true
+  },
+  "conditional_next": "time_safe_240_480_return_plus_probability_calibration_experiment",
+  "april_read": false,
+  "may_read": false,
+  "june_read": false,
+  "model_training": false,
+  "stock_residual_training": false,
+  "refit": false,
+  "strategy": false,
+  "backtest": false,
+  "trading": false,
+  "remote_push": false
+}

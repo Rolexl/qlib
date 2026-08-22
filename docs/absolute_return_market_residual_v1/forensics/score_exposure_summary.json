@@ -1,0 +1,2338 @@
+{
+  "april_scope": "FROZEN_MORNING_REPLAY_POPULATION_ONLY_NOT_AFTERNOON",
+  "checkpoint_sha256": "fbcfef0286a7bceeadd1af8994a7cc85dfea49f0fa1b4ffab3a45eb43a28fed7",
+  "current_turnover": "UNAVAILABLE; PIT_T_MINUS_1_60D_MEAN_USED",
+  "decile_direction": "D10_HIGHEST_SCORE_D1_LOWEST_SCORE",
+  "diagnosis_evidence": {
+    "material_exposure_rows": 79,
+    "sector_neutral_recovers_both_240_480": false,
+    "shifted_exposure_rows": 25,
+    "stable_exposure_payoff_flip_rows": 29,
+    "trim_1pct_recovers_both_240_480": false
+  },
+  "formal_v2_outcome_unchanged": "TWO_LAYER_REPLAY_FAIL",
+  "frozen_hashes_before_after_equal": true,
+  "june_read": false,
+  "market_prediction_cross_section": "UNIDENTIFIABLE_SAME_TIMESTAMP_CONSTANT",
+  "may_read": false,
+  "periods": {
+    "april": {
+      "d1_extreme_tail_audit": {
+        "120": {
+          "daily_target_mean": {
+            "2026-04-01": 0.00021084882739697848,
+            "2026-04-02": 0.0024636720848872458,
+            "2026-04-03": 0.0007610027170232411,
+            "2026-04-07": -0.000574894087712628,
+            "2026-04-08": 0.005965305934792898,
+            "2026-04-09": 0.0021402282348111945,
+            "2026-04-10": 0.0022713731007284617,
+            "2026-04-13": 0.004242492229117266,
+            "2026-04-14": 0.00012775087904347147,
+            "2026-04-15": -0.0005234535274542474,
+            "2026-04-16": -0.0006343297017475847,
+            "2026-04-17": 0.00030407589357931536,
+            "2026-04-20": -0.0012608058318385328,
+            "2026-04-21": 0.0008572699975208902,
+            "2026-04-22": 0.0015824445503841774,
+            "2026-04-23": -0.001130274352717765,
+            "2026-04-24": -8.659701267899282e-05,
+            "2026-04-27": -0.002698481263857994,
+            "2026-04-28": 0.002795933506652998,
+            "2026-04-29": 0.006866102800402631,
+            "2026-04-30": -0.00046790860973481516
+          },
+          "feature_summary": {
+            "past_stock_return_240": {
+              "finite_rows": 45766,
+              "mean": 0.016025817021727562,
+              "median": 0.01358947902917862
+            },
+            "past_stock_return_480": {
+              "finite_rows": 42737,
+              "mean": 0.021259890869259834,
+              "median": 0.01813761703670025
+            },
+            "slow_market_cap_log": {
+              "finite_rows": 54914,
+              "mean": 13.831281661987305,
+              "median": 13.702033042907715
+            },
+            "slow_turnover_mean_60": {
+              "finite_rows": 54914,
+              "mean": 8.714449882507324,
+              "median": 8.05883502960205
+            },
+            "stock_realized_vol_240": {
+              "finite_rows": 45766,
+              "mean": 0.002541070803999901,
+              "median": 0.0024132051039487123
+            }
+          },
+          "industry_count": 140,
+          "industry_hhi": 0.025991690833879522,
+          "largest_realized_winners": [
+            {
+              "datetime": "2026-04-02 10:13:00",
+              "industry": 141,
+              "instrument": "SH600726",
+              "score": -0.006601491392586922,
+              "target": 0.15183420479297638
+            },
+            {
+              "datetime": "2026-04-02 10:08:00",
+              "industry": 141,
+              "instrument": "SH600726",
+              "score": -0.004040222761602763,
+              "target": 0.14864543080329895
+            },
+            {
+              "datetime": "2026-04-30 09:58:00",
+              "industry": 141,
+              "instrument": "SZ000539",
+              "score": -0.007228740853236104,
+              "target": 0.14763063192367554
+            },
+            {
+              "datetime": "2026-04-02 10:18:00",
+              "industry": 141,
+              "instrument": "SH600726",
+              "score": -0.0030601454793384164,
+              "target": 0.14349497854709625
+            },
+            {
+              "datetime": "2026-04-13 10:38:00",
+              "industry": 11,
+              "instrument": "SZ002263",
+              "score": -0.005242450894513695,
+              "target": 0.14252877235412598
+            },
+            {
+              "datetime": "2026-04-13 10:43:00",
+              "industry": 147,
+              "instrument": "SH600340",
+              "score": -0.007803719525497854,
+              "target": 0.13658297061920166
+            },
+            {
+              "datetime": "2026-04-02 10:03:00",
+              "industry": 141,
+              "instrument": "SH600726",
+              "score": -0.0030732131764352744,
+              "target": 0.1358669549226761
+            },
+            {
+              "datetime": "2026-04-13 10:48:00",
+              "industry": 11,
+              "instrument": "SZ002263",
+              "score": -0.009032083052602502,
+              "target": 0.1357245147228241
+            },
+            {
+              "datetime": "2026-04-10 11:03:00",
+              "industry": 31,
+              "instrument": "SZ002730",
+              "score": -0.006784439151942934,
+              "target": 0.13249370455741882
+            },
+            {
+              "datetime": "2026-04-22 09:53:00",
+              "industry": 113,
+              "instrument": "SH600488",
+              "score": -0.003151619359016422,
+              "target": 0.12908382713794708
+            },
+            {
+              "datetime": "2026-04-13 10:53:00",
+              "industry": 147,
+              "instrument": "SH600340",
+              "score": -0.004471456765799076,
+              "target": 0.12759995460510254
+            },
+            {
+              "datetime": "2026-04-02 09:58:00",
+              "industry": 141,
+              "instrument": "SH600726",
+              "score": -0.007071928488073809,
+              "target": 0.12587402760982513
+            },
+            {
+              "datetime": "2026-04-13 10:53:00",
+              "industry": 11,
+              "instrument": "SZ002263",
+              "score": -0.0056606172016131495,
+              "target": 0.12565894424915314
+            },
+            {
+              "datetime": "2026-04-13 11:03:00",
+              "industry": 147,
+              "instrument": "SH600340",
+              "score": -0.005451534048063422,
+              "target": 0.12471836805343628
+            },
+            {
+              "datetime": "2026-04-10 09:33:00",
+              "industry": 113,
+              "instrument": "SH603538",
+              "score": -0.020583927286224935,
+              "target": 0.12465313822031021
+            },
+            {
+              "datetime": "2026-04-13 10:58:00",
+              "industry": 147,
+              "instrument": "SH600340",
+              "score": -0.007542365583560695,
+              "target": 0.12261541187763214
+            },
+            {
+              "datetime": "2026-04-14 09:43:00",
+              "industry": 116,
+              "instrument": "SZ000078",
+              "score": -0.006706032969361786,
+              "target": 0.1223473995923996
+            },
+            {
+              "datetime": "2026-04-29 09:58:00",
+              "industry": 27,
+              "instrument": "SH600103",
+              "score": -0.0053731278654822745,
+              "target": 0.12203443050384521
+            },
+            {
+              "datetime": "2026-04-13 10:43:00",
+              "industry": 11,
+              "instrument": "SZ002263",
+              "score": -0.006862845334524081,
+              "target": 0.12187274545431137
+            },
+            {
+              "datetime": "2026-04-02 10:28:00",
+              "industry": 141,
+              "instrument": "SH600726",
+              "score": -0.00809120886162873,
+              "target": 0.12077894806861877
+            }
+          ],
+          "sample_count": 54914,
+          "score_mean": -0.006200428933847388,
+          "score_std": 0.003350719799165255,
+          "target_mean": 0.0011323402816341432,
+          "target_median": -0.0008418347570113838,
+          "unique_stock_count": 1172
+        },
+        "240": {
+          "daily_target_mean": {
+            "2026-04-01": -0.0011009945812098323,
+            "2026-04-02": 0.005755254276661223,
+            "2026-04-03": 0.019935699552781152,
+            "2026-04-07": 0.011735580714761917,
+            "2026-04-08": 0.018720312726454948,
+            "2026-04-09": 0.005219717765000937,
+            "2026-04-10": 0.007807154555428917,
+            "2026-04-13": 0.008531246799975634,
+            "2026-04-14": -0.001067179925766508,
+            "2026-04-15": 0.002933082673541862,
+            "2026-04-16": 0.0016280260475251154,
+            "2026-04-17": 0.001270001459035187,
+            "2026-04-20": 0.0001872043866497315,
+            "2026-04-21": -0.00028015872883103396,
+            "2026-04-22": 0.002616417132560927,
+            "2026-04-23": 0.006513979915421945,
+            "2026-04-24": 0.002752583388802398,
+            "2026-04-27": -0.004407191562643904,
+            "2026-04-28": 0.013373375085713412,
+            "2026-04-29": 0.01107080608386106,
+            "2026-04-30": 0.004585645682975895
+          },
+          "feature_summary": {
+            "past_stock_return_240": {
+              "finite_rows": 45570,
+              "mean": 0.014804993756115437,
+              "median": 0.012369045987725258
+            },
+            "past_stock_return_480": {
+              "finite_rows": 41775,
+              "mean": 0.021834028884768486,
+              "median": 0.01822100393474102
+            },
+            "slow_market_cap_log": {
+              "finite_rows": 57256,
+              "mean": 13.850723266601562,
+              "median": 13.720670700073242
+            },
+            "slow_turnover_mean_60": {
+              "finite_rows": 57256,
+              "mean": 8.99225902557373,
+              "median": 8.436639785766602
+            },
+            "stock_realized_vol_240": {
+              "finite_rows": 45570,
+              "mean": 0.0026396987959742546,
+              "median": 0.0025148456916213036
+            }
+          },
+          "industry_count": 137,
+          "industry_hhi": 0.02599358652488109,
+          "largest_realized_winners": [
+            {
+              "datetime": "2026-04-08 09:33:00",
+              "industry": 135,
+              "instrument": "SH600184",
+              "score": -0.008676425670273602,
+              "target": 0.24727696180343628
+            },
+            {
+              "datetime": "2026-04-13 09:33:00",
+              "industry": 53,
+              "instrument": "SH600654",
+              "score": -0.01740605413215235,
+              "target": 0.22762393951416016
+            },
+            {
+              "datetime": "2026-04-22 09:38:00",
+              "industry": 145,
+              "instrument": "SH600683",
+              "score": -0.012918861932121217,
+              "target": 0.22241507470607758
+            },
+            {
+              "datetime": "2026-04-28 09:58:00",
+              "industry": 141,
+              "instrument": "SH600032",
+              "score": -0.015121665375772864,
+              "target": 0.21741953492164612
+            },
+            {
+              "datetime": "2026-04-28 10:03:00",
+              "industry": 141,
+              "instrument": "SH600032",
+              "score": -0.015855933190323412,
+              "target": 0.21525990962982178
+            },
+            {
+              "datetime": "2026-04-16 11:23:00",
+              "industry": 31,
+              "instrument": "SZ002580",
+              "score": -0.018221907259430736,
+              "target": 0.2149803340435028
+            },
+            {
+              "datetime": "2026-04-16 10:48:00",
+              "industry": 31,
+              "instrument": "SZ002580",
+              "score": -0.016427030379418284,
+              "target": 0.21382947266101837
+            },
+            {
+              "datetime": "2026-04-16 10:58:00",
+              "industry": 31,
+              "instrument": "SZ002580",
+              "score": -0.0166717863176018,
+              "target": 0.21277888119220734
+            },
+            {
+              "datetime": "2026-04-28 10:08:00",
+              "industry": 141,
+              "instrument": "SH600032",
+              "score": -0.013816300372127444,
+              "target": 0.20998172461986542
+            },
+            {
+              "datetime": "2026-04-16 11:18:00",
+              "industry": 31,
+              "instrument": "SZ002580",
+              "score": -0.01601910381577909,
+              "target": 0.209713876247406
+            },
+            {
+              "datetime": "2026-04-30 09:33:00",
+              "industry": 141,
+              "instrument": "SH600770",
+              "score": -0.013000447244849056,
+              "target": 0.20939761400222778
+            },
+            {
+              "datetime": "2026-04-16 09:38:00",
+              "industry": 140,
+              "instrument": "SZ000889",
+              "score": -0.03103080135770142,
+              "target": 0.20935478806495667
+            },
+            {
+              "datetime": "2026-04-16 11:03:00",
+              "industry": 31,
+              "instrument": "SZ002580",
+              "score": -0.015529591939412057,
+              "target": 0.2093001902103424
+            },
+            {
+              "datetime": "2026-04-16 10:33:00",
+              "industry": 31,
+              "instrument": "SZ002580",
+              "score": -0.014224226935766637,
+              "target": 0.20705854892730713
+            },
+            {
+              "datetime": "2026-04-28 10:13:00",
+              "industry": 141,
+              "instrument": "SH600032",
+              "score": -0.013897885684855282,
+              "target": 0.2068367898464203
+            },
+            {
+              "datetime": "2026-04-16 10:53:00",
+              "industry": 31,
+              "instrument": "SZ002580",
+              "score": -0.020261540077626705,
+              "target": 0.20539216697216034
+            },
+            {
+              "datetime": "2026-04-28 09:38:00",
+              "industry": 141,
+              "instrument": "SH600032",
+              "score": -0.015529591939412057,
+              "target": 0.20508259534835815
+            },
+            {
+              "datetime": "2026-04-28 09:43:00",
+              "industry": 141,
+              "instrument": "SH600032",
+              "score": -0.014795324124861509,
+              "target": 0.2032126486301422
+            },
+            {
+              "datetime": "2026-04-30 09:43:00",
+              "industry": 141,
+              "instrument": "SH601778",
+              "score": -0.011858252866659313,
+              "target": 0.20219574868679047
+            },
+            {
+              "datetime": "2026-04-02 10:13:00",
+              "industry": 141,
+              "instrument": "SH600726",
+              "score": -0.01805873663397506,
+              "target": 0.20215295255184174
+            }
+          ],
+          "sample_count": 57256,
+          "score_mean": -0.00982561017962428,
+          "score_std": 0.005349116094133242,
+          "target_mean": 0.005705551715407957,
+          "target_median": 0.002167278667911887,
+          "unique_stock_count": 1041
+        },
+        "480": {
+          "daily_target_mean": {
+            "2026-04-01": 0.0015572586145659302,
+            "2026-04-02": 0.028254257079884135,
+            "2026-04-03": 0.03638316873573396,
+            "2026-04-07": 0.03536216200947051,
+            "2026-04-08": 0.039488575700734246,
+            "2026-04-09": 0.017417556568029954,
+            "2026-04-10": 0.013881507765360599,
+            "2026-04-13": 0.012567901255582646,
+            "2026-04-14": 0.006263403956276866,
+            "2026-04-15": 0.009317084829125032,
+            "2026-04-16": 0.00968997750845084,
+            "2026-04-17": 0.008371651588964817,
+            "2026-04-20": 0.004545914298532722,
+            "2026-04-21": 0.008521626889205783,
+            "2026-04-22": 0.00938041632488654,
+            "2026-04-23": 0.013365737944724421,
+            "2026-04-24": 0.010875178144306118,
+            "2026-04-27": 0.012539989564493386,
+            "2026-04-28": 0.02940142238529701,
+            "2026-04-29": 0.017748904650594175,
+            "2026-04-30": 0.008797523446217986
+          },
+          "feature_summary": {
+            "past_stock_return_240": {
+              "finite_rows": 45170,
+              "mean": 0.01366457436233759,
+              "median": 0.010908067226409912
+            },
+            "past_stock_return_480": {
+              "finite_rows": 41465,
+              "mean": 0.021455232053995132,
+              "median": 0.017572933807969093
+            },
+            "slow_market_cap_log": {
+              "finite_rows": 57147,
+              "mean": 13.822853088378906,
+              "median": 13.701923370361328
+            },
+            "slow_turnover_mean_60": {
+              "finite_rows": 57147,
+              "mean": 9.070635795593262,
+              "median": 8.573341369628906
+            },
+            "stock_realized_vol_240": {
+              "finite_rows": 45170,
+              "mean": 0.0026642088778316975,
+              "median": 0.0025446233339607716
+            }
+          },
+          "industry_count": 137,
+          "industry_hhi": 0.025068441339688653,
+          "largest_realized_winners": [
+            {
+              "datetime": "2026-04-16 09:38:00",
+              "industry": 31,
+              "instrument": "SZ002580",
+              "score": -0.030457122022198746,
+              "target": 0.3534782826900482
+            },
+            {
+              "datetime": "2026-04-02 09:38:00",
+              "industry": 141,
+              "instrument": "SH600310",
+              "score": -0.04019456655078102,
+              "target": 0.34940341114997864
+            },
+            {
+              "datetime": "2026-04-30 09:43:00",
+              "industry": 141,
+              "instrument": "SH600770",
+              "score": -0.034019601727777626,
+              "target": 0.33642423152923584
+            },
+            {
+              "datetime": "2026-04-16 09:33:00",
+              "industry": 31,
+              "instrument": "SZ002580",
+              "score": -0.02618214637550409,
+              "target": 0.32764583826065063
+            },
+            {
+              "datetime": "2026-04-29 09:43:00",
+              "industry": 74,
+              "instrument": "SZ001234",
+              "score": -0.03354460443370044,
+              "target": 0.32267269492149353
+            },
+            {
+              "datetime": "2026-04-07 09:43:00",
+              "industry": 43,
+              "instrument": "SZ000008",
+              "score": -0.012288475523746456,
+              "target": 0.3171723484992981
+            },
+            {
+              "datetime": "2026-04-22 09:33:00",
+              "industry": 145,
+              "instrument": "SH600683",
+              "score": -0.011635354244390328,
+              "target": 0.3105429410934448
+            },
+            {
+              "datetime": "2026-04-29 09:38:00",
+              "industry": 74,
+              "instrument": "SZ001234",
+              "score": -0.030457122022198746,
+              "target": 0.3103456199169159
+            },
+            {
+              "datetime": "2026-04-22 09:38:00",
+              "industry": 126,
+              "instrument": "SZ002990",
+              "score": -0.01038848634743772,
+              "target": 0.3032815456390381
+            },
+            {
+              "datetime": "2026-04-09 09:48:00",
+              "industry": 114,
+              "instrument": "SZ002038",
+              "score": -0.021788421405290137,
+              "target": 0.3000856935977936
+            },
+            {
+              "datetime": "2026-04-09 09:53:00",
+              "industry": 114,
+              "instrument": "SZ002038",
+              "score": -0.026300895699023386,
+              "target": 0.2979741096496582
+            },
+            {
+              "datetime": "2026-04-02 09:58:00",
+              "industry": 141,
+              "instrument": "SH600310",
+              "score": -0.043282048962282715,
+              "target": 0.2959480285644531
+            },
+            {
+              "datetime": "2026-04-02 09:53:00",
+              "industry": 141,
+              "instrument": "SH600310",
+              "score": -0.0437570462563599,
+              "target": 0.2920995354652405
+            },
+            {
+              "datetime": "2026-04-02 09:48:00",
+              "industry": 114,
+              "instrument": "SZ002082",
+              "score": -0.020363429523058585,
+              "target": 0.2917756736278534
+            },
+            {
+              "datetime": "2026-04-09 09:38:00",
+              "industry": 114,
+              "instrument": "SZ002038",
+              "score": -0.0198884322289814,
+              "target": 0.29135754704475403
+            },
+            {
+              "datetime": "2026-04-22 11:23:00",
+              "industry": 126,
+              "instrument": "SZ002990",
+              "score": -0.012644723494304344,
+              "target": 0.2899796962738037
+            },
+            {
+              "datetime": "2026-04-02 10:43:00",
+              "industry": 9,
+              "instrument": "SH600844",
+              "score": -0.0437570462563599,
+              "target": 0.28808149695396423
+            },
+            {
+              "datetime": "2026-04-02 09:43:00",
+              "industry": 141,
+              "instrument": "SH600310",
+              "score": -0.03591959090408636,
+              "target": 0.28581276535987854
+            },
+            {
+              "datetime": "2026-04-30 09:33:00",
+              "industry": 142,
+              "instrument": "SZ000593",
+              "score": -0.028675882169409306,
+              "target": 0.2852114737033844
+            },
+            {
+              "datetime": "2026-04-09 09:43:00",
+              "industry": 114,
+              "instrument": "SZ002038",
+              "score": -0.024875903816791833,
+              "target": 0.2845064103603363
+            }
+          ],
+          "sample_count": 57147,
+          "score_mean": -0.015055383905559399,
+          "score_std": 0.007470356558978634,
+          "target_mean": 0.016110201191841308,
+          "target_median": 0.008030074648559093,
+          "unique_stock_count": 972
+        }
+      },
+      "extraction": {
+        "all_feature_operands_at_or_before_signal": true,
+        "current_turnover": "UNAVAILABLE; PIT_T_MINUS_1_60D_MEAN_USED",
+        "explicit_factor_coverage": {
+          "past_stock_minus_market_return_120": 1096526,
+          "past_stock_minus_market_return_1200": 788430,
+          "past_stock_minus_market_return_15": 981289,
+          "past_stock_minus_market_return_240": 1058893,
+          "past_stock_minus_market_return_30": 983999,
+          "past_stock_minus_market_return_480": 985569,
+          "past_stock_minus_market_return_5": 1068195,
+          "past_stock_minus_market_return_60": 1112438,
+          "past_stock_minus_sector_return_120": 557502,
+          "past_stock_minus_sector_return_1200": 517541,
+          "past_stock_minus_sector_return_15": 493418,
+          "past_stock_minus_sector_return_240": 555916,
+          "past_stock_minus_sector_return_30": 435111,
+          "past_stock_minus_sector_return_480": 543786,
+          "past_stock_minus_sector_return_5": 547798,
+          "past_stock_minus_sector_return_60": 562614,
+          "past_stock_return_120": 1123031,
+          "past_stock_return_1200": 1038433,
+          "past_stock_return_15": 981289,
+          "past_stock_return_240": 1111699,
+          "past_stock_return_30": 991294,
+          "past_stock_return_480": 1088944,
+          "past_stock_return_5": 1072241,
+          "past_stock_return_60": 1125750,
+          "rolling_beta_market_240": 1058557,
+          "rolling_beta_market_60": 1112147,
+          "stock_realized_vol_1200": 1038433,
+          "stock_realized_vol_20": 1041925,
+          "stock_realized_vol_240": 1111699,
+          "stock_realized_vol_60": 1125750
+        },
+        "features": 225,
+        "industry_known_rows": 590904,
+        "industry_unknown_rows": 596424,
+        "long_window_minimum_usable_fraction": 0.9,
+        "maximum_feature_coverage": 1187328,
+        "minimum_feature_coverage": 0,
+        "size_exposure": "AVAILABLE_AS_PIT_T_MINUS_1_MARKET_CAP_LOG"
+      },
+      "horizons": {
+        "120": {
+          "daily_rank_ic": 0.006366012338744752,
+          "first_half_daily_rank_ic": -0.014238045887042654,
+          "industry_profile": {
+            "1": {
+              "effective_industries": 26.38250394272028,
+              "hhi": 0.04215151529269513,
+              "top_industry_share": 0.1262466603129864
+            },
+            "10": {
+              "effective_industries": 27.13056566298795,
+              "hhi": 0.05502763566852191,
+              "top_industry_share": 0.12323859948100387
+            },
+            "2": {
+              "effective_industries": 27.283532674317474,
+              "hhi": 0.041127320714546174,
+              "top_industry_share": 0.1260573820130613
+            },
+            "3": {
+              "effective_industries": 27.45943101854475,
+              "hhi": 0.038418412825687594,
+              "top_industry_share": 0.11765884129525196
+            },
+            "4": {
+              "effective_industries": 29.585466824308448,
+              "hhi": 0.03513271841946566,
+              "top_industry_share": 0.10557525447876243
+            },
+            "5": {
+              "effective_industries": 30.57568338920956,
+              "hhi": 0.0336543289880792,
+              "top_industry_share": 0.09756853131362142
+            },
+            "6": {
+              "effective_industries": 31.058185334547638,
+              "hhi": 0.03321004940881997,
+              "top_industry_share": 0.09415166259685619
+            },
+            "7": {
+              "effective_industries": 32.91814670701816,
+              "hhi": 0.031700521987246745,
+              "top_industry_share": 0.09056990904678716
+            },
+            "8": {
+              "effective_industries": 33.01330295909775,
+              "hhi": 0.03311409651398925,
+              "top_industry_share": 0.09803553008758756
+            },
+            "9": {
+              "effective_industries": 33.95309875546224,
+              "hhi": 0.03365323213393476,
+              "top_industry_share": 0.0957371607449757
+            }
+          },
+          "market_prediction_cs_exposure": "UNIDENTIFIABLE_SAME_TIMESTAMP_CONSTANT",
+          "rank_ic": 0.006366012338744754,
+          "rank_ic_positive_timestamp_ratio": 0.494824016563147,
+          "rows": 547007,
+          "second_half_daily_rank_ic": 0.029030476387110905,
+          "spread": -0.0012271639598380611,
+          "timestamps": 483,
+          "weekly_rank_ic": {
+            "2026-03-30/2026-04-05": 0.000824093914272179,
+            "2026-04-06/2026-04-12": -0.02837390643597929,
+            "2026-04-13/2026-04-19": 0.004916205967190465,
+            "2026-04-20/2026-04-26": 0.05537526930127169,
+            "2026-04-27/2026-05-03": -0.014186943306892578
+          },
+          "worst_daily_rank_ic_date": "2026-04-29"
+        },
+        "15": {
+          "daily_rank_ic": 0.013271258017261442,
+          "first_half_daily_rank_ic": 0.0013703708860017816,
+          "industry_profile": {
+            "1": {
+              "effective_industries": 26.453512941404203,
+              "hhi": 0.041135608386130465,
+              "top_industry_share": 0.1173380414653886
+            },
+            "10": {
+              "effective_industries": 28.43834956857854,
+              "hhi": 0.04825259657814636,
+              "top_industry_share": 0.10957956851171018
+            },
+            "2": {
+              "effective_industries": 27.13092163328312,
+              "hhi": 0.0403197318252283,
+              "top_industry_share": 0.11644414023468541
+            },
+            "3": {
+              "effective_industries": 27.283780310157717,
+              "hhi": 0.03938230069373713,
+              "top_industry_share": 0.11458801537248724
+            },
+            "4": {
+              "effective_industries": 28.66485442787468,
+              "hhi": 0.03728877804724913,
+              "top_industry_share": 0.11020147388915014
+            },
+            "5": {
+              "effective_industries": 30.265331711636627,
+              "hhi": 0.034652108296566196,
+              "top_industry_share": 0.10321507265696822
+            },
+            "6": {
+              "effective_industries": 31.894840991932686,
+              "hhi": 0.03241995182004154,
+              "top_industry_share": 0.09432642137375363
+            },
+            "7": {
+              "effective_industries": 33.814616548016474,
+              "hhi": 0.030445869692764804,
+              "top_industry_share": 0.08775993711714604
+            },
+            "8": {
+              "effective_industries": 34.31716358630726,
+              "hhi": 0.031130935228083276,
+              "top_industry_share": 0.08888522522585263
+            },
+            "9": {
+              "effective_industries": 33.83358719107546,
+              "hhi": 0.03430940682260962,
+              "top_industry_share": 0.0971564626371762
+            }
+          },
+          "market_prediction_cs_exposure": "UNIDENTIFIABLE_SAME_TIMESTAMP_CONSTANT",
+          "rank_ic": 0.013271258017261442,
+          "rank_ic_positive_timestamp_ratio": 0.501984126984127,
+          "rows": 576857,
+          "second_half_daily_rank_ic": 0.026362233861647065,
+          "spread": -0.00026062120832411425,
+          "timestamps": 504,
+          "weekly_rank_ic": {
+            "2026-03-30/2026-04-05": 0.005857112783964387,
+            "2026-04-06/2026-04-12": -0.011156720960790498,
+            "2026-04-13/2026-04-19": 0.019486435963866334,
+            "2026-04-20/2026-04-26": 0.007726365221869723,
+            "2026-04-27/2026-05-03": 0.04242198948126971
+          },
+          "worst_daily_rank_ic_date": "2026-04-08"
+        },
+        "240": {
+          "daily_rank_ic": -0.020047767031905743,
+          "first_half_daily_rank_ic": -0.050805311440169046,
+          "industry_profile": {
+            "1": {
+              "effective_industries": 27.22965078655142,
+              "hhi": 0.03994976920923149,
+              "top_industry_share": 0.12220677546765796
+            },
+            "10": {
+              "effective_industries": 24.221492342432633,
+              "hhi": 0.06314562121337935,
+              "top_industry_share": 0.14137685996024096
+            },
+            "2": {
+              "effective_industries": 27.67063705121679,
+              "hhi": 0.0392576873940649,
+              "top_industry_share": 0.11941849397579406
+            },
+            "3": {
+              "effective_industries": 28.042640103939707,
+              "hhi": 0.03804952171237686,
+              "top_industry_share": 0.11660326892296626
+            },
+            "4": {
+              "effective_industries": 29.86051839111067,
+              "hhi": 0.03480937994922637,
+              "top_industry_share": 0.10721498219026257
+            },
+            "5": {
+              "effective_industries": 31.219408814866288,
+              "hhi": 0.033241697892038236,
+              "top_industry_share": 0.09817249639080713
+            },
+            "6": {
+              "effective_industries": 31.76181037455222,
+              "hhi": 0.03249169150532155,
+              "top_industry_share": 0.09414774801661578
+            },
+            "7": {
+              "effective_industries": 32.26098779978443,
+              "hhi": 0.03232718830877733,
+              "top_industry_share": 0.09671391302552533
+            },
+            "8": {
+              "effective_industries": 33.485000125677786,
+              "hhi": 0.03217055658338846,
+              "top_industry_share": 0.09366367063252312
+            },
+            "9": {
+              "effective_industries": 34.48494264157906,
+              "hhi": 0.03288983748365525,
+              "top_industry_share": 0.09179709302116706
+            }
+          },
+          "market_prediction_cs_exposure": "UNIDENTIFIABLE_SAME_TIMESTAMP_CONSTANT",
+          "rank_ic": -0.020047767031905736,
+          "rank_ic_positive_timestamp_ratio": 0.4662698412698413,
+          "rows": 570162,
+          "second_half_daily_rank_ic": 0.013785531817183899,
+          "spread": -0.006330064288174811,
+          "timestamps": 504,
+          "weekly_rank_ic": {
+            "2026-03-30/2026-04-05": -0.024322220105183496,
+            "2026-04-06/2026-04-12": -0.1264370285175443,
+            "2026-04-13/2026-04-19": 0.008755199010161918,
+            "2026-04-20/2026-04-26": -0.0008447980189400489,
+            "2026-04-27/2026-05-03": 0.02953991543989946
+          },
+          "worst_daily_rank_ic_date": "2026-04-08"
+        },
+        "30": {
+          "daily_rank_ic": 0.01768999034983288,
+          "first_half_daily_rank_ic": 0.002444458389789146,
+          "industry_profile": {
+            "1": {
+              "effective_industries": 26.301793070667024,
+              "hhi": 0.04123716127389902,
+              "top_industry_share": 0.11843416786006679
+            },
+            "10": {
+              "effective_industries": 27.429576413542094,
+              "hhi": 0.05577198025698369,
+              "top_industry_share": 0.11684400363533164
+            },
+            "2": {
+              "effective_industries": 27.273895360410222,
+              "hhi": 0.04039178613822353,
+              "top_industry_share": 0.11728247687837812
+            },
+            "3": {
+              "effective_industries": 27.293167901773067,
+              "hhi": 0.03955116147505403,
+              "top_industry_share": 0.11662028171461532
+            },
+            "4": {
+              "effective_industries": 29.011490606796144,
+              "hhi": 0.03654593186112211,
+              "top_industry_share": 0.10923315450072447
+            },
+            "5": {
+              "effective_industries": 30.564949419218422,
+              "hhi": 0.03402094640268302,
+              "top_industry_share": 0.10084338617543283
+            },
+            "6": {
+              "effective_industries": 31.935118100354572,
+              "hhi": 0.032148677434603444,
+              "top_industry_share": 0.09209665675859006
+            },
+            "7": {
+              "effective_industries": 32.35954158652333,
+              "hhi": 0.032196027505910114,
+              "top_industry_share": 0.09253020054583577
+            },
+            "8": {
+              "effective_industries": 33.729579594119,
+              "hhi": 0.03168864339733497,
+              "top_industry_share": 0.09094724911131387
+            },
+            "9": {
+              "effective_industries": 33.15388322346685,
+              "hhi": 0.03691087002639352,
+              "top_industry_share": 0.10427341759460323
+            }
+          },
+          "market_prediction_cs_exposure": "UNIDENTIFIABLE_SAME_TIMESTAMP_CONSTANT",
+          "rank_ic": 0.017689990349832874,
+          "rank_ic_positive_timestamp_ratio": 0.5436507936507936,
+          "rows": 575379,
+          "second_half_daily_rank_ic": 0.03446007550588098,
+          "spread": -0.000291280641094513,
+          "timestamps": 504,
+          "weekly_rank_ic": {
+            "2026-03-30/2026-04-05": 0.012481144232970842,
+            "2026-04-06/2026-04-12": -0.014313767724870509,
+            "2026-04-13/2026-04-19": 0.02713019131747375,
+            "2026-04-20/2026-04-26": 0.01686990764378407,
+            "2026-04-27/2026-05-03": 0.04282523518519271
+          },
+          "worst_daily_rank_ic_date": "2026-04-08"
+        },
+        "480": {
+          "daily_rank_ic": -0.050357048295406784,
+          "first_half_daily_rank_ic": -0.078004260637649,
+          "industry_profile": {
+            "1": {
+              "effective_industries": 28.665432827511903,
+              "hhi": 0.03755094920181843,
+              "top_industry_share": 0.11525708515127925
+            },
+            "10": {
+              "effective_industries": 19.931732280602407,
+              "hhi": 0.07175167837504362,
+              "top_industry_share": 0.16927447800649206
+            },
+            "2": {
+              "effective_industries": 29.277246195872355,
+              "hhi": 0.036503756355946146,
+              "top_industry_share": 0.1101879389457584
+            },
+            "3": {
+              "effective_industries": 28.653560888329633,
+              "hhi": 0.0368223082988482,
+              "top_industry_share": 0.11325120306735859
+            },
+            "4": {
+              "effective_industries": 29.839634299856847,
+              "hhi": 0.03468366715916996,
+              "top_industry_share": 0.10671420909260251
+            },
+            "5": {
+              "effective_industries": 30.428379486141736,
+              "hhi": 0.03384084755701691,
+              "top_industry_share": 0.10075398321936573
+            },
+            "6": {
+              "effective_industries": 31.034124982821076,
+              "hhi": 0.033572626994830226,
+              "top_industry_share": 0.09995815092719766
+            },
+            "7": {
+              "effective_industries": 31.796327530307078,
+              "hhi": 0.03326180165388617,
+              "top_industry_share": 0.10009295292247208
+            },
+            "8": {
+              "effective_industries": 32.39049698565451,
+              "hhi": 0.03272753155769961,
+              "top_industry_share": 0.09695145747309604
+            },
+            "9": {
+              "effective_industries": 34.95534677502685,
+              "hhi": 0.03060237484869491,
+              "top_industry_share": 0.08302662599174437
+            }
+          },
+          "market_prediction_cs_exposure": "UNIDENTIFIABLE_SAME_TIMESTAMP_CONSTANT",
+          "rank_ic": -0.0503570482954068,
+          "rank_ic_positive_timestamp_ratio": 0.35119047619047616,
+          "rows": 569238,
+          "second_half_daily_rank_ic": -0.019945114718940362,
+          "spread": -0.017633328682661844,
+          "timestamps": 504,
+          "weekly_rank_ic": {
+            "2026-03-30/2026-04-05": -0.03100854190823164,
+            "2026-04-06/2026-04-12": -0.173660273805037,
+            "2026-04-13/2026-04-19": -0.01208095907954242,
+            "2026-04-20/2026-04-26": -0.007011703874533082,
+            "2026-04-27/2026-05-03": -0.04359199462208054
+          },
+          "worst_daily_rank_ic_date": "2026-04-08"
+        },
+        "5": {
+          "daily_rank_ic": 0.008845524574674852,
+          "first_half_daily_rank_ic": 0.0007040197847195174,
+          "industry_profile": {
+            "1": {
+              "effective_industries": 26.699770586578598,
+              "hhi": 0.040852472551557856,
+              "top_industry_share": 0.11772981297277338
+            },
+            "10": {
+              "effective_industries": 27.800399065165536,
+              "hhi": 0.0475367380527809,
+              "top_industry_share": 0.11041181089046295
+            },
+            "2": {
+              "effective_industries": 27.91009766134532,
+              "hhi": 0.038794920250903246,
+              "top_industry_share": 0.11136900270096738
+            },
+            "3": {
+              "effective_industries": 28.91913068070546,
+              "hhi": 0.03686514242383229,
+              "top_industry_share": 0.10682023005170062
+            },
+            "4": {
+              "effective_industries": 30.218440896842647,
+              "hhi": 0.03509748678790222,
+              "top_industry_share": 0.10276259492242916
+            },
+            "5": {
+              "effective_industries": 31.569175689759778,
+              "hhi": 0.03317467693970276,
+              "top_industry_share": 0.09649376070122367
+            },
+            "6": {
+              "effective_industries": 32.591772694659504,
+              "hhi": 0.0316790840683585,
+              "top_industry_share": 0.09217102679109875
+            },
+            "7": {
+              "effective_industries": 33.72312837938053,
+              "hhi": 0.030422996464141285,
+              "top_industry_share": 0.08863850781731816
+            },
+            "8": {
+              "effective_industries": 34.089904885817724,
+              "hhi": 0.03076190160764668,
+              "top_industry_share": 0.08956779843091621
+            },
+            "9": {
+              "effective_industries": 33.899346758366306,
+              "hhi": 0.033695957493893376,
+              "top_industry_share": 0.09652139480884792
+            }
+          },
+          "market_prediction_cs_exposure": "UNIDENTIFIABLE_SAME_TIMESTAMP_CONSTANT",
+          "rank_ic": 0.00884552457467485,
+          "rank_ic_positive_timestamp_ratio": 0.5277777777777778,
+          "rows": 578012,
+          "second_half_daily_rank_ic": 0.017801179843625715,
+          "spread": -0.00014318543425452288,
+          "timestamps": 504,
+          "weekly_rank_ic": {
+            "2026-03-30/2026-04-05": 0.005155992330035643,
+            "2026-04-06/2026-04-12": -0.019813105286697233,
+            "2026-04-13/2026-04-19": 0.019951321403901368,
+            "2026-04-20/2026-04-26": 0.006406580553320193,
+            "2026-04-27/2026-05-03": 0.029437737609686515
+          },
+          "worst_daily_rank_ic_date": "2026-04-10"
+        },
+        "60": {
+          "daily_rank_ic": 0.01321592678152659,
+          "first_half_daily_rank_ic": -0.0030425945945226226,
+          "industry_profile": {
+            "1": {
+              "effective_industries": 25.46306527537055,
+              "hhi": 0.0429599850233392,
+              "top_industry_share": 0.1253854624010568
+            },
+            "10": {
+              "effective_industries": 26.761074621696963,
+              "hhi": 0.05771448189879466,
+              "top_industry_share": 0.1218589461513175
+            },
+            "2": {
+              "effective_industries": 26.056943870476463,
+              "hhi": 0.04355188084254116,
+              "top_industry_share": 0.13246664292236027
+            },
+            "3": {
+              "effective_industries": 27.206312862625964,
+              "hhi": 0.03908725944192757,
+              "top_industry_share": 0.11695869622883294
+            },
+            "4": {
+              "effective_industries": 29.49359534584896,
+              "hhi": 0.03546678547144458,
+              "top_industry_share": 0.10630480777351173
+            },
+            "5": {
+              "effective_industries": 31.012182760899478,
+              "hhi": 0.033258749752940596,
+              "top_industry_share": 0.09745336863504397
+            },
+            "6": {
+              "effective_industries": 32.278000266793605,
+              "hhi": 0.031743709816813674,
+              "top_industry_share": 0.08771314224108225
+            },
+            "7": {
+              "effective_industries": 32.973401025661346,
+              "hhi": 0.03171998200908231,
+              "top_industry_share": 0.08951686256412619
+            },
+            "8": {
+              "effective_industries": 33.58039229271529,
+              "hhi": 0.03238546034689588,
+              "top_industry_share": 0.09355173207357909
+            },
+            "9": {
+              "effective_industries": 33.426128026784774,
+              "hhi": 0.03584839995045954,
+              "top_industry_share": 0.10125775559683796
+            }
+          },
+          "market_prediction_cs_exposure": "UNIDENTIFIABLE_SAME_TIMESTAMP_CONSTANT",
+          "rank_ic": 0.013215926781526586,
+          "rank_ic_positive_timestamp_ratio": 0.5119047619047619,
+          "rows": 572942,
+          "second_half_daily_rank_ic": 0.03110030029518071,
+          "spread": -0.0004366235677902489,
+          "timestamps": 504,
+          "weekly_rank_ic": {
+            "2026-03-30/2026-04-05": 0.012203527859367097,
+            "2026-04-06/2026-04-12": -0.021489800655604886,
+            "2026-04-13/2026-04-19": 0.019556019803535322,
+            "2026-04-20/2026-04-26": 0.03650041633064486,
+            "2026-04-27/2026-05-03": 0.011650225196368914
+          },
+          "worst_daily_rank_ic_date": "2026-04-08"
+        }
+      },
+      "instruments": 1439,
+      "maximum_datetime": "2026-04-30 14:59:00",
+      "minimum_datetime": "2026-04-01 09:33:00",
+      "prediction_sha256": "1a7e115df430701d9345676aa2bf24776f9d53c5f1be9d0dc524555340561b63",
+      "rows": 1187328,
+      "timestamps": 1008
+    },
+    "march": {
+      "d1_extreme_tail_audit": {
+        "120": {
+          "daily_target_mean": {
+            "2026-03-02": 0.00333610385760112,
+            "2026-03-03": 0.0008365472891059866,
+            "2026-03-04": -0.010137522851015724,
+            "2026-03-05": -0.003791651748071305,
+            "2026-03-06": 0.009473367798068724,
+            "2026-03-09": -0.011161593307531597,
+            "2026-03-10": -0.0014351734340377316,
+            "2026-03-11": -0.0029905556718553433,
+            "2026-03-12": -0.006675793473003407,
+            "2026-03-13": -0.005277096332090134,
+            "2026-03-16": -0.003016135615215199,
+            "2026-03-17": -0.0028622299974280533,
+            "2026-03-18": 4.860505569082865e-05,
+            "2026-03-19": -0.001678291506872587,
+            "2026-03-20": 0.003650467653137025,
+            "2026-03-23": 0.0025532747896937534,
+            "2026-03-24": -0.005521990740613452,
+            "2026-03-25": -0.006010175260747714,
+            "2026-03-26": -0.0038699090155778835,
+            "2026-03-27": -0.013549685372481609,
+            "2026-03-30": -0.009599004605139095
+          },
+          "feature_summary": {
+            "past_stock_return_240": {
+              "finite_rows": 98921,
+              "mean": 0.0028019207529723644,
+              "median": 0.0012345676077529788
+            },
+            "past_stock_return_480": {
+              "finite_rows": 90470,
+              "mean": 0.0039609456434845924,
+              "median": 0.0024663861840963364
+            },
+            "slow_market_cap_log": {
+              "finite_rows": 113187,
+              "mean": 13.793709754943848,
+              "median": 13.596390724182129
+            },
+            "slow_turnover_mean_60": {
+              "finite_rows": 113187,
+              "mean": 8.315584182739258,
+              "median": 7.673673152923584
+            },
+            "stock_realized_vol_240": {
+              "finite_rows": 98921,
+              "mean": 0.00312962313182652,
+              "median": 0.002927060704678297
+            }
+          },
+          "industry_count": 145,
+          "industry_hhi": 0.02346775285339965,
+          "largest_realized_winners": [
+            {
+              "datetime": "2026-03-26 10:12:00",
+              "industry": 141,
+              "instrument": "SH600032",
+              "score": -0.007463959400979547,
+              "target": 0.1949133276939392
+            },
+            {
+              "datetime": "2026-03-26 10:17:00",
+              "industry": 141,
+              "instrument": "SH600032",
+              "score": -0.005791294172581729,
+              "target": 0.18666993081569672
+            },
+            {
+              "datetime": "2026-03-26 10:12:00",
+              "industry": 141,
+              "instrument": "SZ000539",
+              "score": -0.009032083052602502,
+              "target": 0.18280446529388428
+            },
+            {
+              "datetime": "2026-03-26 10:17:00",
+              "industry": 7,
+              "instrument": "SH600758",
+              "score": -0.008352562803565888,
+              "target": 0.1777479201555252
+            },
+            {
+              "datetime": "2026-03-26 10:17:00",
+              "industry": 141,
+              "instrument": "SZ000539",
+              "score": -0.007333282430010968,
+              "target": 0.1741187423467636
+            },
+            {
+              "datetime": "2026-03-26 10:22:00",
+              "industry": 141,
+              "instrument": "SH600032",
+              "score": -0.0053731278654822745,
+              "target": 0.17298780381679535
+            },
+            {
+              "datetime": "2026-03-26 10:07:00",
+              "industry": 141,
+              "instrument": "SZ000539",
+              "score": -0.005164044711932547,
+              "target": 0.17105571925640106
+            },
+            {
+              "datetime": "2026-03-26 10:12:00",
+              "industry": 7,
+              "instrument": "SH600758",
+              "score": -0.010286581973900866,
+              "target": 0.17063379287719727
+            },
+            {
+              "datetime": "2026-03-26 10:07:00",
+              "industry": 7,
+              "instrument": "SH600758",
+              "score": -0.007176470064848672,
+              "target": 0.16734850406646729
+            },
+            {
+              "datetime": "2026-03-26 10:12:00",
+              "industry": 144,
+              "instrument": "SH600982",
+              "score": -0.006131054297100036,
+              "target": 0.16046686470508575
+            },
+            {
+              "datetime": "2026-03-19 09:32:00",
+              "industry": 141,
+              "instrument": "SH600726",
+              "score": -0.008613916745503047,
+              "target": 0.15968197584152222
+            },
+            {
+              "datetime": "2026-03-13 13:28:00",
+              "industry": 31,
+              "instrument": "SH601218",
+              "score": -0.005686752595806865,
+              "target": 0.15786845982074738
+            },
+            {
+              "datetime": "2026-03-26 10:27:00",
+              "industry": 141,
+              "instrument": "SH600032",
+              "score": -0.010547935915838025,
+              "target": 0.15568126738071442
+            },
+            {
+              "datetime": "2026-03-26 10:12:00",
+              "industry": 141,
+              "instrument": "SH600726",
+              "score": -0.007542365583560695,
+              "target": 0.15223106741905212
+            },
+            {
+              "datetime": "2026-03-26 10:22:00",
+              "industry": 141,
+              "instrument": "SZ000539",
+              "score": -0.006732168363555502,
+              "target": 0.15189313888549805
+            },
+            {
+              "datetime": "2026-03-26 10:17:00",
+              "industry": 144,
+              "instrument": "SH600982",
+              "score": -0.004562930645477081,
+              "target": 0.15028655529022217
+            },
+            {
+              "datetime": "2026-03-06 14:18:00",
+              "industry": 129,
+              "instrument": "SZ002261",
+              "score": -0.009084353840989934,
+              "target": 0.14962098002433777
+            },
+            {
+              "datetime": "2026-03-06 13:48:00",
+              "industry": 129,
+              "instrument": "SZ002261",
+              "score": -0.005242450894513695,
+              "target": 0.1495768129825592
+            },
+            {
+              "datetime": "2026-03-26 10:07:00",
+              "industry": 141,
+              "instrument": "SH600726",
+              "score": -0.004027155064505905,
+              "target": 0.14897480607032776
+            },
+            {
+              "datetime": "2026-03-06 10:27:00",
+              "industry": 142,
+              "instrument": "SH603318",
+              "score": -0.00955479093647682,
+              "target": 0.14809051156044006
+            }
+          ],
+          "sample_count": 113187,
+          "score_mean": -0.008184875237810025,
+          "score_std": 0.005781315611841015,
+          "target_mean": -0.0032632982990555646,
+          "target_median": -0.002832445316016674,
+          "unique_stock_count": 1188
+        },
+        "240": {
+          "daily_target_mean": {
+            "2026-03-02": 0.011059094442228462,
+            "2026-03-03": 0.0005142934888022618,
+            "2026-03-04": -0.017753812049761772,
+            "2026-03-05": -0.005179421465107011,
+            "2026-03-06": 0.013090983753624521,
+            "2026-03-09": -0.019209704553215298,
+            "2026-03-10": 0.00043370754039661485,
+            "2026-03-11": -0.0022003484070089235,
+            "2026-03-12": -0.011808145509363795,
+            "2026-03-13": -0.010317990722753355,
+            "2026-03-16": -0.0067492445915774925,
+            "2026-03-17": -0.0050115739488715465,
+            "2026-03-18": 0.0018373684547935097,
+            "2026-03-19": -0.002145440803935658,
+            "2026-03-20": 0.006600699163822137,
+            "2026-03-23": 0.003012129725812362,
+            "2026-03-24": -0.0088251206264747,
+            "2026-03-25": -0.005956023254766363,
+            "2026-03-26": -0.013062734768781717,
+            "2026-03-27": -0.020695279664296847,
+            "2026-03-30": -0.014253016916233279
+          },
+          "feature_summary": {
+            "past_stock_return_240": {
+              "finite_rows": 98304,
+              "mean": 0.000863841560203582,
+              "median": -0.0009615392191335559
+            },
+            "past_stock_return_480": {
+              "finite_rows": 88993,
+              "mean": 0.002890888834372163,
+              "median": 0.0006336278165690601
+            },
+            "slow_market_cap_log": {
+              "finite_rows": 115112,
+              "mean": 13.789029121398926,
+              "median": 13.590804100036621
+            },
+            "slow_turnover_mean_60": {
+              "finite_rows": 115112,
+              "mean": 8.449143409729004,
+              "median": 7.834505081176758
+            },
+            "stock_realized_vol_240": {
+              "finite_rows": 98304,
+              "mean": 0.003218873171135783,
+              "median": 0.00301924766972661
+            }
+          },
+          "industry_count": 142,
+          "industry_hhi": 0.024769046099777356,
+          "largest_realized_winners": [
+            {
+              "datetime": "2026-03-19 09:52:00",
+              "industry": 141,
+              "instrument": "SH600726",
+              "score": -0.02776738884858787,
+              "target": 0.25261369347572327
+            },
+            {
+              "datetime": "2026-03-30 09:32:00",
+              "industry": 13,
+              "instrument": "SH600135",
+              "score": -0.008023743168450892,
+              "target": 0.23914307355880737
+            },
+            {
+              "datetime": "2026-03-02 10:02:00",
+              "industry": 61,
+              "instrument": "SZ002040",
+              "score": -0.009818620048463345,
+              "target": 0.2340734750032425
+            },
+            {
+              "datetime": "2026-03-02 10:07:00",
+              "industry": 61,
+              "instrument": "SZ002040",
+              "score": -0.013000447244849056,
+              "target": 0.23315975069999695
+            },
+            {
+              "datetime": "2026-03-19 09:57:00",
+              "industry": 141,
+              "instrument": "SH600726",
+              "score": -0.02580934134311974,
+              "target": 0.22767236828804016
+            },
+            {
+              "datetime": "2026-03-19 10:02:00",
+              "industry": 141,
+              "instrument": "SH600726",
+              "score": -0.029235924477688968,
+              "target": 0.22354775667190552
+            },
+            {
+              "datetime": "2026-03-30 09:37:00",
+              "industry": 13,
+              "instrument": "SH600135",
+              "score": -0.010022583330282941,
+              "target": 0.22352512180805206
+            },
+            {
+              "datetime": "2026-03-19 10:12:00",
+              "industry": 141,
+              "instrument": "SH600726",
+              "score": -0.026298853219486773,
+              "target": 0.22087807953357697
+            },
+            {
+              "datetime": "2026-03-20 09:32:00",
+              "industry": 141,
+              "instrument": "SH600396",
+              "score": -0.02124056383036077,
+              "target": 0.21146529912948608
+            },
+            {
+              "datetime": "2026-03-02 10:12:00",
+              "industry": 61,
+              "instrument": "SZ002040",
+              "score": -0.007126304728444666,
+              "target": 0.21099981665611267
+            },
+            {
+              "datetime": "2026-03-09 09:32:00",
+              "industry": 117,
+              "instrument": "SZ000534",
+              "score": -0.010022583330282941,
+              "target": 0.20742470026016235
+            },
+            {
+              "datetime": "2026-03-19 09:32:00",
+              "industry": 141,
+              "instrument": "SH600726",
+              "score": -0.022382758208550513,
+              "target": 0.2059941291809082
+            },
+            {
+              "datetime": "2026-03-17 09:42:00",
+              "industry": 141,
+              "instrument": "SH603693",
+              "score": -0.007371060666628182,
+              "target": 0.20468391478061676
+            },
+            {
+              "datetime": "2026-03-06 11:27:00",
+              "industry": 129,
+              "instrument": "SZ002261",
+              "score": -0.005678165427525528,
+              "target": 0.20379945635795593
+            },
+            {
+              "datetime": "2026-03-19 10:07:00",
+              "industry": 141,
+              "instrument": "SH600726",
+              "score": -0.02711470634676516,
+              "target": 0.20355045795440674
+            },
+            {
+              "datetime": "2026-03-26 10:12:00",
+              "industry": 141,
+              "instrument": "SH600726",
+              "score": -0.026298853219486773,
+              "target": 0.20243866741657257
+            },
+            {
+              "datetime": "2026-03-06 10:27:00",
+              "industry": 142,
+              "instrument": "SH603318",
+              "score": -0.0377207970013842,
+              "target": 0.1995851695537567
+            },
+            {
+              "datetime": "2026-03-26 09:37:00",
+              "industry": 141,
+              "instrument": "SZ000037",
+              "score": -0.006636792852077633,
+              "target": 0.1971733719110489
+            },
+            {
+              "datetime": "2026-03-26 10:17:00",
+              "industry": 141,
+              "instrument": "SH600726",
+              "score": -0.020995807892177254,
+              "target": 0.195293590426445
+            },
+            {
+              "datetime": "2026-03-11 09:32:00",
+              "industry": 38,
+              "instrument": "SZ002150",
+              "score": -0.0057597507402533665,
+              "target": 0.19508862495422363
+            }
+          ],
+          "sample_count": 115112,
+          "score_mean": -0.011279071440721489,
+          "score_std": 0.006694827570345817,
+          "target_mean": -0.005152324413331374,
+          "target_median": -0.005155006889253855,
+          "unique_stock_count": 1056
+        },
+        "480": {
+          "daily_target_mean": {
+            "2026-03-02": 0.012446016264116854,
+            "2026-03-03": -0.013962941767515032,
+            "2026-03-04": -0.019516669171602108,
+            "2026-03-05": 0.01142581099168473,
+            "2026-03-06": -0.010793709577107732,
+            "2026-03-09": -0.01879834651618217,
+            "2026-03-10": 0.0017072111524267504,
+            "2026-03-11": -0.011028415969774677,
+            "2026-03-12": -0.01875459080327254,
+            "2026-03-13": -0.01375773054862065,
+            "2026-03-16": -0.00865675540700959,
+            "2026-03-17": -6.19308233103325e-05,
+            "2026-03-18": 0.0019775769039995198,
+            "2026-03-19": 0.005569061779087078,
+            "2026-03-20": 0.015411189105841678,
+            "2026-03-23": -0.0027298862967377853,
+            "2026-03-24": -0.005633976784250949,
+            "2026-03-25": -0.017343183988004197,
+            "2026-03-26": -0.02620290007633259,
+            "2026-03-27": -0.03173967763461298
+          },
+          "feature_summary": {
+            "past_stock_return_240": {
+              "finite_rows": 93528,
+              "mean": -0.0004306514165364206,
+              "median": -0.002335481345653534
+            },
+            "past_stock_return_480": {
+              "finite_rows": 84005,
+              "mean": 0.0024434071965515614,
+              "median": 0.000525608891621232
+            },
+            "slow_market_cap_log": {
+              "finite_rows": 109232,
+              "mean": 13.811408042907715,
+              "median": 13.626530647277832
+            },
+            "slow_turnover_mean_60": {
+              "finite_rows": 109232,
+              "mean": 8.57776165008545,
+              "median": 7.953178405761719
+            },
+            "stock_realized_vol_240": {
+              "finite_rows": 93528,
+              "mean": 0.0033110841177403927,
+              "median": 0.003074795939028263
+            }
+          },
+          "industry_count": 138,
+          "industry_hhi": 0.02520574309094489,
+          "largest_realized_winners": [
+            {
+              "datetime": "2026-03-19 09:42:00",
+              "industry": 142,
+              "instrument": "SH600617",
+              "score": -0.009675990406321944,
+              "target": 0.3554120361804962
+            },
+            {
+              "datetime": "2026-03-26 09:37:00",
+              "industry": 141,
+              "instrument": "SH600310",
+              "score": -0.03639458819816355,
+              "target": 0.3508085012435913
+            },
+            {
+              "datetime": "2026-03-19 09:37:00",
+              "industry": 142,
+              "instrument": "SH600617",
+              "score": -0.010269737023918424,
+              "target": 0.34934189915657043
+            },
+            {
+              "datetime": "2026-03-13 09:37:00",
+              "industry": 145,
+              "instrument": "SH600683",
+              "score": -0.01870093899378844,
+              "target": 0.3249451816082001
+            },
+            {
+              "datetime": "2026-03-19 10:02:00",
+              "industry": 142,
+              "instrument": "SH600617",
+              "score": -0.010299424354798248,
+              "target": 0.32438406348228455
+            },
+            {
+              "datetime": "2026-03-19 10:07:00",
+              "industry": 142,
+              "instrument": "SH600617",
+              "score": -0.01068535965623596,
+              "target": 0.3171142339706421
+            },
+            {
+              "datetime": "2026-03-19 09:37:00",
+              "industry": 141,
+              "instrument": "SH600726",
+              "score": -0.03247586052202678,
+              "target": 0.3152892291545868
+            },
+            {
+              "datetime": "2026-03-09 09:42:00",
+              "industry": 48,
+              "instrument": "SZ001267",
+              "score": -0.023094663964002393,
+              "target": 0.31334689259529114
+            },
+            {
+              "datetime": "2026-03-20 10:02:00",
+              "industry": 141,
+              "instrument": "SH600396",
+              "score": -0.037344582786317915,
+              "target": 0.30775371193885803
+            },
+            {
+              "datetime": "2026-03-10 09:37:00",
+              "industry": 98,
+              "instrument": "SH600108",
+              "score": -0.03033837269867945,
+              "target": 0.30675211548805237
+            },
+            {
+              "datetime": "2026-03-13 09:32:00",
+              "industry": 145,
+              "instrument": "SH600683",
+              "score": -0.0198884322289814,
+              "target": 0.3028150498867035
+            },
+            {
+              "datetime": "2026-03-19 09:32:00",
+              "industry": 141,
+              "instrument": "SH600726",
+              "score": -0.034969596315931994,
+              "target": 0.3008047342300415
+            },
+            {
+              "datetime": "2026-03-09 09:37:00",
+              "industry": 48,
+              "instrument": "SZ001267",
+              "score": -0.02048217884657788,
+              "target": 0.30047139525413513
+            },
+            {
+              "datetime": "2026-03-09 09:47:00",
+              "industry": 48,
+              "instrument": "SZ001267",
+              "score": -0.022975914640483097,
+              "target": 0.2994692325592041
+            },
+            {
+              "datetime": "2026-03-19 09:47:00",
+              "industry": 141,
+              "instrument": "SH600726",
+              "score": -0.0378195800803951,
+              "target": 0.298101544380188
+            },
+            {
+              "datetime": "2026-03-26 09:57:00",
+              "industry": 141,
+              "instrument": "SH600310",
+              "score": -0.04636953137378441,
+              "target": 0.2967927157878876
+            },
+            {
+              "datetime": "2026-03-19 10:12:00",
+              "industry": 142,
+              "instrument": "SH600617",
+              "score": -0.009468179090163176,
+              "target": 0.2965020537376404
+            },
+            {
+              "datetime": "2026-03-19 09:52:00",
+              "industry": 141,
+              "instrument": "SH600726",
+              "score": -0.0406695638448582,
+              "target": 0.2947162985801697
+            },
+            {
+              "datetime": "2026-03-10 09:42:00",
+              "industry": 98,
+              "instrument": "SH600108",
+              "score": -0.025469650434388313,
+              "target": 0.2939164936542511
+            },
+            {
+              "datetime": "2026-03-26 09:52:00",
+              "industry": 141,
+              "instrument": "SH600310",
+              "score": -0.043282048962282715,
+              "target": 0.29296594858169556
+            }
+          ],
+          "sample_count": 109232,
+          "score_mean": -0.01766231971081379,
+          "score_std": 0.009864211974561759,
+          "target_mean": -0.007579228636466146,
+          "target_median": -0.009130497463047504,
+          "unique_stock_count": 925
+        }
+      },
+      "extraction": {
+        "all_feature_operands_at_or_before_signal": true,
+        "current_turnover": "UNAVAILABLE; PIT_T_MINUS_1_60D_MEAN_USED",
+        "explicit_factor_coverage": {
+          "past_stock_minus_market_return_120": 1142106,
+          "past_stock_minus_market_return_1200": 876903,
+          "past_stock_minus_market_return_15": 1081828,
+          "past_stock_minus_market_return_240": 1110428,
+          "past_stock_minus_market_return_30": 1163183,
+          "past_stock_minus_market_return_480": 1045725,
+          "past_stock_minus_market_return_5": 1152452,
+          "past_stock_minus_market_return_60": 1159252,
+          "past_stock_minus_sector_return_120": 1165496,
+          "past_stock_minus_sector_return_1200": 1098245,
+          "past_stock_minus_sector_return_15": 1081828,
+          "past_stock_minus_sector_return_240": 1155993,
+          "past_stock_minus_sector_return_30": 1169587,
+          "past_stock_minus_sector_return_480": 1137207,
+          "past_stock_minus_sector_return_5": 1152452,
+          "past_stock_minus_sector_return_60": 1170952,
+          "past_stock_return_120": 1165506,
+          "past_stock_return_1200": 1098335,
+          "past_stock_return_15": 1081828,
+          "past_stock_return_240": 1156017,
+          "past_stock_return_30": 1169588,
+          "past_stock_return_480": 1137243,
+          "past_stock_return_5": 1152452,
+          "past_stock_return_60": 1170957,
+          "rolling_beta_market_240": 1110196,
+          "rolling_beta_market_60": 1159251,
+          "stock_realized_vol_1200": 1098335,
+          "stock_realized_vol_20": 1095735,
+          "stock_realized_vol_240": 1156017,
+          "stock_realized_vol_60": 1170957
+        },
+        "features": 225,
+        "industry_known_rows": 1226592,
+        "industry_unknown_rows": 288,
+        "long_window_minimum_usable_fraction": 0.9,
+        "maximum_feature_coverage": 1226880,
+        "minimum_feature_coverage": 0,
+        "size_exposure": "AVAILABLE_AS_PIT_T_MINUS_1_MARKET_CAP_LOG"
+      },
+      "horizons": {
+        "120": {
+          "daily_rank_ic": 0.03253083903436634,
+          "first_half_daily_rank_ic": 0.020612205239508824,
+          "industry_profile": {
+            "1": {
+              "effective_industries": 26.66249189966933,
+              "hhi": 0.0406252897313525,
+              "top_industry_share": 0.11496657169932863
+            },
+            "10": {
+              "effective_industries": 13.687066097396302,
+              "hhi": 0.1071906012782471,
+              "top_industry_share": 0.21414800288850974
+            },
+            "2": {
+              "effective_industries": 34.35431784356682,
+              "hhi": 0.03113206195847309,
+              "top_industry_share": 0.08427242361402014
+            },
+            "3": {
+              "effective_industries": 35.199493640546386,
+              "hhi": 0.029712573208616446,
+              "top_industry_share": 0.08239729589877152
+            },
+            "4": {
+              "effective_industries": 32.83453132902355,
+              "hhi": 0.03164812694526776,
+              "top_industry_share": 0.09474769898256917
+            },
+            "5": {
+              "effective_industries": 31.378494686252267,
+              "hhi": 0.03300550293326618,
+              "top_industry_share": 0.10193149225189391
+            },
+            "6": {
+              "effective_industries": 30.905127298405546,
+              "hhi": 0.03373531621168203,
+              "top_industry_share": 0.10055238090796861
+            },
+            "7": {
+              "effective_industries": 30.309089271746036,
+              "hhi": 0.03483440067737765,
+              "top_industry_share": 0.09846634920563598
+            },
+            "8": {
+              "effective_industries": 27.888900229030185,
+              "hhi": 0.03971343201257685,
+              "top_industry_share": 0.12197321335836153
+            },
+            "9": {
+              "effective_industries": 22.47723433702973,
+              "hhi": 0.05329301361671609,
+              "top_industry_share": 0.15465592555485377
+            }
+          },
+          "market_prediction_cs_exposure": "UNIDENTIFIABLE_SAME_TIMESTAMP_CONSTANT",
+          "rank_ic": 0.03253083903436635,
+          "rank_ic_positive_timestamp_ratio": 0.5745341614906833,
+          "rows": 1127436,
+          "second_half_daily_rank_ic": 0.04564133620870962,
+          "spread": 0.0029024424376185693,
+          "timestamps": 966,
+          "weekly_rank_ic": {
+            "2026-03-02/2026-03-08": -0.07216589278586974,
+            "2026-03-09/2026-03-15": 0.11402824052612455,
+            "2026-03-16/2026-03-22": -0.012415818343790224,
+            "2026-03-23/2026-03-29": 0.06156835219144748,
+            "2026-03-30/2026-04-05": 0.22807321178213294
+          },
+          "worst_daily_rank_ic_date": "2026-03-05"
+        },
+        "15": {
+          "daily_rank_ic": 0.024660408146326106,
+          "first_half_daily_rank_ic": 0.02539696616352716,
+          "industry_profile": {
+            "1": {
+              "effective_industries": 26.86547463710897,
+              "hhi": 0.04003499970103913,
+              "top_industry_share": 0.11335976530021459
+            },
+            "10": {
+              "effective_industries": 15.652297805907654,
+              "hhi": 0.08259940421213063,
+              "top_industry_share": 0.17816349913440896
+            },
+            "2": {
+              "effective_industries": 32.41663613105841,
+              "hhi": 0.03354407364486156,
+              "top_industry_share": 0.0906813654597638
+            },
+            "3": {
+              "effective_industries": 32.82873024565245,
+              "hhi": 0.032611667481050634,
+              "top_industry_share": 0.09704008552871012
+            },
+            "4": {
+              "effective_industries": 32.236606959701135,
+              "hhi": 0.03240092370083971,
+              "top_industry_share": 0.10027233967084141
+            },
+            "5": {
+              "effective_industries": 32.45626404470024,
+              "hhi": 0.03162553384185587,
+              "top_industry_share": 0.0961666286609775
+            },
+            "6": {
+              "effective_industries": 33.03476952817414,
+              "hhi": 0.031012289286372185,
+              "top_industry_share": 0.08996431230798232
+            },
+            "7": {
+              "effective_industries": 31.684131129542674,
+              "hhi": 0.032913165413197755,
+              "top_industry_share": 0.09479391035761583
+            },
+            "8": {
+              "effective_industries": 28.54027056277378,
+              "hhi": 0.03803527767332135,
+              "top_industry_share": 0.11671041656078822
+            },
+            "9": {
+              "effective_industries": 24.296271220423513,
+              "hhi": 0.047673358293252234,
+              "top_industry_share": 0.13376911528480187
+            }
+          },
+          "market_prediction_cs_exposure": "UNIDENTIFIABLE_SAME_TIMESTAMP_CONSTANT",
+          "rank_ic": 0.0246604081463261,
+          "rank_ic_positive_timestamp_ratio": 0.5703933747412008,
+          "rows": 1137601,
+          "second_half_daily_rank_ic": 0.023850194327404938,
+          "spread": 0.0005130875212065959,
+          "timestamps": 966,
+          "weekly_rank_ic": {
+            "2026-03-02/2026-03-08": -0.012076335399526935,
+            "2026-03-09/2026-03-15": 0.06271988942897838,
+            "2026-03-16/2026-03-22": 0.002081992343839252,
+            "2026-03-23/2026-03-29": 0.03948716067708063,
+            "2026-03-30/2026-04-05": 0.05680503582099157
+          },
+          "worst_daily_rank_ic_date": "2026-03-20"
+        },
+        "240": {
+          "daily_rank_ic": 0.04885532575886535,
+          "first_half_daily_rank_ic": 0.027349454074382454,
+          "industry_profile": {
+            "1": {
+              "effective_industries": 26.656866705980296,
+              "hhi": 0.04025028326473213,
+              "top_industry_share": 0.11462018527110727
+            },
+            "10": {
+              "effective_industries": 13.00057229534543,
+              "hhi": 0.11656191919503475,
+              "top_industry_share": 0.22701482001400422
+            },
+            "2": {
+              "effective_industries": 34.85813992227726,
+              "hhi": 0.030193819089817487,
+              "top_industry_share": 0.08307520956690505
+            },
+            "3": {
+              "effective_industries": 35.55548098785303,
+              "hhi": 0.02914302143599607,
+              "top_industry_share": 0.08177261769572526
+            },
+            "4": {
+              "effective_industries": 33.14050089038055,
+              "hhi": 0.031239455107179934,
+              "top_industry_share": 0.09417721218681363
+            },
+            "5": {
+              "effective_industries": 31.137350901829787,
+              "hhi": 0.033421016372823076,
+              "top_industry_share": 0.10424326526595563
+            },
+            "6": {
+              "effective_industries": 31.31449310654181,
+              "hhi": 0.033156123966135036,
+              "top_industry_share": 0.09894945714401267
+            },
+            "7": {
+              "effective_industries": 30.54327699114986,
+              "hhi": 0.03456153709422314,
+              "top_industry_share": 0.09728058449679718
+            },
+            "8": {
+              "effective_industries": 27.252078189521022,
+              "hhi": 0.04142412645698236,
+              "top_industry_share": 0.12710710457964888
+            },
+            "9": {
+              "effective_industries": 22.013792201510366,
+              "hhi": 0.057687805373687256,
+              "top_industry_share": 0.16062332024599565
+            }
+          },
+          "market_prediction_cs_exposure": "UNIDENTIFIABLE_SAME_TIMESTAMP_CONSTANT",
+          "rank_ic": 0.04885532575886535,
+          "rank_ic_positive_timestamp_ratio": 0.6099290780141844,
+          "rows": 1146598,
+          "second_half_daily_rank_ic": 0.07251178461179654,
+          "spread": 0.004283614771856211,
+          "timestamps": 987,
+          "weekly_rank_ic": {
+            "2026-03-02/2026-03-08": -0.0788977118179847,
+            "2026-03-09/2026-03-15": 0.12195024468081597,
+            "2026-03-16/2026-03-22": -0.015246093744411928,
+            "2026-03-23/2026-03-29": 0.10673999284459387,
+            "2026-03-30/2026-04-05": 0.3532296811211064
+          },
+          "worst_daily_rank_ic_date": "2026-03-18"
+        },
+        "30": {
+          "daily_rank_ic": 0.018569529280294456,
+          "first_half_daily_rank_ic": 0.017162216572525184,
+          "industry_profile": {
+            "1": {
+              "effective_industries": 26.164198198691377,
+              "hhi": 0.040659071156640796,
+              "top_industry_share": 0.11461074270775111
+            },
+            "10": {
+              "effective_industries": 14.117830614209707,
+              "hhi": 0.09952923510322373,
+              "top_industry_share": 0.1982179737430984
+            },
+            "2": {
+              "effective_industries": 32.55873113032634,
+              "hhi": 0.033138535222594113,
+              "top_industry_share": 0.08871221825140485
+            },
+            "3": {
+              "effective_industries": 33.83595090484505,
+              "hhi": 0.03142192462046983,
+              "top_industry_share": 0.09015659324391004
+            },
+            "4": {
+              "effective_industries": 32.00391142881315,
+              "hhi": 0.03263322321928129,
+              "top_industry_share": 0.10072655002067561
+            },
+            "5": {
+              "effective_industries": 30.940009769179937,
+              "hhi": 0.03336282560821796,
+              "top_industry_share": 0.10175148392695825
+            },
+            "6": {
+              "effective_industries": 31.8314134290447,
+              "hhi": 0.03233082780743278,
+              "top_industry_share": 0.09373826514764659
+            },
+            "7": {
+              "effective_industries": 30.726213033411025,
+              "hhi": 0.03385797125412228,
+              "top_industry_share": 0.09595107718168168
+            },
+            "8": {
+              "effective_industries": 27.30606276325864,
+              "hhi": 0.04025188307102367,
+              "top_industry_share": 0.12409377902924348
+            },
+            "9": {
+              "effective_industries": 23.172688732169952,
+              "hhi": 0.05143118146494132,
+              "top_industry_share": 0.15148198172664706
+            }
+          },
+          "market_prediction_cs_exposure": "UNIDENTIFIABLE_SAME_TIMESTAMP_CONSTANT",
+          "rank_ic": 0.018569529280294456,
+          "rank_ic_positive_timestamp_ratio": 0.5434782608695652,
+          "rows": 1135749,
+          "second_half_daily_rank_ic": 0.02011757325884066,
+          "spread": 0.0008293422023439547,
+          "timestamps": 966,
+          "weekly_rank_ic": {
+            "2026-03-02/2026-03-08": -0.03203427855079003,
+            "2026-03-09/2026-03-15": 0.06601625915732812,
+            "2026-03-16/2026-03-22": -0.007789494253449093,
+            "2026-03-23/2026-03-29": 0.0320809911311279,
+            "2026-03-30/2026-04-05": 0.09859272746509914
+          },
+          "worst_daily_rank_ic_date": "2026-03-20"
+        },
+        "480": {
+          "daily_rank_ic": 0.05336450034529494,
+          "first_half_daily_rank_ic": 0.0512154755725913,
+          "industry_profile": {
+            "1": {
+              "effective_industries": 27.86661240037405,
+              "hhi": 0.038461109056417885,
+              "top_industry_share": 0.10957345473038076
+            },
+            "10": {
+              "effective_industries": 12.048426214233436,
+              "hhi": 0.12207317699364857,
+              "top_industry_share": 0.23794594018273918
+            },
+            "2": {
+              "effective_industries": 35.60453351746138,
+              "hhi": 0.029316877278297918,
+              "top_industry_share": 0.08074808122112635
+            },
+            "3": {
+              "effective_industries": 36.62405592541316,
+              "hhi": 0.028112174162213423,
+              "top_industry_share": 0.07664053061246406
+            },
+            "4": {
+              "effective_industries": 34.655685221778974,
+              "hhi": 0.029844831582881714,
+              "top_industry_share": 0.08825353832603959
+            },
+            "5": {
+              "effective_industries": 31.04741443081937,
+              "hhi": 0.03370407705570028,
+              "top_industry_share": 0.10785731651703602
+            },
+            "6": {
+              "effective_industries": 30.893731121220853,
+              "hhi": 0.034053128426980946,
+              "top_industry_share": 0.10354182708589804
+            },
+            "7": {
+              "effective_industries": 29.7212031050231,
+              "hhi": 0.03564565833780483,
+              "top_industry_share": 0.10236609233294766
+            },
+            "8": {
+              "effective_industries": 27.112629174086727,
+              "hhi": 0.04142639866080701,
+              "top_industry_share": 0.1261714492360639
+            },
+            "9": {
+              "effective_industries": 22.05846086490463,
+              "hhi": 0.05846470735087939,
+              "top_industry_share": 0.16163859845898557
+            }
+          },
+          "market_prediction_cs_exposure": "UNIDENTIFIABLE_SAME_TIMESTAMP_CONSTANT",
+          "rank_ic": 0.053364500345294934,
+          "rank_ic_positive_timestamp_ratio": 0.6297872340425532,
+          "rows": 1088157,
+          "second_half_daily_rank_ic": 0.05551352511799856,
+          "spread": 0.0050752586575497595,
+          "timestamps": 940,
+          "weekly_rank_ic": {
+            "2026-03-02/2026-03-08": -0.0414639950409788,
+            "2026-03-09/2026-03-15": 0.14389494618616142,
+            "2026-03-16/2026-03-22": -0.06011905034622361,
+            "2026-03-23/2026-03-29": 0.17114610058222074
+          },
+          "worst_daily_rank_ic_date": "2026-03-05"
+        },
+        "5": {
+          "daily_rank_ic": 0.028175681117662946,
+          "first_half_daily_rank_ic": 0.03135510909611135,
+          "industry_profile": {
+            "1": {
+              "effective_industries": 25.892160410906552,
+              "hhi": 0.04147702061036963,
+              "top_industry_share": 0.11572964151614556
+            },
+            "10": {
+              "effective_industries": 16.29646003841975,
+              "hhi": 0.08026032727220644,
+              "top_industry_share": 0.1747687794267807
+            },
+            "2": {
+              "effective_industries": 31.443647049420107,
+              "hhi": 0.03439047259833282,
+              "top_industry_share": 0.09332867444877677
+            },
+            "3": {
+              "effective_industries": 32.839796961849714,
+              "hhi": 0.03274218215763572,
+              "top_industry_share": 0.09795870467480522
+            },
+            "4": {
+              "effective_industries": 33.25388004484396,
+              "hhi": 0.03145577424245795,
+              "top_industry_share": 0.09556692122725427
+            },
+            "5": {
+              "effective_industries": 33.7800532157704,
+              "hhi": 0.030489269652919225,
+              "top_industry_share": 0.09136037844179103
+            },
+            "6": {
+              "effective_industries": 33.04637258530252,
+              "hhi": 0.03104535936715518,
+              "top_industry_share": 0.09035688549587192
+            },
+            "7": {
+              "effective_industries": 31.747506826048586,
+              "hhi": 0.032929350846370053,
+              "top_industry_share": 0.09621037839284534
+            },
+            "8": {
+              "effective_industries": 29.38266973484468,
+              "hhi": 0.03712203175712162,
+              "top_industry_share": 0.1125528786706713
+            },
+            "9": {
+              "effective_industries": 25.52174321696977,
+              "hhi": 0.04505979082025379,
+              "top_industry_share": 0.12923812783893504
+            }
+          },
+          "market_prediction_cs_exposure": "UNIDENTIFIABLE_SAME_TIMESTAMP_CONSTANT",
+          "rank_ic": 0.028175681117662946,
+          "rank_ic_positive_timestamp_ratio": 0.587991718426501,
+          "rows": 1139144,
+          "second_half_daily_rank_ic": 0.024678310341369702,
+          "spread": 0.0001515194715876672,
+          "timestamps": 966,
+          "weekly_rank_ic": {
+            "2026-03-02/2026-03-08": 0.008964038174628763,
+            "2026-03-09/2026-03-15": 0.053318668385764025,
+            "2026-03-16/2026-03-22": 0.008551647278780366,
+            "2026-03-23/2026-03-29": 0.03471516203848385,
+            "2026-03-30/2026-04-05": 0.06394172408263687
+          },
+          "worst_daily_rank_ic_date": "2026-03-20"
+        },
+        "60": {
+          "daily_rank_ic": 0.016443335370236498,
+          "first_half_daily_rank_ic": 0.007785025729535255,
+          "industry_profile": {
+            "1": {
+              "effective_industries": 26.038967570483543,
+              "hhi": 0.04099123202295858,
+              "top_industry_share": 0.11508733586325928
+            },
+            "10": {
+              "effective_industries": 13.951615148827678,
+              "hhi": 0.10077769029661977,
+              "top_industry_share": 0.20191738895466196
+            },
+            "2": {
+              "effective_industries": 33.00033916310554,
+              "hhi": 0.03272056203903387,
+              "top_industry_share": 0.08704042418034907
+            },
+            "3": {
+              "effective_industries": 34.11571438316239,
+              "hhi": 0.031037279864187292,
+              "top_industry_share": 0.0886118266308828
+            },
+            "4": {
+              "effective_industries": 32.07126015880808,
+              "hhi": 0.03236614702660537,
+              "top_industry_share": 0.09943273620068503
+            },
+            "5": {
+              "effective_industries": 30.682933231522625,
+              "hhi": 0.03368852848135002,
+              "top_industry_share": 0.10352004308636632
+            },
+            "6": {
+              "effective_industries": 31.560890687271744,
+              "hhi": 0.03281095294114128,
+              "top_industry_share": 0.09551152219520977
+            },
+            "7": {
+              "effective_industries": 30.64757282655308,
+              "hhi": 0.034099542197256714,
+              "top_industry_share": 0.09577590202190894
+            },
+            "8": {
+              "effective_industries": 27.1897117732693,
+              "hhi": 0.0407003861199567,
+              "top_industry_share": 0.12656368982344607
+            },
+            "9": {
+              "effective_industries": 22.47489003737786,
+              "hhi": 0.052841617543796106,
+              "top_industry_share": 0.15243104507754568
+            }
+          },
+          "market_prediction_cs_exposure": "UNIDENTIFIABLE_SAME_TIMESTAMP_CONSTANT",
+          "rank_ic": 0.016443335370236498,
+          "rank_ic_positive_timestamp_ratio": 0.5383022774327122,
+          "rows": 1132483,
+          "second_half_daily_rank_ic": 0.025967475975007863,
+          "spread": 0.0015557886509909877,
+          "timestamps": 966,
+          "weekly_rank_ic": {
+            "2026-03-02/2026-03-08": -0.06413454161522938,
+            "2026-03-09/2026-03-15": 0.07908060068580977,
+            "2026-03-16/2026-03-22": -0.010477415571733765,
+            "2026-03-23/2026-03-29": 0.03744622176189708,
+            "2026-03-30/2026-04-05": 0.13573571647124802
+          },
+          "worst_daily_rank_ic_date": "2026-03-05"
+        }
+      },
+      "instruments": 1467,
+      "maximum_datetime": "2026-03-30 14:58:00",
+      "minimum_datetime": "2026-03-02 09:32:00",
+      "prediction_sha256": "1867184120cbde54765602e2eef11da2c1e1b1ce81781e33a2646644e93ed885",
+      "rows": 1226880,
+      "timestamps": 1008
+    }
+  },
+  "primary_diagnosis": "MULTIFACTOR_INSTABILITY",
+  "schema_version": "courage_strict_v2_alpha_score_exposure_forensic_v1",
+  "score": "inverse_scaled_alpha_prediction",
+  "size_exposure": "AVAILABLE_AS_PIT_T_MINUS_1_MARKET_CAP_LOG"
+}

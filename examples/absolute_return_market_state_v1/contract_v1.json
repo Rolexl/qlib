@@ -1,0 +1,53 @@
+{
+  "schema_version": "absolute_return_market_state_contract_v1",
+  "experiment_id": "absolute_return_market_state_v1",
+  "single_change": "rolling_origin_causal_market_common_return_gate",
+  "target": "equal_weight_mean_of_valid_absolute_return_in_signal_time_pit_pool",
+  "horizons_minutes": [5, 15, 30, 60, 120, 240, 480],
+  "market_features": [
+    "market_ret_1_ew",
+    "market_ret_5_ew",
+    "market_ret_20_ew",
+    "market_realized_vol_20_median",
+    "market_positive_breadth_1",
+    "market_amount_ratio_20_median"
+  ],
+  "origins": {
+    "origin_2026_01": {"train": ["2025-07-01", "2026-01-05"], "valid": ["2026-01-05", "2026-02-02"]},
+    "origin_2026_02": {"train": ["2025-07-01", "2026-02-02"], "valid": ["2026-02-02", "2026-03-02"]},
+    "origin_2026_03": {"train": ["2025-07-01", "2026-03-02"], "valid": ["2026-03-02", "2026-04-01"]}
+  },
+  "training": {
+    "world_size": 8,
+    "batch_size_per_rank": 64,
+    "global_batch_size": 512,
+    "workers_per_rank": 8,
+    "precision": "BF16",
+    "validation_steps": [5, 10, 15, 30, 60, 120],
+    "learning_rate": 0.0003,
+    "weight_decay": 0.01,
+    "loss": "equal_head_standardized_huber",
+    "seed": 20260822
+  },
+  "baselines": ["zero", "train_mean", "train_median", "ridge_terminal"],
+  "origin_gate": {
+    "macro_skill_vs_best_no_information_gt_zero": true,
+    "macro_skill_vs_ridge_gt_zero": true,
+    "minimum_positive_horizons_vs_each_comparator": 4,
+    "pearson_positive_horizons": [120, 240, 480]
+  },
+  "aggregate_gate": {
+    "all_origins_must_pass": true,
+    "minimum_horizons_with_positive_day_bootstrap_ci_vs_both_comparators_per_origin": 4
+  },
+  "stop_on_fail": true,
+  "april_read": false,
+  "may_read": false,
+  "june_read": false,
+  "stock_training_before_market_gate": false,
+  "refit": false,
+  "strategy": false,
+  "backtest": false,
+  "trading": false,
+  "remote_push": false
+}

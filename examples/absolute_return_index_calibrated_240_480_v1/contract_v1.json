@@ -1,0 +1,74 @@
+{
+  "schema_version": "absolute_return_index_calibrated_240_480_contract_v1",
+  "experiment_id": "absolute_return_index_calibrated_240_480_v1",
+  "precondition": {
+    "experiment": "absolute_return_index_target_alignment_v1",
+    "required_gate": "PASS",
+    "focus_horizons": [240, 480]
+  },
+  "input": {
+    "channels": 31,
+    "base_market_channels": 6,
+    "external_index_channels": 25,
+    "external_index_overlay": "data/absolute_return_index_market_state_v1/index_overlay"
+  },
+  "target": "equal_weight_mean_of_valid_absolute_return_in_signal_time_pit_pool",
+  "horizons_minutes": [240, 480],
+  "origins": {
+    "origin_2026_01": {
+      "train": ["2025-07-01", "2025-11-03"],
+      "valid_select": ["2025-11-03", "2025-12-01"],
+      "calibration": ["2025-12-01", "2026-01-05"],
+      "evaluation": ["2026-01-05", "2026-02-02"]
+    },
+    "origin_2026_02": {
+      "train": ["2025-07-01", "2025-12-01"],
+      "valid_select": ["2025-12-01", "2026-01-05"],
+      "calibration": ["2026-01-05", "2026-02-02"],
+      "evaluation": ["2026-02-02", "2026-03-02"]
+    },
+    "origin_2026_03": {
+      "train": ["2025-07-01", "2026-01-05"],
+      "valid_select": ["2026-01-05", "2026-02-02"],
+      "calibration": ["2026-02-02", "2026-03-02"],
+      "evaluation": ["2026-03-02", "2026-04-01"]
+    }
+  },
+  "temporal_rule": "for every segment and horizon, target feature_ready_time must be strictly before segment end",
+  "training": {
+    "world_size": 8,
+    "batch_size_per_rank": 64,
+    "global_batch_size": 512,
+    "workers_per_rank": 8,
+    "precision": "BF16",
+    "validation_steps": [5, 10, 15, 30, 60, 120],
+    "learning_rate": 0.0003,
+    "weight_decay": 0.01,
+    "seed": 20260822,
+    "loss": "equal_head_standardized_huber_plus_0.1_times_bce",
+    "checkpoint_selector": "full_fixed_valid_select_equal_head_standardized_huber"
+  },
+  "calibration": {
+    "return": "per_horizon_affine_fit_on_calibration_only_with_slope_clipped_to_0_5",
+    "direction": "per_horizon_threshold_maximizing_balanced_accuracy_on_calibration_only_over_0.05_0.95_step_0.001"
+  },
+  "baselines": ["zero", "train_mean", "train_median", "ridge_terminal"],
+  "origin_gate": {
+    "both_horizons_rmse_skill_vs_best_no_information_gt_zero": true,
+    "both_horizons_pearson_gt_zero": true,
+    "both_horizons_probability_balanced_accuracy_gte": 0.55,
+    "minimum_horizons_with_positive_day_block_ci_vs_best_no_information": 1,
+    "ridge_is_report_only": true
+  },
+  "run_origins_sequentially": true,
+  "stop_on_first_failure": true,
+  "stock_residual_training": false,
+  "april_read": false,
+  "may_read": false,
+  "june_read": false,
+  "refit": false,
+  "strategy": false,
+  "backtest": false,
+  "trading": false,
+  "remote_push": false
+}
