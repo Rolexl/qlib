@@ -1,0 +1,101 @@
+{
+  "schema_version": "courage_strict_continuous_v1_config_v1",
+  "experiment_id": "absolute_return_mse_v1",
+  "purpose": "BOUNDED_CONTINUOUS_END_TO_END_DIRECT_RETURN_TRAINING",
+  "roots": {
+    "project_root": "/data1/lxl/workspace/datasets/.tmp/qlib",
+    "provider_root": "data/absolute_return_direct_v1/qlib_provider_source_semantics_v2",
+    "output_root": "artifacts/absolute_return_mse_v1/run_eval50_v1",
+    "p0_manifest": "artifacts/absolute_return_grouped_clocks_v1/replay_repair_v2/_terminal_manifest.json"
+  },
+  "identity": {
+    "provider_catalog_sha256": "b1670f45e4edb9d5d777db61823d5c0d84387ebc1171377eb0cda3154ea56847",
+    "p0_manifest_sha256": "7209dc84c7ad6780f9726d0cae844e9f9b7951fb69b274e6ffe4dfbe8139688e",
+    "patchtst_module_sha256": "fce5c8e97229511d4b8f04bca96208e56774dc1048e7fa4c21a2236e4eda3c83",
+    "candidate_membership_sha256": "19438a3a4ac1b2f8054d55c54d9de0665f3edc87f3d313cb8959a3922a2ef959",
+    "candidate_membership_manifest_sha256": "62de4c0e5f5cdfab58faa1b911cfdf86463bef98d6d471254a4f2403e26a36e5",
+    "candidate_contract_sha256": "6175bb5059eeb933543f4649374613390738b43fb9929e87c334fedf435dd783"
+  },
+  "membership_candidate": {
+    "membership": "artifacts/absolute_return_continuous_v1/pit_10_15_v1/membership.parquet",
+    "membership_manifest": "artifacts/absolute_return_continuous_v1/pit_10_15_v1/_manifest.json",
+    "contract": "examples/absolute_return_continuous_v1/pit_10_15_contract_v1.json",
+    "turnover_band": [10.0, 15.0],
+    "inclusive": "both",
+    "only_changed_training_input": true
+  },
+  "scaler_policy": "reuse_baseline_train_scaler_fixed_preprocessing",
+  "origins": {
+    "origin_2026_01": {
+      "train": ["2025-07-01", "2026-01-05"],
+      "valid": ["2026-01-05", "2026-02-02"],
+      "accepted_scaler": "artifacts/absolute_return_source_semantics_v2/fixed_v1_scalers/origin_2026_01/train_scalers.json",
+      "accepted_scaler_file_sha256": "df88c57d4093dfdcf9efa5d28746e76c9d3d59a66b19dc22e75605f24976991c"
+    },
+    "origin_2026_02": {
+      "train": ["2025-07-01", "2026-02-02"],
+      "valid": ["2026-02-02", "2026-03-02"],
+      "accepted_scaler": "artifacts/absolute_return_source_semantics_v2/fixed_v1_scalers/origin_2026_02/train_scalers.json",
+      "accepted_scaler_file_sha256": "883f0f5c7c2cca8f05d05e8dd17702f01351da66ff26617d975a1e1a79fdda3e"
+    },
+    "origin_2026_03": {
+      "train": ["2025-07-01", "2026-03-02"],
+      "valid": ["2026-03-02", "2026-04-01"],
+      "accepted_scaler": "artifacts/absolute_return_source_semantics_v2/fixed_v1_scalers/origin_2026_03/train_scalers.json",
+      "accepted_scaler_file_sha256": "6455ec7eaf3cdbcb8653d0175357558b38baa5e4eafa3f15cd06722d1a46a786"
+    }
+  },
+  "training": {
+    "world_size": 8,
+    "batch_size_per_rank": 128,
+    "global_batch_size": 1024,
+    "workers_per_rank": 8,
+    "precision": "BF16",
+    "epochs": 1,
+    "peak_learning_rate": 0.00015,
+    "warmup_fraction": 0.05,
+    "weight_decay": 0.01,
+    "gradient_clip_norm": 1.0,
+    "huber_delta": 1.0,
+    "loss_function": "MSE",
+    "seed": 20260821,
+    "validation_interval_steps": 50,
+    "materialized_signal_stride": 5,
+    "effective_strides": {
+      "short_5_15_30_60": 5,
+      "mid_120": 15,
+      "long_240_480": 30
+    }
+  },
+  "model": {
+    "class": "PatchTSTCourageStrictV1",
+    "lookback": 1200,
+    "patch_length": 30,
+    "patch_stride": 15,
+    "d_model": 128,
+    "end_to_end_joint_training": true,
+    "freeze_backbone": false,
+    "grouped_adapters": false,
+    "market_residual_decomposition": false,
+    "probability_head": false
+  },
+  "selection": {
+    "metric": "valid_equal_head_standardized_mse",
+    "mode": "strict_minimum",
+    "tie_break": "earlier_step",
+    "test_metrics_forbidden": true
+  },
+  "authority": {
+    "train_read_authorized": true,
+    "rolling_valid_read_authorized": true,
+    "training_authorized": true,
+    "checkpoint_write_authorized": true,
+    "april_or_may_checkpoint_selection_authorized": false,
+    "june_or_later_read_authorized": false,
+    "refit_authorized": false,
+    "strategy_authorized": false,
+    "backtest_authorized": false,
+    "trading_authorized": false,
+    "remote_push_authorized": false
+  }
+}

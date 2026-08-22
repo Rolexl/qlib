@@ -1,0 +1,75 @@
+{
+  "schema_version": "courage_strict_grouped_clocks_config_v1",
+  "experiment_id": "absolute_return_grouped_clocks_v1_v1",
+  "purpose": "ROLLING_DEVELOPMENT_DIRECT_RETURN_GROUPED_CLOCKS",
+  "design": {
+    "input_and_label": "exact_courage_strict_v1",
+    "estimand": "direct_absolute_future_gross_return_vwap1",
+    "market_residual_decomposition": false,
+    "shared_backbone": "V1_PatchTST_1200m_patch30_stride15_d128",
+    "groups": {
+      "short": [5, 15, 30, 60],
+      "mid": [120],
+      "long": [240, 480]
+    },
+    "joint_warmup_steps": 1000,
+    "group_candidate_steps": {
+      "short": [250, 500, 1000, 1500, 2000, 3000],
+      "mid": [250, 500, 750, 1000, 1500, 2000],
+      "long": [250, 500, 750, 1000, 1500]
+    }
+  },
+  "rolling_origins": {
+    "origin_2026_01": {
+      "train": ["2025-07-01", "2026-01-05"],
+      "valid": ["2026-01-05", "2026-02-02"]
+    },
+    "origin_2026_02": {
+      "train": ["2025-07-01", "2026-02-02"],
+      "valid": ["2026-02-02", "2026-03-02"]
+    },
+    "origin_2026_03": {
+      "train": ["2025-07-01", "2026-03-02"],
+      "valid": ["2026-03-02", "2026-04-01"]
+    }
+  },
+  "selection": {
+    "metric": "mean_across_three_rolling_origins_group_equal_head_raw_rmse",
+    "relative_tie_tolerance": 0.001,
+    "tie_break": "earlier_step"
+  },
+  "runtime": {
+    "world_size": 8,
+    "batch_size_per_rank": 256,
+    "global_batch_size": 2048,
+    "workers_per_rank": 8,
+    "precision": "BF16",
+    "learning_rate": 0.0003,
+    "weight_decay": 0.01,
+    "gradient_clip_norm": 1.0,
+    "seed": 20260820
+  },
+  "evaluation": {
+    "march": ["2026-03-02", "2026-04-01"],
+    "april_development": ["2026-04-01", "2026-05-01"],
+    "primary": ["raw_rmse", "mae", "bias", "pearson"],
+    "diagnostic": ["direction_acc", "balanced_acc", "mcc", "auc", "rank_ic", "top_bottom_spread"],
+    "stability_gate": {
+      "april_equal_head_zero_rmse_skill_gt": 0.0,
+      "horizons_requiring_positive_rank_ic_and_spread_in_march_and_april": [120, 240, 480]
+    }
+  },
+  "authority": {
+    "train_read_authorized": true,
+    "rolling_development_training_authorized": true,
+    "march_valid_read_authorized": true,
+    "april_development_read_authorized": true,
+    "may_read_authorized": false,
+    "june_read_authorized": false,
+    "refit_authorized": false,
+    "strategy_authorized": false,
+    "backtest_authorized": false,
+    "trading_authorized": false,
+    "remote_push_authorized": false
+  }
+}

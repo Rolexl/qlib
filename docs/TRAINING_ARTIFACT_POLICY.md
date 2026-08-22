@@ -2,7 +2,7 @@
 
 状态：`ACCEPTED_REPOSITORY_WIDE_TRAINING_RULE`。
 
-本规则适用于此仓库之后的每一次正式模型训练，不限于某个 Courage 版本。参考图为 [Courage V1 step curve](courage_strict_v1_step_curve/TRAIN_VALID_LOSS_CURVE.png)。
+本规则适用于此仓库之后的每一次正式模型训练，不限于某个历史版本。参考图为 [Absolute Return V1 step curve](absolute_return_step_curve_v1/TRAIN_VALID_LOSS_CURVE.png)。
 
 ## 必须记录
 

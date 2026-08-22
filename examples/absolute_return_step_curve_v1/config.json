@@ -1,0 +1,63 @@
+{
+  "schema_version": "courage_strict_v1_step_curve_config_v1",
+  "purpose": "DIAGNOSTIC_ONLY_LOCATE_WITHIN_EPOCH_OVERFIT",
+  "operator_statement": "我接受你的建议，帮我完成这个任务",
+  "accepted_plan_summary": "冻结V1不变，独立使用8卡训练前2个epoch，并在epoch内固定step对完整March Valid评估，以定位过拟合开始位置。",
+  "roots": {
+    "project_root": "/data1/lxl/workspace/datasets/.tmp/qlib",
+    "provider_root": "data/absolute_return_direct_v1/qlib_provider",
+    "scaler_path": "artifacts/absolute_return_direct_v1/training/train_scalers.json",
+    "output_root": "artifacts/absolute_return_step_curve_v1/run_v1"
+  },
+  "scope": {
+    "train": ["2025-07-01", "2026-03-02"],
+    "valid": ["2026-03-02", "2026-04-01"],
+    "read_before_exclusive": "2026-04-01"
+  },
+  "frozen_v1_identity": {
+    "provider_catalog_sha256": "f82c5d5a3d6f71ba3ab510d179b685e7952e8dd28397b1f6150ce5bc15a0025a",
+    "dataset_module_sha256": "c6accd66aee63a34bcaf3ba91176f37e786945585f4cea343675fc795b503e1a",
+    "model_wrapper_sha256": "e019f92b09ff1d84ed2a6e40c5ce606d10e666bafb3187571394649f15221f59",
+    "patchtst_module_sha256": "fce5c8e97229511d4b8f04bca96208e56774dc1048e7fa4c21a2236e4eda3c83",
+    "train_scaler_sha256": "4429ef17458a4e3ff12db413b6850b55394ebbe2ce3d5a5fcb152b728334cfe0"
+  },
+  "training": {
+    "batch_size_per_rank": 256,
+    "workers_per_rank": 8,
+    "world_size": 8,
+    "diagnostic_epochs": 2,
+    "scheduler_reference_epochs": 6,
+    "learning_rate": 0.0003,
+    "weight_decay": 0.01,
+    "seed": 20260818,
+    "huber_delta": 1.0,
+    "gradient_clip_norm": 1.0,
+    "precision": "BF16"
+  },
+  "logging": {
+    "train_window_steps": 100,
+    "record_per_head": true,
+    "record_gradient_norm": true,
+    "record_throughput": true
+  },
+  "validation": {
+    "population": "complete_march_valid",
+    "fixed_steps": [100, 250, 500, 1000, 1500, 2000, 3000, 4416, 6000, 8832],
+    "checkpoint_each_validation": true
+  },
+  "authority": {
+    "train_read_authorized": true,
+    "march_valid_read_authorized": true,
+    "diagnostic_training_authorized": true,
+    "diagnostic_checkpoint_write_authorized": true,
+    "april_read_authorized": false,
+    "may_read_authorized": false,
+    "june_read_authorized": false,
+    "model_promotion_authorized": false,
+    "refit_authorized": false,
+    "strategy_authorized": false,
+    "backtest_authorized": false,
+    "trading_authorized": false,
+    "remote_push_authorized": false
+  }
+}

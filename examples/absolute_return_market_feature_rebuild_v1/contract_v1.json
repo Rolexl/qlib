@@ -1,0 +1,46 @@
+{
+  "schema_version": "absolute_return_market_feature_rebuild_contract_v1",
+  "experiment_id": "absolute_return_market_feature_rebuild_v1",
+  "purpose": "separate market-common-return information test before any stock residual recombination",
+  "source_policy": "source-rich_simple-transform_research-probe",
+  "variants": {
+    "control31": "existing 6 PIT market aggregates plus 25 broad-index channels",
+    "etf46": "control31 plus 15 simple channels from 510050/510300/510500",
+    "enhanced54": "etf46 plus 8 effective-dated unique-industry cross-sectional state channels"
+  },
+  "target": "equal-weight future gross return of the signal-time PIT pool",
+  "horizons_minutes": [240, 480],
+  "segments": {
+    "train": ["2025-07-01", "2025-11-03"],
+    "valid_select": ["2025-11-03", "2025-12-01"],
+    "calibration": ["2025-12-01", "2026-01-05"],
+    "evaluation": ["2026-01-05", "2026-02-02"]
+  },
+  "fixed_model": {
+    "lookback_minutes": 1200,
+    "patch_length": 30,
+    "patch_stride": 15,
+    "d_model": 32,
+    "transformer_layers": 1,
+    "attention_heads": 2,
+    "ffn_width": 64,
+    "dropout": 0.1
+  },
+  "training": {
+    "seed": 20260822,
+    "world_size": 8,
+    "batch_size_per_rank": 64,
+    "global_batch_size": 512,
+    "workers_per_rank": 8,
+    "precision": "BF16",
+    "learning_rate": 0.0003,
+    "weight_decay": 0.01,
+    "validation_steps": [5, 10, 15, 30, 60, 120],
+    "loss": "equal-head standardized Huber + 0.1 BCE",
+    "checkpoint_selector": "full fixed valid_select return Huber"
+  },
+  "temporal_rule": "each split purges labels whose target end or availability reaches its right boundary",
+  "comparison": "all three variants use identical segments, seed, optimization and evaluation",
+  "april_2026_or_later_read": false,
+  "refit_strategy_backtest_trading_remote_push": false
+}

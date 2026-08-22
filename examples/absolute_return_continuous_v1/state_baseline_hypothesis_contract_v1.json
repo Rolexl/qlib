@@ -1,0 +1,95 @@
+{
+  "schema_version": "courage_strict_continuous_state_baseline_hypothesis_contract_v1",
+  "source_experiment_id": "absolute_return_continuous_v1",
+  "checkpoint": "artifacts/absolute_return_continuous_v1/run_v1/origin_2026_01/best.pt",
+  "checkpoint_sha256": "f5dc0ea3b2414ca869ae5fbf2a37d78c4b372311c90613abaf4503d3041186da",
+  "provider_root": "data/absolute_return_direct_v1/qlib_provider",
+  "provider_catalog": "data/absolute_return_direct_v1/qlib_provider/_courage_strict_v1_qlib_catalog.json",
+  "provider_catalog_sha256": "f82c5d5a3d6f71ba3ab510d179b685e7952e8dd28397b1f6150ce5bc15a0025a",
+  "train_scalers": "artifacts/absolute_return_grouped_clocks_v1/run_v1/origin_2026_01/train_scalers.json",
+  "train_scalers_sha256": "e31c7bab3942c1af89f0e0750205d660cd9cc4af99c9f46767cc95a31d5a9b9a",
+  "ridge_coefficients": "artifacts/absolute_return_continuous_v1/baseline_closure_v1/ridge_coefficients.json",
+  "ridge_coefficients_sha256": "ca6e6a43f2939f65df7d766b1615bcf8e81f6a916f6503a07d01c43304b806ff",
+  "january_predictions": "artifacts/absolute_return_continuous_v1/run_v1/origin_2026_01/valid_evaluation/valid_predictions_and_targets.parquet",
+  "january_predictions_sha256": "36e38dcc03f8d280a381d471038670fca8ac16b545659c871eecda2e9686727f",
+  "february_predictions": "artifacts/absolute_return_continuous_v1/run_v1/origin_2026_01/frozen_temporal_transfer/origin_2026_02/predictions_and_targets.parquet",
+  "february_predictions_sha256": "c0047881736d7870810002ec34df23cf6a790d4da5579b2b5d204370b021c923",
+  "march_predictions": "artifacts/absolute_return_continuous_v1/run_v1/origin_2026_01/frozen_temporal_transfer/origin_2026_03/predictions_and_targets.parquet",
+  "march_predictions_sha256": "5b5f9413c47b7720216001a3e2d4b8d9f19440159817481d06037f09518b33b5",
+  "evaluator": "examples/absolute_return_continuous_v1/evaluate_state_baseline_hypothesis_v1.py",
+  "evaluator_sha256": "aea0db79b7b3265da2c101ed708dd3096502e8a03e6646a1c86bc98b90b9e3b9",
+  "segments": {
+    "train": [
+      "2025-07-01",
+      "2026-01-05"
+    ],
+    "january": [
+      "2026-01-05",
+      "2026-02-02"
+    ],
+    "february": [
+      "2026-02-02",
+      "2026-03-02"
+    ],
+    "march": [
+      "2026-03-02",
+      "2026-04-01"
+    ]
+  },
+  "scope": {
+    "read_before_exclusive": "2026-04-01",
+    "april_or_later_read": false
+  },
+  "state": {
+    "direction_proxy": "cross_sectional_median_stock_ret_20",
+    "direction_train_quantiles": [
+      0.3333333333333333,
+      0.6666666666666666
+    ],
+    "volatility_proxy": "cross_sectional_median_stock_realized_vol_20",
+    "volatility_train_quantile": 0.5,
+    "descriptive_observables": [
+      "cross_sectional_median_stock_ret_5",
+      "cross_sectional_median_stock_ret_20",
+      "cross_sectional_median_stock_realized_vol_20",
+      "cross_sectional_positive_breadth_stock_ret_1",
+      "cross_sectional_median_stock_amount_ratio_20",
+      "cross_sectional_median_t1_daily_vol_20"
+    ],
+    "state_count": 6
+  },
+  "causal_baseline": {
+    "lookback_sessions": 20,
+    "minimum_session_lag": 3,
+    "state_shrinkage_timestamps": 96.0,
+    "market_target_aggregation": "equal_stock_cross_sectional_mean",
+    "model_residual_definition": "prediction_minus_same_timestamp_cross_sectional_mean"
+  },
+  "bootstrap": {
+    "unit": "trading_day",
+    "circular_block_days": 3,
+    "draws": 5000,
+    "seed_base": 20260822
+  },
+  "decision_gate": {
+    "each_period_equal_head_state_skill_vs_raw_strictly_positive": true,
+    "each_period_minimum_positive_horizons_vs_raw": 4,
+    "minimum_periods_state_better_than_causal_global": 2,
+    "state_conditioned_retraining_automatically_authorized": false
+  },
+  "outputs": {
+    "artifact_root": "artifacts/absolute_return_continuous_v1/state_baseline_hypothesis_v1",
+    "documentation": "docs/absolute_return_continuous_v1/STATE_BASELINE_DIAGNOSTIC_V1.md"
+  },
+  "authority": {
+    "read_existing_pre_april_data": true,
+    "train_model": false,
+    "select_or_promote_checkpoint": false,
+    "read_april_or_later": false,
+    "refit": false,
+    "strategy": false,
+    "backtest": false,
+    "trading": false,
+    "remote_push": false
+  }
+}
