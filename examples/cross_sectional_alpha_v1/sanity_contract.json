@@ -1,0 +1,58 @@
+{
+  "schema_version": "cross_sectional_alpha_v1_sanity_contract_v1",
+  "experiment_id": "cross_sectional_alpha_v1",
+  "config": "examples/cross_sectional_alpha_v1/config.json",
+  "config_sha256": "9a35232c6c29a3fc30f821dfbf0658b0bc2e59f17eb2328acd3ca53288c32d63",
+  "train_scalers": "artifacts/cross_sectional_alpha_v1/run_v1/preparation/train_scalers.json",
+  "train_scalers_sha256": "ac8442de45d5ae03ff0bdfe8b122410e561185d6e080b1edd32a5bde8e0ededb",
+  "scope": {
+    "train": ["2025-07-01", "2026-01-05"],
+    "valid": ["2026-01-05", "2026-02-02"],
+    "april_or_later_read": false
+  },
+  "label_recomputation": {
+    "rows": 100,
+    "seed": 20260822,
+    "horizon": 120,
+    "RANSAC_used": false,
+    "require_float32_bit_exact": true
+  },
+  "small_sample_overfit": {
+    "samples": 512,
+    "seed": 20260822,
+    "batch_size": 64,
+    "learning_rate": 0.001,
+    "maximum_steps": 3000,
+    "evaluation_interval_steps": 100,
+    "pass_mean_standardized_huber_lte": 0.0001,
+    "dropout": 0.0,
+    "weight_decay": 0.0
+  },
+  "shuffled_label": {
+    "seeds": [20260831, 20260832, 20260833, 20260834, 20260835, 20260836, 20260837, 20260838, 20260839, 20260840],
+    "training_steps": 500,
+    "batch_size": 128,
+    "valid_batch_size": 512,
+    "workers": 8,
+    "learning_rate": 0.0001,
+    "weight_decay": 0.01,
+    "precision": "BF16",
+    "initialization_only_control": true,
+    "full_fixed_valid": true,
+    "day_block_bootstrap": {
+      "block_length_sessions": 5,
+      "replicates": 5000
+    },
+    "leakage_escalation_rule": "same_direction_zero_excluding_day_block_CI_in_at_least_3_of_10_seeds_and_cross_seed_mean_CI_excludes_zero"
+  },
+  "authority": {
+    "sanity_training": true,
+    "checkpoint_promotion": false,
+    "april_or_later_read": false,
+    "refit": false,
+    "strategy": false,
+    "backtest": false,
+    "trading": false,
+    "remote_push": false
+  }
+}

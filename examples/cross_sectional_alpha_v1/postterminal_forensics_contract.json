@@ -1,0 +1,37 @@
+{
+  "schema_version": "cross_sectional_alpha_v1_postterminal_forensics_contract_v1",
+  "experiment_id": "cross_sectional_alpha_v1",
+  "purpose": "FROZEN_SCORE_INDUSTRY_AND_TOP_TAIL_ROOT_CAUSE_ONLY",
+  "inputs": {
+    "stage1_manifest": "artifacts/cross_sectional_alpha_v1/run_v1/stage1_120m/manifest.json",
+    "stage1_verification": "artifacts/cross_sectional_alpha_v1/run_v1/stage1_120m/verification_manifest.json",
+    "baseline_manifest": "artifacts/cross_sectional_alpha_v1/run_v1/baselines/manifest.json"
+  },
+  "segments": ["select_valid", "february", "march"],
+  "frozen_estimands": [
+    "pool_relative_return",
+    "same_signal_same_industry_median_residual",
+    "same_signal_industry_median_minus_pool_median"
+  ],
+  "minimum_industry_members_per_signal": 10,
+  "diagnostics": [
+    "raw_score",
+    "industry_neutral_score_on_raw_target",
+    "within_industry_residual_score_and_target",
+    "between_industry_score_and_target",
+    "equal_rank_patchtst_ridge_diagnostic_ensemble",
+    "score_decile_payoff",
+    "top10_overlap_lift",
+    "top_exposure_by_industry_turnover_and_market_cap"
+  ],
+  "classification_rule": {
+    "top_tail_underlearning": "top10_overlap_lift_below_1_in_all_segments",
+    "industry_component_instability": "within_industry_top10_minus_middle_positive_in_all_segments_while_raw_is_not",
+    "ensemble_not_remedy": "equal_rank_ensemble_top10_minus_middle_nonpositive_in_any_segment"
+  },
+  "post_hoc_research_only": true,
+  "checkpoint_selection_or_promotion": false,
+  "training": false,
+  "april_or_later_read": false,
+  "strategy_backtest_trading_refit_push": false
+}

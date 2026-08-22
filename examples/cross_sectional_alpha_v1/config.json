@@ -1,0 +1,201 @@
+{
+  "schema_version": "cross_sectional_alpha_v1_config_v1",
+  "experiment_id": "cross_sectional_alpha_v1",
+  "purpose": "PIT_5_15_CROSS_SECTIONAL_RELATIVE_RETURN_RANKING",
+  "roots": {
+    "project_root": "/data1/lxl/workspace/datasets/.tmp/qlib",
+    "provider_root": "data/absolute_return_direct_v1/qlib_provider",
+    "normalized_daily": "data/absolute_return_direct_v1/source/normalized_daily/normalized_daily.parquet",
+    "minute_source_manifest": "data/absolute_return_direct_v1/source/minute_snapshot/_source_identity_manifest.json",
+    "official_axis": "data/absolute_return_direct_v1/source/official_axis/official_minute_axis.parquet",
+    "overlay_root": "data/cross_sectional_alpha_v1/overlay_v2",
+    "artifact_root": "artifacts/cross_sectional_alpha_v1/run_v1",
+    "documentation_root": "docs/cross_sectional_alpha_v1"
+  },
+  "identity": {
+    "provider_catalog_sha256": "f82c5d5a3d6f71ba3ab510d179b685e7952e8dd28397b1f6150ce5bc15a0025a",
+    "normalized_daily_sha256": "d366e224d5df729f40e51321a29fada995684747ccc04cf4a0a2627ad1ad4155",
+    "minute_source_manifest_sha256": "87bd5d642496ec08cffaeedb8545cb50cca40d7e26f8acac680f752403fe6763",
+    "official_axis_sha256": "582c6d85479cac8219f11ea33f41bd4d66753a7e6de5054467ce6956d9748243"
+  },
+  "population": {
+    "scope": "shanghai_shenzhen_mainboard",
+    "turnover_field": "turnover_rate_f_percent",
+    "information_lag": "strict_T_minus_1_complete_session",
+    "rolling_sessions": 60,
+    "minimum_observations": 50,
+    "inclusive_band_percent": [5.0, 15.0],
+    "membership_refresh": "daily",
+    "off_pool_history_remains_lookback_eligible": true,
+    "sample_requires": ["pit_member", "signal_legal"],
+    "random_symbol_subsampling": false
+  },
+  "time_protocol": {
+    "timezone": "Asia/Shanghai",
+    "warmup": ["2025-04-01", "2025-07-01"],
+    "train": ["2025-07-01", "2026-01-05"],
+    "select_valid": ["2026-01-05", "2026-02-02"],
+    "temporal_transfer": {
+      "february": ["2026-02-02", "2026-03-02"],
+      "march": ["2026-03-02", "2026-04-01"]
+    },
+    "signal_stride": 5,
+    "per_head_maturity_purge": true,
+    "same_frozen_checkpoint_for_transfer": true,
+    "april_or_later_read": false,
+    "random_split": false
+  },
+  "target": {
+    "native_absolute_field": "label_return_{horizon}",
+    "estimand": "stock_future_gross_return_minus_same_signal_legal_PIT_pool_median",
+    "diagnostic_estimand": "stock_future_gross_return_minus_same_signal_same_industry_median",
+    "minimum_pool_members": 100,
+    "primary_diagnostic_horizon": 120,
+    "conditional_formal_horizons": [60, 120, 240],
+    "train_scaler": "train_only_median_IQR_per_horizon",
+    "target_clipping": false,
+    "absolute_return_retained_for_top_side_evaluation": true
+  },
+  "features": {
+    "dynamic_order": [
+      "stock_ret_1",
+      "stock_ret_5",
+      "stock_vwap_bias_20",
+      "stock_high_low_range_20",
+      "stock_realized_vol_20",
+      "stock_volume_ratio_20",
+      "stock_amount_ratio_20",
+      "pool_ret_1_mean",
+      "pool_positive_breadth_1",
+      "sector_ret_5_median",
+      "sector_positive_breadth_1",
+      "sector_amount_ratio_20_median"
+    ],
+    "slow_numeric_order": [
+      "daily_ret_5",
+      "daily_ma20_bias",
+      "daily_vol_20",
+      "turnover_t1",
+      "market_cap_log"
+    ],
+    "slow_categorical": "effective_dated_industry_id",
+    "slow_lag": "strict_T_minus_1_complete_session",
+    "dynamic_scaler": "train_only_q0.001_q0.999_clip_then_median_IQR",
+    "slow_scaler": "train_only_q0.001_q0.999_clip_then_median_IQR",
+    "missingness": "explicit_available_and_data_missing_masks",
+    "future_fill": false,
+    "new_external_information": false
+  },
+  "model": {
+    "stage_1": {
+      "horizons": [120],
+      "lookback": 480,
+      "patch_length": 30,
+      "patch_stride": 15,
+      "d_model": 64,
+      "encoder_layers": 2,
+      "attention_heads": 4,
+      "dropout": 0.1,
+      "slow_encoder": "two_layer_MLP_plus_industry_embedding",
+      "loss": "Huber_on_train_standardized_pool_relative_return",
+      "huber_delta": 1.0
+    },
+    "stage_2_conditional": {
+      "prerequisite": "stage_1_continuation_gate_PASS",
+      "shared_backbone": true,
+      "horizons": [60, 120, 240],
+      "same_geometry_as_stage_1": true,
+      "equal_active_head_weight": true
+    }
+  },
+  "training": {
+    "world_size": 8,
+    "batch_size_per_rank": 128,
+    "global_batch_size": 1024,
+    "workers_per_rank": 8,
+    "precision": "BF16",
+    "epochs": 1,
+    "peak_learning_rate": 0.0001,
+    "warmup_fraction": 0.05,
+    "weight_decay": 0.01,
+    "gradient_clip_norm": 1.0,
+    "validation_interval_steps": 250,
+    "selection_metric": "valid_daily_equal_signal_cross_sectional_rank_ic",
+    "selection_mode": "maximum",
+    "selection_tie_break": "lower_valid_huber_then_earlier_step",
+    "full_fixed_valid_each_interval": true,
+    "save_best_checkpoint": true,
+    "resume_required": true,
+    "sample_order": "shuffle_time_cells_and_shuffle_stocks_within_cell"
+  },
+  "baselines": [
+    "zero_prediction",
+    "train_mean",
+    "train_median",
+    "stock_ret_5_momentum",
+    "stock_ret_5_reversal",
+    "streaming_Ridge"
+  ],
+  "diagnostics": {
+    "baseline_rmse_skill": true,
+    "daily_rank_ic_bacc_mcc": true,
+    "prediction_target_moments_quantiles_up_rate": true,
+    "small_sample_overfit": {"sample_count": 512, "dropout": 0.0},
+    "label_recomputation": {"minimum_pairs": 100, "method": "deterministic_stratified_random_not_RANSAC"},
+    "shuffled_label": {"seeds": 10, "initialization_only": true, "day_block_bootstrap": true},
+    "training_log": {
+      "per_horizon_train_valid_huber": true,
+      "prediction_std_and_bias": true,
+      "target_prediction_up_rate": true,
+      "gradient_norm": true,
+      "learning_rate": true
+    },
+    "best_checkpoint_groups": ["date", "minute_slot", "industry_id", "turnover_band", "market_cap_band"],
+    "feature_drift": ["missing_rate", "median", "IQR", "lookback_position_missing_rate"],
+    "cross_sectional": [
+      "member_count",
+      "target_tie_rate",
+      "score_dispersion",
+      "Top10_set_change_rate",
+      "industry_exposure",
+      "turnover_exposure",
+      "market_cap_exposure",
+      "Top_Middle_Bottom_separate_contribution",
+      "sector_neutral_rank_ic"
+    ],
+    "required_training_artifacts": [
+      "loss_curve.json",
+      "TRAIN_VALID_LOSS_CURVE.png",
+      "PER_HEAD_TRAIN_VALID_LOSS_CURVES.png",
+      "BEST_CHECKPOINT_GROUPED_METRICS.csv"
+    ]
+  },
+  "continuation_gate": {
+    "ridge_must_have_positive_daily_rank_ic": true,
+    "model_rank_ic_increment_vs_ridge_minimum": 0.002,
+    "top10_minus_middle_positive_and_above_ridge": true,
+    "top10_actual_absolute_return_positive": true,
+    "day_block_bootstrap_lower_bound_positive": true,
+    "february_and_march_no_rank_ic_sign_flip": true,
+    "bottom_only_improvement_forbidden": true,
+    "sanity_checks_must_pass": true,
+    "failure_action": "STOP_BEFORE_SHARED_MULTI_HORIZON"
+  },
+  "authority": {
+    "pre_april_source_read": true,
+    "overlay_materialization": true,
+    "baseline_fit": true,
+    "runtime_profile": true,
+    "stage_1_training": true,
+    "stage_1_checkpoint_selection": true,
+    "february_march_transfer_evaluation": true,
+    "conditional_stage_2_training": true,
+    "april_or_later_read": false,
+    "refit": false,
+    "strategy": false,
+    "backtest": false,
+    "paper_or_live_trading": false,
+    "order_generation": false,
+    "remote_push": false
+  }
+}
