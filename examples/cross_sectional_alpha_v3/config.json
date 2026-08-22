@@ -1,0 +1,113 @@
+{
+  "schema_version": "cross_sectional_alpha_v3_config_v1",
+  "experiment_id": "cross_sectional_alpha_v3",
+  "purpose": "COURAGE_ALIGNED_AVAILABLE_INFORMATION_FEATURE_RECONSTRUCTION_120M_TRAINING",
+  "immutable_v2_inputs": {
+    "v2_config": "examples/cross_sectional_alpha_v2/config.json",
+    "v2_config_sha256": "b58e2d14199532413bfeb9bd1c7370058b09ed13d03c2158fc24e7e9e2c383b3",
+    "v2_training_manifest": "artifacts/cross_sectional_alpha_v2/run_v3/training_120m/manifest.json",
+    "v2_training_manifest_sha256": "e3f4b90cd7513e57384597d06df8b80606aa451025e0f11e0a93d0782eeebe19",
+    "feature_probe_manifest": "artifacts/cross_sectional_alpha_v3/feature_reconstruction_probe_v1/manifest.json",
+    "feature_probe_manifest_sha256": "d2c8c38e77328271e201c81cb4611e49261122657d744141bb752271294d82f2",
+    "feature_probe_verification": "artifacts/cross_sectional_alpha_v3/feature_reconstruction_probe_v1/verification_manifest.json",
+    "feature_probe_verification_sha256": "9d9d1a75bf23890587f68850e6a880594d5a244d981da3a86a6b3dbb3d17cfe0"
+  },
+  "roots": {
+    "project_root": "/data1/lxl/workspace/datasets/.tmp/qlib",
+    "feature_overlay_root": "data/cross_sectional_alpha_v3/feature_overlay_v1",
+    "artifact_root": "artifacts/cross_sectional_alpha_v3/run_v1",
+    "documentation_root": "docs/cross_sectional_alpha_v3"
+  },
+  "population_and_target": {
+    "identity": "exact_v2_PIT_5_15_mainboard_population_and_120m_pool_relative_target",
+    "preserve_exact_v2_sample_rows": true,
+    "off_pool_history_remains_lookback_eligible": true,
+    "industry_component_and_stock_residual_targets": "exact_v2_identity"
+  },
+  "time_protocol": {
+    "train": ["2025-07-01", "2026-01-05"],
+    "select_valid": ["2026-01-05", "2026-02-02"],
+    "temporal_transfer": {
+      "february": ["2026-02-02", "2026-03-02"],
+      "march": ["2026-03-02", "2026-04-01"]
+    },
+    "signal_stride": 5,
+    "same_frozen_checkpoint_for_transfer": true,
+    "april_or_later_read": false
+  },
+  "features": {
+    "base": "exact_v2_dynamic12_slow5_and_industry_embedding",
+    "new_dynamic_order": [
+      "stock_minus_industry_return_20",
+      "stock_minus_pool_return_60",
+      "amount_20_industry_percentile",
+      "same_minute_t1_abnormal_amount",
+      "signed_trend_consistency_20",
+      "upside_downside_realized_vol_log_ratio_20",
+      "price_impact_proxy_20",
+      "jump_concentration_20"
+    ],
+    "dynamic_channels_total": 20,
+    "new_information_scope": "available_OHLCVA_only_no_funds_flow_buy_amount_tick_or_orderbook",
+    "seasonal_baseline": "strict_T_minus_1_prior_20_complete_sessions_same_stock_same_minute",
+    "new_feature_scaler": "train_only_q0.001_q0.999_clip_then_median_IQR",
+    "missingness": "explicit_finite_availability_mask_no_future_fill"
+  },
+  "model": {
+    "lookback": 480,
+    "patch_length": 30,
+    "patch_stride": 15,
+    "d_model": 64,
+    "encoder_layers": 2,
+    "attention_heads": 4,
+    "dropout": 0.1,
+    "outputs": ["industry_component", "stock_residual"],
+    "final_score": "sum_of_two_outputs",
+    "capacity_change": "input_channel_count_only_same_backbone_width_depth_and_heads_as_v2"
+  },
+  "loss": {
+    "final_pool_relative_huber_weight": 1.0,
+    "industry_component_huber_weight": 0.5,
+    "stock_residual_huber_weight": 0.5,
+    "within_signal_pairwise_logistic_weight": 0.2,
+    "pair_minimum_rank_distance": 0.4,
+    "pairwise_temperature": 1.0,
+    "huber_delta": 1.0
+  },
+  "training": {
+    "seed": 20260822,
+    "world_size": 8,
+    "batch_size_per_rank": 128,
+    "workers_per_rank": 8,
+    "precision": "BF16",
+    "epochs": 1,
+    "peak_learning_rate": 0.0001,
+    "warmup_fraction": 0.05,
+    "schedule": "linear_warmup_then_cosine_to_zero",
+    "weight_decay": 0.01,
+    "gradient_clip_norm": 1.0,
+    "validation_interval_steps": 250,
+    "full_fixed_valid_each_interval": true,
+    "validation_pairwise_population": "4096_deterministic_pairs_per_full_valid_signal_time",
+    "validation_pairwise_pairs_per_signal": 4096,
+    "validation_pairwise_seed": 20260822,
+    "sample_order": "shuffle_time_cells_then_stocks_inside_cell",
+    "selection": "maximum_daily_rank_ic_among_checkpoints_with_positive_top20_minus_middle_else_maximum_daily_rank_ic",
+    "save_best_and_latest_recovery_checkpoint": true
+  },
+  "evaluation": {
+    "segments": ["train", "select_valid", "february", "march"],
+    "primary": ["daily_rank_ic", "Top10_minus_Middle", "Top20_minus_Middle"],
+    "diagnostic": ["RMSE", "MAE", "ACC", "BAcc", "MCC", "AUC", "Top10_absolute", "actual_Top10_lift"],
+    "bootstrap": "5_session_moving_block_5000_replicates",
+    "compare_to": ["frozen_V2", "same_population_Ridge"]
+  },
+  "authority": {
+    "pre_april_feature_materialization": true,
+    "sanity_runtime_single_120m_training": true,
+    "february_march_transfer_evaluation": true,
+    "multi_horizon": false,
+    "april_or_later_read": false,
+    "refit_strategy_backtest_trading_remote_push": false
+  }
+}
