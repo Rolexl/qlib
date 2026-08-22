@@ -1,0 +1,34 @@
+{
+  "schema_version": "courage_strict_grouped_clocks_may_postterminal_evaluation_authorization_v2",
+  "operator_statement": "打开5月，因为我后面还有6-7-8月数据可用。",
+  "operator_statement_sha256": "96b6bc025b0279f75cf4f325293d9125df758c1250775bbbd2ee7bee2678459e",
+  "one_time_authorization": true,
+  "consumed_when_final_manifest_written": true,
+  "config": {
+    "path": "examples/absolute_return_grouped_clocks_v1/may_postterminal_evaluation_config_v2.json",
+    "sha256": "2296f3dd91b4279b28991221294e6c5045a0309a39e2d449ec8a5d988700f030"
+  },
+  "runner": {
+    "path": "examples/absolute_return_grouped_clocks_v1/evaluate_may_postterminal_v2.py",
+    "sha256": "11a1d9883faf3f4bdfaf1921b34369f74fb01b9fa5177ca1329be65807a598ad"
+  },
+  "authorities": {
+    "execution_authorized": true,
+    "accepted_may_provider_read_authorized": true,
+    "may_frozen_inference_authorized": true,
+    "may_metric_publication_authorized": true,
+    "source_materialization_authorized": false,
+    "provider_materialization_authorized": false,
+    "training_authorized": false,
+    "checkpoint_selection_authorized": false,
+    "scaler_fit_authorized": false,
+    "june_read_authorized": false,
+    "july_read_authorized": false,
+    "august_read_authorized": false,
+    "refit_authorized": false,
+    "strategy_authorized": false,
+    "backtest_authorized": false,
+    "trading_authorized": false,
+    "remote_push_authorized": false
+  }
+}

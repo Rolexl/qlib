@@ -1,0 +1,45 @@
+{
+  "schema_version": "courage_strict_grouped_clocks_may_postterminal_config_v1",
+  "experiment_id": "absolute_return_grouped_clocks_v1_may_postterminal_v1",
+  "purpose": "ONE_TIME_FROZEN_POST_TERMINAL_MAY_EVALUATION",
+  "operator_statement": "打开5月，因为我后面还有6-7-8月数据可用。",
+  "scope": ["2026-05-01", "2026-06-01"],
+  "checkpoint": {
+    "path": "artifacts/absolute_return_grouped_clocks_v1/run_v1/assembled_model.pt",
+    "sha256": "4b7c88ed6820e67f8aad3ba998905d6d7a426a239fc82a62eaf64dcdd182a8d9"
+  },
+  "april_terminal": {
+    "path": "artifacts/absolute_return_grouped_clocks_v1/run_v1/_terminal_manifest.json",
+    "decision": "FAIL_GROUPED_CLOCKS_DEVELOPMENT_STABILITY_GATE"
+  },
+  "runtime": {
+    "world_size": 8,
+    "batch_size_per_rank": 256,
+    "workers_per_rank": 8,
+    "precision": "BF16"
+  },
+  "evaluation": {
+    "primary": ["raw_rmse", "mae", "bias", "pearson"],
+    "diagnostic": ["direction_acc", "balanced_acc", "mcc", "auc", "rank_ic", "top_bottom_spread"],
+    "may_cannot_rescue_or_change_april_terminal_decision": true,
+    "checkpoint_or_model_selection_from_may": false
+  },
+  "authority": {
+    "execution_authorized": false,
+    "may_source_import_authorized": false,
+    "may_provider_materialization_authorized": false,
+    "may_frozen_inference_authorized": false,
+    "may_metric_publication_authorized": false,
+    "training_authorized": false,
+    "checkpoint_selection_authorized": false,
+    "scaler_fit_authorized": false,
+    "june_read_authorized": false,
+    "july_read_authorized": false,
+    "august_read_authorized": false,
+    "refit_authorized": false,
+    "strategy_authorized": false,
+    "backtest_authorized": false,
+    "trading_authorized": false,
+    "remote_push_authorized": false
+  }
+}

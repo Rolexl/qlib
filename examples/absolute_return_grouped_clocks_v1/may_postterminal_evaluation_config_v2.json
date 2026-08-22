@@ -1,0 +1,47 @@
+{
+  "schema_version": "courage_strict_grouped_clocks_may_postterminal_evaluation_config_v2",
+  "experiment_id": "absolute_return_grouped_clocks_v1_may_postterminal_v2",
+  "purpose": "READER_ADAPTER_ONLY_FOR_ACCEPTED_MAY_PROVIDER",
+  "operator_statement": "打开5月，因为我后面还有6-7-8月数据可用。",
+  "scope": ["2026-05-01", "2026-06-01"],
+  "v1_materialization_authorization": {
+    "path": "examples/absolute_return_grouped_clocks_v1/may_postterminal_authorization_20260821_v1.json",
+    "sha256": "958e104075a0263ac4d6a7cb0dd5be0035fc2495ebf5b3899fbe3c1c2ed1e3b2"
+  },
+  "source_manifest": {
+    "path": "data/absolute_return_direct_v1/may_postterminal_source/authorization-958e104075a0263ac4d6a7cb/_may_source_manifest.json",
+    "sha256": "27273805f85849621fc3b716f572f93affd87330b44ee649397a73ae74d6c48d"
+  },
+  "provider_catalog": {
+    "path": "data/absolute_return_direct_v1/may_postterminal_provider/authorization-958e104075a0263ac4d6a7cb/_courage_strict_v1_qlib_catalog.json",
+    "sha256": "3910b77745ba205449a441429339f38d3cc8ca747b70caebdab85e51bdda0441"
+  },
+  "checkpoint": {
+    "path": "artifacts/absolute_return_grouped_clocks_v1/run_v1/assembled_model.pt",
+    "sha256": "4b7c88ed6820e67f8aad3ba998905d6d7a426a239fc82a62eaf64dcdd182a8d9"
+  },
+  "reader_adapter": {
+    "disk_catalog_is_immutable": true,
+    "accepted_decision": "PASS_BOUNDED_MAY_POSTTERMINAL_PROVIDER",
+    "no_v1_reader_file_modified": true
+  },
+  "authority": {
+    "execution_authorized": false,
+    "accepted_may_provider_read_authorized": false,
+    "may_frozen_inference_authorized": false,
+    "may_metric_publication_authorized": false,
+    "source_materialization_authorized": false,
+    "provider_materialization_authorized": false,
+    "training_authorized": false,
+    "checkpoint_selection_authorized": false,
+    "scaler_fit_authorized": false,
+    "june_read_authorized": false,
+    "july_read_authorized": false,
+    "august_read_authorized": false,
+    "refit_authorized": false,
+    "strategy_authorized": false,
+    "backtest_authorized": false,
+    "trading_authorized": false,
+    "remote_push_authorized": false
+  }
+}

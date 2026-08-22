@@ -1,0 +1,56 @@
+{
+  "schema_version": "courage_strict_grouped_clocks_may_postterminal_evaluation_config_v4",
+  "experiment_id": "absolute_return_grouped_clocks_v1_may_postterminal_v4",
+  "purpose": "READER_ADAPTER_FOR_CORRECTED_MAY_LABEL_CUTOFF_PROVIDER",
+  "operator_statement": "打开5月，因为我后面还有6-7-8月数据可用。",
+  "scope": ["2026-05-01", "2026-06-01"],
+  "superseded_prepublication_failures": [
+    "V1_READER_DECISION_NOT_REGISTERED",
+    "V2_PROVIDER_ROLE_CUTOFF_LEFT_AT_2026_05_01"
+  ],
+  "v3_materialization_authorization": {
+    "path": "examples/absolute_return_grouped_clocks_v1/may_postterminal_authorization_20260821_v3.json",
+    "sha256": "824053b3bea48307585648fa8b650db1fa7420fb7dc3c7a58d2264a68c138eb6"
+  },
+  "source_manifest": {
+    "path": "data/absolute_return_direct_v1/may_postterminal_source/authorization-824053b3bea48307585648fa/_may_source_manifest.json",
+    "sha256": "a57229911bc1542aedf35aa7939be2a1720f64210c159645c6908f6f049759c0"
+  },
+  "provider_catalog": {
+    "path": "data/absolute_return_direct_v1/may_postterminal_provider/authorization-824053b3bea48307585648fa/_courage_strict_v1_qlib_catalog.json",
+    "sha256": "568ce9eefc885494befdbadf6081b82ddb659d7606f3736ffe73f5d64cf43cfc"
+  },
+  "checkpoint": {
+    "path": "artifacts/absolute_return_grouped_clocks_v1/run_v1/assembled_model.pt",
+    "sha256": "4b7c88ed6820e67f8aad3ba998905d6d7a426a239fc82a62eaf64dcdd182a8d9"
+  },
+  "label_gate": {
+    "role_cutoff": "2026-06-01T00:00:00+08:00",
+    "minimum_valid_rows_per_head": 1,
+    "observed_valid_rows": [437377, 436346, 435058, 432980, 412343, 405637, 380326]
+  },
+  "reader_adapter": {
+    "disk_catalog_is_immutable": true,
+    "accepted_decision": "PASS_BOUNDED_MAY_POSTTERMINAL_PROVIDER",
+    "no_v1_reader_file_modified": true
+  },
+  "authority": {
+    "execution_authorized": false,
+    "accepted_may_provider_read_authorized": false,
+    "may_frozen_inference_authorized": false,
+    "may_metric_publication_authorized": false,
+    "source_materialization_authorized": false,
+    "provider_materialization_authorized": false,
+    "training_authorized": false,
+    "checkpoint_selection_authorized": false,
+    "scaler_fit_authorized": false,
+    "june_read_authorized": false,
+    "july_read_authorized": false,
+    "august_read_authorized": false,
+    "refit_authorized": false,
+    "strategy_authorized": false,
+    "backtest_authorized": false,
+    "trading_authorized": false,
+    "remote_push_authorized": false
+  }
+}

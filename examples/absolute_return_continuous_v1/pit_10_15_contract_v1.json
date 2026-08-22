@@ -1,0 +1,67 @@
+{
+  "schema_version": "courage_strict_pit_10_15_contract_v1",
+  "experiment_id": "courage_strict_pit_10_15_v1",
+  "decision": "ACCEPT_10_15_AS_ONLY_NEXT_PIT_CANDIDATE",
+  "decision_date": "2026-08-21",
+  "source": {
+    "membership": "artifacts/absolute_return_direct_v1/stages/membership/authorization-160edba4da4838fc346a5e80/membership.parquet",
+    "membership_sha256": "df859c27f08f698d85592f3232f26b3b7b82789390c589e4a10fafb1dd26fca7",
+    "membership_manifest": "artifacts/absolute_return_direct_v1/stages/membership/authorization-160edba4da4838fc346a5e80/_c3_membership_manifest.json",
+    "membership_manifest_sha256": "f096c1bf599776850a7377fc18ea71f850a521e98571e20c680ccd0dea065888",
+    "audit_summary": "artifacts/absolute_return_continuous_v1/pit_pool_audit_v1/audit_summary.json",
+    "audit_summary_sha256": "24409c3236efd6a2947b6e2495ce4dd2469e5e4408eb9dacd853594758b472f6"
+  },
+  "unchanged_membership_semantics": {
+    "scope": "SSE_SZSE_mainboard_only",
+    "information_cutoff": "strict_T_minus_1_complete_session",
+    "turnover_rolling_sessions": 60,
+    "minimum_valid_observations": 50,
+    "aggregation": "arithmetic_mean",
+    "refresh": "daily"
+  },
+  "baseline_pool": {
+    "turnover_mean_60_percent": [5.0, 15.0],
+    "inclusive": "both",
+    "immutable_historical_baseline": true
+  },
+  "candidate_pool": {
+    "turnover_mean_60_percent": [10.0, 15.0],
+    "inclusive": "both",
+    "hysteresis": null,
+    "market_cap_hard_filter": null,
+    "industry_hard_filter": null,
+    "volatility_hard_filter": null,
+    "amount_hard_filter": null
+  },
+  "comparison_policy": {
+    "only_candidate": "10_15",
+    "forbidden_threshold_search": true,
+    "development_evidence_period": ["2026-01-05", "2026-04-01"],
+    "development_evidence_consumed": true,
+    "independent_comparison_period": null,
+    "same_features_model_loss_and_training_policy_required": true,
+    "report_all_seven_horizons": [5, 15, 30, 60, 120, 240, 480],
+    "required_metrics": [
+      "rmse",
+      "zero_rmse_skill",
+      "accuracy",
+      "balanced_accuracy",
+      "auc",
+      "rank_ic",
+      "daily_member_count",
+      "daily_churn",
+      "industry_concentration",
+      "market_cap_concentration"
+    ]
+  },
+  "authority": {
+    "candidate_membership_materialization_authorized": true,
+    "model_training_authorized": false,
+    "april_or_later_read_authorized": false,
+    "checkpoint_selection_authorized": false,
+    "refit_authorized": false,
+    "strategy_or_backtest_authorized": false,
+    "trading_authorized": false,
+    "remote_push_authorized": false
+  }
+}

@@ -1,0 +1,253 @@
+{
+  "schema_version": "absolute_return_experiment_catalog_v1",
+  "route": "absolute_future_gross_return_prediction",
+  "route_status": "index_calibrated_240_480_terminal_fail_no_residual_training_authorization",
+  "canonical_index": "docs/absolute_return/README.md",
+  "physical_relocation_performed": true,
+  "physical_relocation_date": "2026-08-22",
+  "legacy_payload_identities_preserved": true,
+  "migration_contract": "docs/absolute_return/PHYSICAL_MIGRATION_20260822.md",
+  "reason_legacy_payloads_preserved": "Frozen manifests, checkpoint schemas, configuration hashes, and evidence bytes remain provenance and are not rewritten.",
+  "experiments": [
+    {
+      "id": "absolute_return_direct_v1",
+      "legacy_id": "courage_strict_v1",
+      "category": "direct_absolute_return_baseline",
+      "target": "raw_future_gross_return",
+      "status": "historical_frozen_baseline",
+      "docs": "docs/absolute_return_direct_v1",
+      "artifacts": "artifacts/absolute_return_direct_v1",
+      "examples": "examples/absolute_return_direct_v1",
+      "model": "qlib/contrib/model/patchtst_absolute_return_direct_v1.py",
+      "trainer": "qlib/contrib/model/absolute_return_direct_v1.py",
+      "tests": "tests/absolute_return_direct_v1"
+    },
+    {
+      "id": "absolute_return_step_curve_v1",
+      "legacy_id": "courage_strict_v1_step_curve",
+      "category": "training_dynamics",
+      "target": "raw_future_gross_return",
+      "status": "diagnostic_complete_step_2000_not_promoted",
+      "docs": "docs/absolute_return_step_curve_v1",
+      "artifacts": "artifacts/absolute_return_step_curve_v1",
+      "examples": "examples/absolute_return_step_curve_v1",
+      "trainer": "qlib/contrib/model/absolute_return_step_curve_v1.py",
+      "tests": "tests/absolute_return_step_curve_v1"
+    },
+    {
+      "id": "absolute_return_grouped_clocks_v1",
+      "legacy_id": "courage_strict_v1_grouped_clocks",
+      "category": "training_dynamics",
+      "target": "raw_future_gross_return",
+      "status": "historical_failure_cross_period_instability",
+      "docs": "docs/absolute_return_grouped_clocks_v1",
+      "artifacts": "artifacts/absolute_return_grouped_clocks_v1",
+      "examples": "examples/absolute_return_grouped_clocks_v1",
+      "model": "qlib/contrib/model/patchtst_absolute_return_grouped_clocks_v1.py",
+      "trainer": "qlib/contrib/model/absolute_return_grouped_clocks_v1.py",
+      "tests": "tests/absolute_return_grouped_clocks_v1"
+    },
+    {
+      "id": "absolute_return_continuous_v1",
+      "legacy_id": "courage_strict_continuous_v1",
+      "category": "direct_absolute_return_baseline",
+      "target": "raw_future_gross_return",
+      "status": "fail_baseline_gate",
+      "docs": "docs/absolute_return_continuous_v1",
+      "artifacts": "artifacts/absolute_return_continuous_v1",
+      "examples": "examples/absolute_return_continuous_v1",
+      "trainer": "qlib/contrib/model/absolute_return_continuous_v1.py",
+      "tests": "tests/absolute_return_continuous_v1"
+    },
+    {
+      "id": "absolute_return_diagnostic_v1",
+      "legacy_id": "courage_strict_continuous_v1_diagnostic_v1",
+      "category": "evaluation_and_logging_infrastructure",
+      "target": "raw_future_gross_return",
+      "status": "fail_baseline_gate_diagnostics_complete",
+      "docs": "docs/absolute_return_diagnostic_v1",
+      "artifacts": "artifacts/absolute_return_diagnostic_v1",
+      "examples": "examples/absolute_return_continuous_v1",
+      "trainer": "qlib/contrib/model/absolute_return_continuous_v1.py",
+      "tests": "tests/absolute_return_continuous_v1"
+    },
+    {
+      "id": "absolute_return_pit_10_15_v1",
+      "legacy_id": "courage_strict_continuous_pit_10_15_v1",
+      "category": "universe_ablation",
+      "target": "raw_future_gross_return",
+      "status": "did_not_beat_5_15_same_population_comparator",
+      "docs": "docs/absolute_return_pit_10_15_v1",
+      "artifacts": "artifacts/absolute_return_pit_10_15_v1",
+      "examples": "examples/absolute_return_continuous_v1",
+      "trainer": "qlib/contrib/model/absolute_return_continuous_v1.py",
+      "tests": "tests/absolute_return_continuous_v1"
+    },
+    {
+      "id": "absolute_return_source_semantics_v2",
+      "legacy_id": "courage_strict_continuous_pit_10_15_source_semantics_v2",
+      "category": "data_semantics_ablation",
+      "target": "raw_future_gross_return",
+      "status": "near_parity_no_material_model_improvement",
+      "docs": "docs/absolute_return_source_semantics_v2",
+      "artifacts": "artifacts/absolute_return_source_semantics_v2",
+      "examples": "examples/absolute_return_continuous_v1",
+      "data_code": "qlib/contrib/data/absolute_return_direct_v1/feature_sequence_source_semantics_v2.py",
+      "trainer": "qlib/contrib/model/absolute_return_continuous_v1.py",
+      "tests": "tests/absolute_return_continuous_v1"
+    },
+    {
+      "id": "absolute_return_mse_v1",
+      "legacy_id": "courage_strict_continuous_pit_10_15_source_semantics_v2_mse_v1",
+      "category": "loss_ablation",
+      "target": "raw_future_gross_return",
+      "status": "rmse_improved_but_no_positive_zero_baseline_skill",
+      "docs": "docs/absolute_return_mse_v1",
+      "artifacts": "artifacts/absolute_return_mse_v1",
+      "examples": "examples/absolute_return_continuous_v1",
+      "trainer": "qlib/contrib/model/absolute_return_continuous_v1.py",
+      "tests": "tests/absolute_return_continuous_v1"
+    },
+    {
+      "id": "absolute_return_market_residual_v1",
+      "legacy_id": "courage_strict_v2_two_layer",
+      "category": "market_residual_decomposition",
+      "target": "market_common_plus_stock_excess_equals_raw_future_gross_return",
+      "status": "two_layer_replay_fail",
+      "docs": "docs/absolute_return_market_residual_v1",
+      "artifacts": "artifacts/absolute_return_market_residual_v1",
+      "examples": "examples/absolute_return_market_residual_v1",
+      "data_code": "qlib/contrib/data/absolute_return_market_residual_v1",
+      "model": "qlib/contrib/model/patchtst_absolute_return_market_residual_v1.py",
+      "trainer": "qlib/contrib/model/absolute_return_market_residual_v1.py",
+      "tests": "tests/absolute_return_market_residual_v1"
+    },
+    {
+      "id": "absolute_return_market_residual_multirate_v1",
+      "legacy_id": "courage_strict_v2_multirate",
+      "category": "market_residual_decomposition",
+      "target": "market_common_plus_stock_excess_equals_raw_future_gross_return",
+      "status": "fail_multirate_stability_gate",
+      "docs": "docs/absolute_return_market_residual_multirate_v1",
+      "artifacts": "artifacts/absolute_return_market_residual_multirate_v1",
+      "examples": "examples/absolute_return_market_residual_multirate_v1",
+      "data_code": "qlib/contrib/data/absolute_return_market_residual_v1",
+      "model": "qlib/contrib/model/patchtst_absolute_return_market_residual_v1.py",
+      "trainer": "qlib/contrib/model/absolute_return_market_residual_multirate_v1.py",
+      "tests": "tests/absolute_return_market_residual_multirate_v1"
+    },
+    {
+      "id": "absolute_return_market_state_v1",
+      "category": "causal_market_common_return_gate",
+      "target": "equal_weight_pit_pool_market_common_absolute_return",
+      "status": "fail_market_common_return_gate_early_stop_origin_2026_01",
+      "docs": "docs/absolute_return_market_state_v1",
+      "artifacts": "artifacts/absolute_return_market_state_v1",
+      "examples": "examples/absolute_return_market_state_v1",
+      "data_code": "qlib/contrib/data/absolute_return_market_state_v1.py",
+      "model": "qlib/contrib/model/patchtst_absolute_return_market_state_v1.py",
+      "trainer": "qlib/contrib/model/absolute_return_market_state_v1.py",
+      "tests": "tests/absolute_return_market_state_v1"
+    },
+    {
+      "id": "absolute_return_index_market_state_v1",
+      "category": "external_index_causal_market_common_return_gate",
+      "target": "equal_weight_pit_pool_market_common_absolute_return",
+      "status": "superseded_segment_local_target_maturity_not_applied",
+      "docs": "docs/absolute_return_index_market_state_v1",
+      "artifacts": "artifacts/absolute_return_index_market_state_v1",
+      "examples": "examples/absolute_return_index_market_state_v1",
+      "data_code": "qlib/contrib/data/absolute_return_index_market_state_v1.py",
+      "model": "qlib/contrib/model/patchtst_absolute_return_index_market_state_v1.py",
+      "trainer": "qlib/contrib/model/absolute_return_index_market_state_v1.py",
+      "tests": "tests/absolute_return_index_market_state_v1",
+      "supersession": "docs/absolute_return_index_market_state_v1/SEGMENT_MATURITY_SUPERSESSION.md"
+    },
+    {
+      "id": "absolute_return_index_target_alignment_v1",
+      "category": "diagnostic_index_target_alignment",
+      "target": "equal_weight_pit_pool_market_common_absolute_return",
+      "status": "pass_target_alignment_diagnostic_future_information_not_deployable",
+      "docs": "docs/absolute_return_index_target_alignment_v1",
+      "artifacts": "artifacts/absolute_return_index_target_alignment_v1",
+      "examples": "examples/absolute_return_index_target_alignment_v1",
+      "data_code": "qlib/contrib/data/absolute_return_index_target_alignment_v1.py",
+      "tests": "tests/absolute_return_index_target_alignment_v1"
+    },
+    {
+      "id": "absolute_return_index_calibrated_240_480_v1",
+      "category": "time_safe_index_market_common_return_gate",
+      "target": "equal_weight_pit_pool_market_common_absolute_return",
+      "status": "fail_index_calibrated_240_480_gate_early_stop_origin_2026_01",
+      "docs": "docs/absolute_return_index_calibrated_240_480_v1",
+      "artifacts": "artifacts/absolute_return_index_calibrated_240_480_v1",
+      "examples": "examples/absolute_return_index_calibrated_240_480_v1",
+      "data_code": "qlib/contrib/data/absolute_return_index_calibrated_240_480_v1.py",
+      "model": "qlib/contrib/model/patchtst_absolute_return_index_calibrated_240_480_v1.py",
+      "trainer": "qlib/contrib/model/absolute_return_index_calibrated_240_480_v1.py",
+      "tests": "tests/absolute_return_index_calibrated_240_480_v1"
+    },
+    {
+      "id": "absolute_return_market_feature_rebuild_v1",
+      "category": "paired_market_common_return_feature_rebuild",
+      "target": "equal_weight_pit_pool_market_common_absolute_return",
+      "status": "fail_market_feature_rebuild_gate",
+      "docs": "docs/absolute_return_market_feature_rebuild_v1",
+      "artifacts": "artifacts/absolute_return_market_feature_rebuild_v1",
+      "examples": "examples/absolute_return_market_feature_rebuild_v1",
+      "data_code": "qlib/contrib/data/absolute_return_market_feature_rebuild_v1.py",
+      "model": "qlib/contrib/model/patchtst_absolute_return_market_feature_rebuild_v1.py",
+      "trainer": "qlib/contrib/model/absolute_return_market_feature_rebuild_v1.py"
+    },
+    {
+      "id": "absolute_return_residual_feature_rebuild_v1",
+      "category": "independent_stock_residual_feature_rebuild",
+      "target": "stock_absolute_return_minus_pit_pool_market_common_return",
+      "status": "fail_residual_absolute_magnitude_gate_rank_diagnostic_positive",
+      "docs": "docs/absolute_return_residual_feature_rebuild_v1",
+      "artifacts": "artifacts/absolute_return_residual_feature_rebuild_v1",
+      "examples": "examples/absolute_return_residual_feature_rebuild_v1",
+      "data_code": "qlib/contrib/data/absolute_return_residual_feature_rebuild_v1.py",
+      "model": "qlib/contrib/model/patchtst_absolute_return_residual_feature_rebuild_v1.py",
+      "trainer": "qlib/contrib/model/absolute_return_residual_feature_rebuild_v1.py"
+    }
+  ],
+  "embedded_diagnostics": [
+    {
+      "id": "absolute_return_state_baseline_v1",
+      "legacy_id": "state_baseline_hypothesis_v1",
+      "parent_experiment": "absolute_return_continuous_v1",
+      "status": "causal_state_estimator_fail",
+      "report": "docs/absolute_return_continuous_v1/STATE_BASELINE_DIAGNOSTIC_V1.md",
+      "artifacts": "artifacts/absolute_return_continuous_v1/state_baseline_hypothesis_v1"
+    },
+    {
+      "id": "absolute_return_state_oracle_attribution_v2",
+      "legacy_id": "state_baseline_attribution_v2",
+      "parent_experiment": "absolute_return_continuous_v1",
+      "status": "common_baseline_error_present_causal_state_estimator_fail",
+      "report": "docs/absolute_return_continuous_v1/STATE_BASELINE_ATTRIBUTION_V2.md",
+      "artifacts": "artifacts/absolute_return_continuous_v1/state_baseline_attribution_v2"
+    },
+    {
+      "id": "absolute_return_sanity_checks_v1",
+      "legacy_id": "sanity_checks_v1",
+      "parent_experiment": "absolute_return_continuous_v1",
+      "status": "label_and_memorization_pass_shuffled_label_no_reproducible_leakage",
+      "report": "docs/absolute_return_continuous_v1/SANITY_CHECK_REPORT.md",
+      "artifacts": "artifacts/absolute_return_continuous_v1/sanity_checks_v1"
+    },
+    {
+      "id": "absolute_return_march_drift_v1",
+      "legacy_id": "march_drift_closure_v1",
+      "parent_experiment": "absolute_return_continuous_v1",
+      "status": "diagnostic_complete",
+      "report": "docs/absolute_return_continuous_v1/MARCH_DRIFT_DIAGNOSTIC_CLOSURE.md",
+      "artifacts": "artifacts/absolute_return_continuous_v1/march_drift_closure_v1"
+    }
+  ],
+  "excluded_route": {
+    "id": "cross_sectional_stock_selection",
+    "reason": "Separate objective and separate chat ownership; Rank IC diagnostics inside absolute-return experiments do not change route identity."
+  }
+}

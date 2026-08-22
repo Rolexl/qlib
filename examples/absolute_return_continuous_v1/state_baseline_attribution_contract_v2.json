@@ -1,0 +1,58 @@
+{
+  "schema_version": "courage_strict_continuous_state_baseline_attribution_contract_v2",
+  "source_experiment_id": "absolute_return_continuous_v1",
+  "v1_manifest": "artifacts/absolute_return_continuous_v1/state_baseline_hypothesis_v1/_manifest.json",
+  "v1_manifest_sha256": "ae652887153411864a6d1859b6c6bdf4d1dc11c3949c186b56fabefd8878b079",
+  "v1_metrics": "artifacts/absolute_return_continuous_v1/state_baseline_hypothesis_v1/candidate_metrics.csv",
+  "v1_metrics_sha256": "c71ad7100414a86614f12522ffdf7ed8bf177697878e38babf440d42792149ab",
+  "v1_decision": "artifacts/absolute_return_continuous_v1/state_baseline_hypothesis_v1/decision.json",
+  "v1_decision_sha256": "51e4c2007c20ed3814e810ceb25dc2ab328cd0d4349a244f3fbcf13760b567c4",
+  "v1_causal_baselines": "artifacts/absolute_return_continuous_v1/state_baseline_hypothesis_v1/causal_market_baselines.csv",
+  "v1_causal_baselines_sha256": "81aca30dc3545c8e2e90889f59883a5e72661361f82d9a6b1bdac8ab4e49794f",
+  "january_predictions": "artifacts/absolute_return_continuous_v1/run_v1/origin_2026_01/valid_evaluation/valid_predictions_and_targets.parquet",
+  "january_predictions_sha256": "36e38dcc03f8d280a381d471038670fca8ac16b545659c871eecda2e9686727f",
+  "february_predictions": "artifacts/absolute_return_continuous_v1/run_v1/origin_2026_01/frozen_temporal_transfer/origin_2026_02/predictions_and_targets.parquet",
+  "february_predictions_sha256": "c0047881736d7870810002ec34df23cf6a790d4da5579b2b5d204370b021c923",
+  "march_predictions": "artifacts/absolute_return_continuous_v1/run_v1/origin_2026_01/frozen_temporal_transfer/origin_2026_03/predictions_and_targets.parquet",
+  "march_predictions_sha256": "5b5f9413c47b7720216001a3e2d4b8d9f19440159817481d06037f09518b33b5",
+  "evaluator": "examples/absolute_return_continuous_v1/evaluate_state_baseline_attribution_v2.py",
+  "evaluator_sha256": "eb92233b74316fccf2c4e71e8c0883f10e13f6eb9902573580cd38acb0847de4",
+  "scope": {
+    "read_before_exclusive": "2026-04-01",
+    "oracle_is_diagnostic_only": true,
+    "april_or_later_read": false
+  },
+  "oracle": {
+    "definition": "model_same_timestamp_cross_sectional_residual_plus_realized_same_timestamp_cross_sectional_target_mean",
+    "future_label_used": true,
+    "training_or_deployment_eligible": false
+  },
+  "bootstrap": {
+    "unit": "trading_day",
+    "circular_block_days": 3,
+    "draws": 5000,
+    "seed_base": 20260822
+  },
+  "decision_gate": {
+    "oracle_each_period_equal_head_skill_vs_raw_strictly_positive": true,
+    "oracle_each_period_minimum_positive_horizons_vs_raw": 4,
+    "causal_state_gate_reused_from_v1": true,
+    "automatic_retraining_authorized": false
+  },
+  "outputs": {
+    "artifact_root": "artifacts/absolute_return_continuous_v1/state_baseline_attribution_v2",
+    "documentation": "docs/absolute_return_continuous_v1/STATE_BASELINE_ATTRIBUTION_V2.md"
+  },
+  "authority": {
+    "read_existing_pre_april_predictions": true,
+    "train_model": false,
+    "select_or_promote_checkpoint": false,
+    "use_oracle_for_training_or_deployment": false,
+    "read_april_or_later": false,
+    "refit": false,
+    "strategy": false,
+    "backtest": false,
+    "trading": false,
+    "remote_push": false
+  }
+}
