@@ -1,0 +1,43 @@
+{
+  "schema_version": "absolute_return_residual_feature_rebuild_contract_v1",
+  "experiment_id": "absolute_return_residual_feature_rebuild_v1",
+  "target": "stock future gross return minus same-signal-time PIT-pool future common return",
+  "target_role": "diagnostic and independently trainable stock residual; not an executable return by itself",
+  "horizons_minutes": [240, 480],
+  "input": {
+    "stock_minute_channels": 12,
+    "stock_slow_t_minus_1_channels": 5,
+    "effective_dated_industry_embedding": true,
+    "market_conditioning_channels": 54,
+    "market_channel_components": "6 PIT aggregates + 25 broad-index + 15 ETF primitives + 8 unique-industry distribution states"
+  },
+  "segments": {
+    "train": ["2025-07-01", "2025-11-03"],
+    "valid_select": ["2025-11-03", "2025-12-01"],
+    "calibration_unused": ["2025-12-01", "2026-01-05"],
+    "evaluation": ["2026-01-05", "2026-02-02"]
+  },
+  "model": "separate stock PatchTST and market PatchTST encoders, late fusion, two residual return heads",
+  "training": {
+    "seed": 20260822,
+    "world_size": 8,
+    "batch_size_per_rank": 64,
+    "global_batch_size": 512,
+    "workers_per_rank": 8,
+    "precision": "BF16",
+    "learning_rate": 0.0003,
+    "weight_decay": 0.01,
+    "validation_steps": [250, 500, 1000, 1500, 2000],
+    "fixed_valid_select_sample": 100000,
+    "loss": "equal-head standardized Huber",
+    "checkpoint_selector": "fixed valid_select sample equal-head residual Huber"
+  },
+  "evaluation": {
+    "population": "full January split-local mature stock samples",
+    "baselines": ["zero", "train mean", "train median", "residual momentum/reversal", "train-only sampled terminal Ridge"],
+    "metrics": ["RMSE skill", "MAE", "bias", "ACC", "BAcc", "MCC", "AUC", "Pearson", "daily cross-sectional Rank IC", "day-block bootstrap"]
+  },
+  "combination_rule": "do not combine with a market prediction unless both independent branches pass their gates",
+  "april_2026_or_later_read": false,
+  "refit_strategy_backtest_trading_remote_push": false
+}
