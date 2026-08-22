@@ -1,0 +1,62 @@
+{
+  "schema_version": "cross_sectional_alpha_v2_auction_conditional_filter_contract_v1",
+  "experiment_id": "cross_sectional_alpha_v2",
+  "purpose": "FINAL_NO_TRAINING_AUCTION_FILTER_INSIDE_FROZEN_MODEL_HIGH_SCORE_REGION",
+  "inputs": {
+    "auction_probe_manifest": "artifacts/cross_sectional_alpha_v2/run_v3/auction_univariate_probe/manifest.json",
+    "auction_probe_manifest_sha256": "09d8c36beb339220fe0e2b38328f72198f8fc13351c3be2f14b0fa437d076e5d",
+    "auction_probe_verification": "artifacts/cross_sectional_alpha_v2/run_v3/auction_univariate_probe/verification_manifest.json",
+    "auction_probe_verification_sha256": "952c204869f573c5fb0a03c5509b4b8cc63a27ed856c35bb3f89ce2da1b15887",
+    "auction_features": "artifacts/cross_sectional_alpha_v2/run_v3/auction_univariate_probe/auction_features_by_symbol_day.parquet",
+    "auction_features_sha256": "1459088df24544f9f22fa4c6ee5896689d28b5d308e9b415bb52cb9328eafb99",
+    "train_direction_selection": "artifacts/cross_sectional_alpha_v2/run_v3/auction_univariate_probe/train_direction_selection.csv",
+    "train_direction_selection_sha256": "811d7488421cc2cf92d1accaf53a5a055d8b46e494c4a740555d40fc2219aea0",
+    "prediction_sha256": {
+      "select_valid": "db0c77cf99eaac96e8b5a93e5cc27b48009b99442c8a185ab9690c1d733074ed",
+      "february": "bbeb763bbafb11fc25ea8dc054c71c670d3d7d1fefe38d50b398a883fc74a765",
+      "march": "fea829e627b6b13a042001a923652f56a56a646a47434b56c117e3d760d667df"
+    }
+  },
+  "segments": ["select_valid", "february", "march"],
+  "features": [
+    "auction_volume_over_T_minus_1_daily_volume",
+    "auction_amount_over_T_minus_1_market_cap"
+  ],
+  "selection": {
+    "base_score": "frozen_final_prediction",
+    "base_rank": "within_signal_rank_method_first_symbol_position_tie_break",
+    "conditional_rank": "within_candidate_rank_method_first_symbol_position_tie_break",
+    "top10": "base_top20_then_upper_half_by_train_frozen_auction_direction",
+    "top20": "base_top40_then_upper_half_by_train_frozen_auction_direction",
+    "middle_reference": "base_score_percentile_40_to_60_inclusive",
+    "threshold_search": false,
+    "feature_combination": false,
+    "transfer_direction_refit": false
+  },
+  "metrics": {
+    "target": "same_frozen_120m_pool_relative_return",
+    "bootstrap_block_sessions": 5,
+    "bootstrap_replicates": 5000,
+    "bootstrap_seed": 20260824,
+    "reported": [
+      "conditional_minus_middle",
+      "original_minus_middle",
+      "conditional_minus_original",
+      "conditional_absolute_return",
+      "actual_top10_lift",
+      "selection_overlap_and_change"
+    ]
+  },
+  "qualification": {
+    "all_segments_conditional_top10_and_top20_mean_positive": true,
+    "all_segments_conditional_top10_and_top20_block_lower_positive": true,
+    "january_and_march_top10_and_top20_delta_mean_nonnegative": true,
+    "february_top10_and_top20_delta_mean_positive": true,
+    "pass_earns": "ONE_BOUNDED_EXPLICIT_AUCTION_STATE_INCREMENTAL_EXPERIMENT_PROPOSAL_ONLY",
+    "failure_decision": "STOP_CURRENT_OHLCVA_AUCTION_CONDITIONAL_ROUTE_NO_V3"
+  },
+  "training": false,
+  "checkpoint_selection_or_promotion": false,
+  "april_or_later_model_population": false,
+  "multi_horizon_refit_strategy_backtest_trading_remote_push": false
+}
