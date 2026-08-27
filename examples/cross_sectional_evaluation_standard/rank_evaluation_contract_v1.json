@@ -1,0 +1,185 @@
+{
+  "schema_version": "cross_sectional_rank_evaluation_contract_v1",
+  "status": "ACCEPTED_REPOSITORY_WIDE_CROSS_SECTIONAL_EVALUATION_RULE",
+  "applies_to_experiment_prefix": "cross_sectional_",
+  "metric_aggregation": {
+    "level_1": "complete_signal_time_cross_section",
+    "level_2": "equal_weight_within_official_trading_date",
+    "level_3": "equal_weight_across_dates_in_segment",
+    "row_pooled_global_ic_forbidden": true
+  },
+  "population_identity": {
+    "score_all_full_signal_time_pit_members": true,
+    "freeze_score_percentile_and_topk_before_outcome_mask": true,
+    "outcome_observability_only_controls_payoff_and_supervision": true,
+    "rerank_after_future_outcome_filter_forbidden": true,
+    "unique_key": ["calendar_index", "symbol_position"]
+  },
+  "required_baselines": {
+    "ranking": ["same_population_train_only_rank_ridge"],
+    "when_return_head_exists": [
+      "zero",
+      "train_mean",
+      "train_median",
+      "stock_ret_5_momentum",
+      "stock_ret_5_reversal",
+      "train_only_return_ridge",
+      "period_majority_direction"
+    ]
+  },
+  "required_metric_families": {
+    "population": [
+      "sessions",
+      "signal_timestamps",
+      "full_pit_rows",
+      "population_size_quantiles",
+      "outcome_coverage",
+      "bucket_coverage",
+      "empty_bucket_rate",
+      "low_coverage_rate_lt_0p8",
+      "member_retention",
+      "industry_hhi"
+    ],
+    "broad_ranking": [
+      "daily_rank_ic_mean",
+      "daily_rank_ic_median",
+      "daily_rank_ic_std",
+      "daily_icir_unannualized",
+      "positive_ic_day_count_and_rate",
+      "four_contiguous_block_rank_ic",
+      "robust_rank_score_median_minus_0p5_mad",
+      "rank_ic_block_bootstrap_interval",
+      "full_score_pct_vs_observed_target_pct",
+      "pearson_ic_diagnostic"
+    ],
+    "top_tail": [
+      "top10_target",
+      "top20_target",
+      "middle_target",
+      "bottom10_target",
+      "top10_minus_middle",
+      "top20_minus_middle",
+      "d10_minus_d1",
+      "decile_monotonicity",
+      "winner_lift_10_20",
+      "loser_lift_10_20",
+      "winner_minus_loser_lift",
+      "tail_block_bootstrap_interval"
+    ],
+    "rank_ridge_increment": [
+      "paired_daily_rank_ic_delta",
+      "paired_daily_top10_delta",
+      "paired_daily_top20_delta",
+      "paired_block_bootstrap",
+      "candidate_win_day_rate",
+      "score_rank_correlation",
+      "top10_top20_overlap_and_jaccard"
+    ],
+    "rank_direction": [
+      "top_half_accuracy",
+      "top_half_balanced_accuracy",
+      "top_half_auc",
+      "top_half_mcc",
+      "top_bottom_half_precision_recall",
+      "predicted_top_half_rate",
+      "daily_bacc_mcc"
+    ],
+    "return_head_if_present": [
+      "rmse",
+      "mae",
+      "huber",
+      "bias",
+      "pearson",
+      "spearman",
+      "rmse_skill_by_baseline",
+      "rmse_skill_vs_best_preregistered_baseline",
+      "prediction_target_moments_and_quantiles",
+      "prediction_std_over_target_std",
+      "accuracy_majority_excess_bacc_auc_mcc_recalls_up_rate"
+    ],
+    "stability_and_exposure": [
+      "daily_metrics",
+      "first_second_half",
+      "contiguous_blocks",
+      "worst_block",
+      "sign_flip_count",
+      "date_minute_industry_turnover_size_volatility_groups",
+      "within_industry_and_sector_neutral_metrics",
+      "score_factor_exposure",
+      "feature_availability_conditioning"
+    ]
+  },
+  "bootstrap": {
+    "unit": "official_trading_date",
+    "preferred_method": "circular_moving_block_or_stationary_bootstrap",
+    "default_block_length_sessions": 5,
+    "default_replicates": 5000,
+    "fixed_seed_required": true,
+    "paired_for_comparator": true,
+    "one_sided_lower_quantile": 0.05,
+    "two_sided_interval_quantiles": [0.025, 0.975],
+    "small_segment_sensitivity_when_sessions_lt_two_blocks": true,
+    "noncircular_edge_weight_bias_must_be_disclosed": true
+  },
+  "checkpoint_selector": {
+    "selection_data": "fixed_select_valid_only",
+    "overall_daily_rank_ic_strictly_positive": true,
+    "contiguous_blocks": 4,
+    "minimum_positive_rank_blocks": 3,
+    "overall_top20_minus_middle_minimum": 0.0,
+    "top20_role": "guardrail_not_maximized",
+    "robust_score": "median_block_rank_ic_minus_0p5_mad",
+    "near_best": "exact_block_resampling_one_se",
+    "near_best_choice": "earliest_step",
+    "top10_participates": false,
+    "fallback": false,
+    "no_eligible_result": "NO_SELECTABLE_CHECKPOINT"
+  },
+  "verdicts": {
+    "broad_ranking": ["PASS", "REAL_BUT_WEAK", "FAIL"],
+    "top_tail_selection": ["PASS", "UNSTABLE", "FAIL"],
+    "return_point_forecast": ["PASS", "WEAK_CALIBRATION_ONLY", "FAIL", "NOT_APPLICABLE"],
+    "nonlinear_model_increment": ["PASS", "FAIL"]
+  },
+  "required_outputs": [
+    "evaluation_summary.json",
+    "signal_metrics.parquet",
+    "daily_metrics.csv",
+    "block_metrics.csv",
+    "decile_metrics.csv",
+    "tail_metrics.csv",
+    "rank_direction_metrics.csv",
+    "comparator_paired_bootstrap.csv",
+    "grouped_metrics.csv",
+    "score_exposure_metrics.csv",
+    "checkpoint_selection.csv",
+    "loss_curve.json",
+    "TRAIN_VALID_LOSS_CURVE.png",
+    "PER_HEAD_TRAIN_VALID_LOSS_CURVES.png",
+    "training_and_evaluation_report.md",
+    "manifest.json"
+  ],
+  "conditional_outputs": {
+    "when_return_head_exists": [
+      "point_and_direction_metrics.csv"
+    ]
+  },
+  "required_sanity_checks_for_new_pipeline_or_major_change": [
+    "fixed_sample_overfit_256_to_1024",
+    "independent_label_recomputation",
+    "initialization_only_and_multiseed_shuffled_label_null",
+    "full_signal_ddp_equivalence_and_finite_gradient",
+    "exact_resume",
+    "score_bucket_before_outcome_mask"
+  ],
+  "authority": {
+    "new_data_read": false,
+    "training": false,
+    "checkpoint_selection_change_for_frozen_runs": false,
+    "refit": false,
+    "strategy": false,
+    "backtest": false,
+    "trading": false,
+    "remote_push": false
+  }
+}
