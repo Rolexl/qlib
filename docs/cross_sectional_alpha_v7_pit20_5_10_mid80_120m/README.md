@@ -14,4 +14,3 @@ pool-dependent Feature、Label、scaler 和 percentile 随新 Pool 因果重算�
 5. [推理数据说明](INFERENCE_DATA.md)
 
 Artifact：`artifacts/cross_sectional_alpha_v7_pit20_5_10_mid80_120m/run_v1/training_120m/`。
-

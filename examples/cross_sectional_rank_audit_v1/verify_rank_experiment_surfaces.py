@@ -112,4 +112,3 @@ def verify() -> dict[str, object]:
 
 if __name__ == "__main__":
     print(json.dumps(verify(), ensure_ascii=False, indent=2, sort_keys=True))
-

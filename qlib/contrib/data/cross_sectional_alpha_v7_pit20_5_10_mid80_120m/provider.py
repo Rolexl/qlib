@@ -12,8 +12,13 @@ from typing import Any
 import numpy as np
 import pandas as pd
 
-from qlib.contrib.data.absolute_return_direct_v1.feature_sequence_source_semantics_v2 import _load_symbol_v2
-from qlib.contrib.data.absolute_return_direct_v1.minute_absolute_return_c4_features_v1 import STOCK_FEATURES, build_slow_context_v1
+from qlib.contrib.data.cross_sectional_alpha_v5_infra_clean_120m.feature_kernels import (
+    STOCK_FEATURES,
+    build_slow_context_v1,
+)
+from qlib.contrib.data.cross_sectional_alpha_v5_infra_clean_120m.source_kernels import (
+    load_symbol_source_v2,
+)
 from qlib.contrib.data.cross_sectional_alpha_v5_infra_clean_120m.provider import SourceSemanticsV2MinuteProvider, sha256_file
 
 
@@ -117,7 +122,7 @@ def build_supplement(
         quarantine_dates = pd.to_datetime(quarantines.loc[quarantines["instrument"].eq(symbol), "factor_change_date"]).dt.normalize()
         event_offsets = np.array(sorted({date_start[date] for date in pd.concat([event_dates, quarantine_dates]) if date in date_start}), dtype=np.int64)
         quarantine_offsets = np.array(sorted({date_start[date] for date in quarantine_dates if date in date_start}), dtype=np.int64)
-        values, available, missing_mask, _ = _load_symbol_v2(symbol=symbol, item=item, axis=axis, status=status_by_symbol.get(symbol, status.iloc[0:0]), event_offsets=event_offsets, quarantine_offsets=quarantine_offsets, start="2025-04-01", end="2026-04-01")
+        values, available, missing_mask, _ = load_symbol_source_v2(symbol=symbol, item=item, axis=axis, status=status_by_symbol.get(symbol, status.iloc[0:0]), event_offsets=event_offsets, quarantine_offsets=quarantine_offsets, start="2025-04-01", end="2026-04-01")
         matrix = np.zeros((len(FIELDS), len(axis)), dtype=np.float32)
         for feature_index, feature in enumerate(DYNAMIC):
             base_row = 3 * feature_index

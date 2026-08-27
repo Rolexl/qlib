@@ -73,4 +73,3 @@ V5/V7 的 `prediction` 是最终收益 score，并额外保留 `industry_predict
 - April 及以后保持未读；
 - 所有 Rank 指标遵循 [统一 Rank 评测标准](../CROSS_SECTIONAL_RANK_EVALUATION_STANDARD.md)；
 - 后续实验交付前必须通过机器 surface verifier。
-

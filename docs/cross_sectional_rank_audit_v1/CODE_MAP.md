@@ -8,28 +8,31 @@
    signal-time 人口与 outcome observability 语义。
 2. [`V5 materialization.py`](../../qlib/contrib/data/cross_sectional_alpha_v5_infra_clean_120m/materialization.py)：
    VWAP1 outcome、pool/industry center 与 target component。
-3. [`V7 provider.py`](../../qlib/contrib/data/cross_sectional_alpha_v7_pit20_5_10_mid80_120m/provider.py)：
+3. [`feature_kernels.py`](../../qlib/contrib/data/cross_sectional_alpha_v5_infra_clean_120m/feature_kernels.py)
+   与 [`source_kernels.py`](../../qlib/contrib/data/cross_sectional_alpha_v5_infra_clean_120m/source_kernels.py)：
+   rank 路线自包含的因果分钟 Feature 与不可变源读取内核；不 import absolute-return 实验包。
+4. [`V7 provider.py`](../../qlib/contrib/data/cross_sectional_alpha_v7_pit20_5_10_mid80_120m/provider.py)：
    PIT20 5%--10% candidate-mid80 与按新池重算的分钟 provider。
-4. [`V7 materialization.py`](../../qlib/contrib/data/cross_sectional_alpha_v7_pit20_5_10_mid80_120m/materialization.py)：
+5. [`V7 materialization.py`](../../qlib/contrib/data/cross_sectional_alpha_v7_pit20_5_10_mid80_120m/materialization.py)：
    新池的物化、purge、身份和 scaler 输入。
-5. [`V7 dataset.py`](../../qlib/contrib/data/cross_sectional_alpha_v7_pit20_5_10_mid80_120m/dataset.py)：
+6. [`V7 dataset.py`](../../qlib/contrib/data/cross_sectional_alpha_v7_pit20_5_10_mid80_120m/dataset.py)：
    sequence 读取、mask 与完整 signal batch。
 
 ## B. 模型与执行
 
-6. [`cross_sectional_alpha_v5_backbone.py`](../../qlib/contrib/model/cross_sectional_alpha_v5_backbone.py)：
+7. [`cross_sectional_alpha_v5_backbone.py`](../../qlib/contrib/model/cross_sectional_alpha_v5_backbone.py)：
    V5 自包含的 `HierarchicalTinyPatchTST` backbone、模型几何与输入不变量。
-7. [`cross_sectional_alpha_v5.py`](../../qlib/contrib/model/cross_sectional_alpha_v5.py)：global gather、完整
+8. [`cross_sectional_alpha_v5.py`](../../qlib/contrib/model/cross_sectional_alpha_v5.py)：global gather、完整
    signal pairwise 与损失基础函数。
-8. [`cross_sectional_alpha_v5_execution.py`](../../qlib/contrib/model/cross_sectional_alpha_v5_execution.py)：
+9. [`cross_sectional_alpha_v5_execution.py`](../../qlib/contrib/model/cross_sectional_alpha_v5_execution.py)：
    logical signal update、DDP、验证、checkpoint 与 exact resume。
 
 ## C. 四种 objective
 
-9. [`V8A rank target`](../../qlib/contrib/model/cross_sectional_alpha_v8_rank_target.py)
-10. [`V8B listwise`](../../qlib/contrib/model/cross_sectional_alpha_v8b_listwise.py)
-11. [`V8C SoftRank`](../../qlib/contrib/model/cross_sectional_alpha_v8c_softrank.py)
-12. [`V8D LambdaRank`](../../qlib/contrib/model/cross_sectional_alpha_v8d_lambdarank.py)
+10. [`V8A rank target`](../../qlib/contrib/model/cross_sectional_alpha_v8_rank_target.py)
+11. [`V8B listwise`](../../qlib/contrib/model/cross_sectional_alpha_v8b_listwise.py)
+12. [`V8C SoftRank`](../../qlib/contrib/model/cross_sectional_alpha_v8c_softrank.py)
+13. [`V8D LambdaRank`](../../qlib/contrib/model/cross_sectional_alpha_v8d_lambdarank.py)
 
 训练入口分别为：
 
@@ -40,11 +43,11 @@
 
 ## D. 基线与评测
 
-13. [`evaluate_rank_ridge.py`](../../examples/cross_sectional_alpha_v8a_rank_target_120m/evaluate_rank_ridge.py)：
+14. [`evaluate_rank_ridge.py`](../../examples/cross_sectional_alpha_v8a_rank_target_120m/evaluate_rank_ridge.py)：
     同人口 Rank-Ridge。
-14. [`evaluate_standard_rank.py`](../../examples/cross_sectional_alpha_v8_objective_study/evaluate_standard_rank.py)：
+15. [`evaluate_standard_rank.py`](../../examples/cross_sectional_alpha_v8_objective_study/evaluate_standard_rank.py)：
     统一冻结评测实现。
-15. [`CROSS_SECTIONAL_RANK_EVALUATION_STANDARD.md`](../CROSS_SECTIONAL_RANK_EVALUATION_STANDARD.md)：
+16. [`CROSS_SECTIONAL_RANK_EVALUATION_STANDARD.md`](../CROSS_SECTIONAL_RANK_EVALUATION_STANDARD.md)：
     仓库级评测合同。
 
 ## E. 机器合同和结果

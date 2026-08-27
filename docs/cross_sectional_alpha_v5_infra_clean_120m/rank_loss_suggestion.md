@@ -1,6 +1,6 @@
 # 横截面预测 Loss 设计建议与后续实验方案
 
-> **核心结论**  
+> **核心结论**
 > 当前 V5 Loss 适合作为 infrastructure-clean 基线，也适合用于“只检验新 PIT 池”的 V7 对照实验；但若未来单独研究横截面排序目标，建议优先测试 **Rank Target Regression**，其次是 **Listwise / SoftRank**，再考虑 **LambdaRank**。V6 已证明：简单提高 pairwise 或 Top-tail 权重并不能稳定解决问题。
 
 ## 适用范围
@@ -38,7 +38,7 @@ $$
 
 ## 1.2 主要局限
 
-> **已确认的梯度失衡**  
+> **已确认的梯度失衡**
 > 旧 V5 Loss 的 weighted regression gradient norm 约为 weighted pairwise 的 **56.9 倍**；两者 cosine 约 **+0.445**，说明主要问题是监督强度失衡，而不是明显方向冲突。
 
 - 训练目标仍以收益回归为主，而最终产品主要使用横截面排序，训练目标与使用目标存在一定错位。
@@ -191,7 +191,7 @@ $$
 
 # 4. 与当前 V7 新 PIT 实验的关系
 
-> **当前不应更改 Loss**  
+> **当前不应更改 Loss**
 > V7 的科学问题是“新 PIT population 是否改善横截面 alpha”。为了隔离 PIT 变量，V7 应继续使用 V5 Feature、模型与 Loss；所有依赖 Pool 的 Feature、Label、行业分解、pairwise percentile 和 Train scaler 按新 Pool 重算，但 Loss 本身不变。
 
 只有当新 PIT population 的有效性被单独评估清楚后，才值得另开 Ranking Objective Study。否则 PIT 与 Loss 同时变化，无法判断改善来自何处。

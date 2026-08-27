@@ -116,4 +116,3 @@ V8 objective study：
 历史 V5--V8 使用 Top20-first selector。未来实验应使用仓库 Stable-Rank selector：先满足宽 Rank IC 与跨时间块
 稳定性，Top20 只作非负 guard，不再选择 January 单月 tail 峰值。历史 checkpoint 没有完整的 all-step 逐日预测与
 权重，不能事后冒充完成 Stable-Rank 重选。
-

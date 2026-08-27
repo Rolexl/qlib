@@ -23,8 +23,8 @@ import pandas as pd
 import pyarrow as pa
 import pyarrow.parquet as pq
 
-from qlib.contrib.data.absolute_return_direct_v1.feature_sequence_source_semantics_v2 import (
-    _merge_opening_auction_vectorized,
+from qlib.contrib.data.cross_sectional_alpha_v5_infra_clean_120m.source_kernels import (
+    merge_opening_auction_vectorized,
 )
 
 
@@ -208,7 +208,7 @@ def _raw_axis_arrays(
     maximum_trade_date = (
         str(pd.to_datetime(bars["trade_date"]).max().date()) if source_rows else None
     )
-    merged = _merge_opening_auction_vectorized(bars) if not bars.empty else bars
+    merged = merge_opening_auction_vectorized(bars) if not bars.empty else bars
     length = len(axis)
     result = {
         field: np.full(length, np.nan, dtype=np.float64)

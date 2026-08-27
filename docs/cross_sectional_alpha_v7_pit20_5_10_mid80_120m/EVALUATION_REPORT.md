@@ -7,4 +7,3 @@
 
 V7 只回答“更近期、更窄、更同质的 turnover universe 是否改善整套系统”，不能解释成同人口模型优于 V5。
 PatchTST 没有形成跨期稳定的同人口 Ridge 增量，正式 FAIL 不变。
-

@@ -11,8 +11,10 @@
   "files": [
     {"path": "qlib/contrib/data/cross_sectional_alpha_v5_infra_clean_120m/population.py", "role": "complete_population_and_observability", "sha256": "c28b59746b831d21a0a7ae38324e9ef3c0f247b16ef665d4773c10e3c6058ec3"},
     {"path": "qlib/contrib/data/cross_sectional_alpha_v5_infra_clean_120m/materialization.py", "role": "label_and_target_components", "sha256": "ac516e54ec525c259ea5b48fd73063cad43aef1510ff03e986790da45cc2ab52"},
-    {"path": "qlib/contrib/data/cross_sectional_alpha_v7_pit20_5_10_mid80_120m/provider.py", "role": "pit_and_feature_provider", "sha256": "8da120942ffa21c6c7f2ff9167538fd52190c21ac333e798fb74fcba1fe6e064"},
-    {"path": "qlib/contrib/data/cross_sectional_alpha_v7_pit20_5_10_mid80_120m/materialization.py", "role": "v7_materialization", "sha256": "d1f6cbe393e583f98748a1f1a17d987a27919222fbf0061ace0452820ff5d2f2"},
+    {"path": "qlib/contrib/data/cross_sectional_alpha_v5_infra_clean_120m/feature_kernels.py", "role": "rank_local_causal_feature_kernels", "sha256": "1299ed473cfcf1ffd6857f3464a8c62a451d1967357b16cc7ea45e9d97e144d0"},
+    {"path": "qlib/contrib/data/cross_sectional_alpha_v5_infra_clean_120m/source_kernels.py", "role": "rank_local_immutable_source_adapter", "sha256": "08897d2442ddc370b1dd90132970df61a0da6d9b2566c1f72a4da986c1625f3f"},
+    {"path": "qlib/contrib/data/cross_sectional_alpha_v7_pit20_5_10_mid80_120m/provider.py", "role": "pit_and_feature_provider", "sha256": "ab7bf98b677c53da81c3b2876d0ef48177ef2c0800600b867f98e4ca9ba37d6e"},
+    {"path": "qlib/contrib/data/cross_sectional_alpha_v7_pit20_5_10_mid80_120m/materialization.py", "role": "v7_materialization", "sha256": "fbcbfb3b3ca1648f4e8e6c87f8664019e89e659915f5dbf55694b65b5021b1b3"},
     {"path": "qlib/contrib/data/cross_sectional_alpha_v7_pit20_5_10_mid80_120m/dataset.py", "role": "v7_sequence_dataset", "sha256": "f4a88dd9b64b6d53dee8c7e3f00e187d92c86e4ed8b9ce4abe29d9b6e9361e80"},
     {"path": "qlib/contrib/model/cross_sectional_alpha_v5_backbone.py", "role": "self_contained_v5_backbone", "sha256": "3c2dc9c36c999b7d84bb78acfba8f3dd647ab363ebde7edfd85987c6875f560a"},
     {"path": "qlib/contrib/model/cross_sectional_alpha_v5.py", "role": "global_pairwise_primitives", "sha256": "b53f3589ffb9c937c38bbe1062501230ec89cf5fe912cd15d924a3d12092900e"},
@@ -28,16 +30,16 @@
     {"path": "examples/cross_sectional_alpha_v8c_softrank_120m/train.py", "role": "v8c_training_entry", "sha256": "64ed4fa1ddfce85923b553dd317f65e06e2ff093372af0b39eca2b5490ba2e26"},
     {"path": "examples/cross_sectional_alpha_v8d_lambdarank_120m/train.py", "role": "v8d_training_entry", "sha256": "a847483d673d10b3467750df27efb9e4981ed0797e24ada52306ce052617e289"},
     {"path": "examples/cross_sectional_alpha_v8_objective_study/evaluate_standard_rank.py", "role": "standard_frozen_evaluator", "sha256": "fb6f393759bd8c1f526efef48b6026b27aaa0d7d5f13be05cba6c3a1c9c31b8d"},
-    {"path": "docs/CROSS_SECTIONAL_RANK_EVALUATION_STANDARD.md", "role": "repository_rank_evaluation_standard", "sha256": "db1393ea6e6ac4eb6b21150a116780cf738ae23b6e5495276f558015fa0b2c21"},
+    {"path": "docs/CROSS_SECTIONAL_RANK_EVALUATION_STANDARD.md", "role": "repository_rank_evaluation_standard", "sha256": "a30f7b1643194ad3d7ff3f5378550d288c3f73ec4205ed8ceacb8e063f0870a1"},
     {"path": "docs/cross_sectional_alpha_v7_pit20_5_10_mid80_120m/EXPERIMENT_CONTRACT.md", "role": "v7_human_contract", "sha256": "2f7116ec67484971c763dbfb0123de4231552b70e322ce7d35ddfb8c176b8ad6"},
     {"path": "docs/cross_sectional_alpha_v7_pit20_5_10_mid80_120m/POPULATION_AND_BASELINE_AUDIT.md", "role": "v7_population_and_ridge_audit", "sha256": "66c92a4c8af64a4ac55dc5f253c79e49f71073fe27596fec41aba1fba2fa5268"},
     {"path": "docs/cross_sectional_alpha_v8_objective_study/IMPLEMENTATION_PLAN.md", "role": "v8_objective_contract", "sha256": "0727f5c1b7be65098a8aad1afe1d2c213d027e1e554ef414402378407dc70fb3"},
     {"path": "docs/cross_sectional_alpha_v8_objective_study/STANDARD_RANK_EVALUATION.md", "role": "v8_standard_evaluation_report", "sha256": "fad55436e64f69a25d63b955e0a7976f64d86bcd68ce5e2fc32bca71903fd8e4"},
     {"path": "docs/cross_sectional_rank_audit_v1/V5_BACKBONE_MIGRATION.md", "role": "pre_v5_dependency_removal_equivalence_evidence", "sha256": "db6281e0681cad232cbb4dcdd08dc123fe597548e87d4aeaa347b6ff197e7f45"},
-    {"path": "docs/cross_sectional/RANK_EXPERIMENT_DOCUMENT_AND_INFERENCE_STANDARD.md", "role": "uniform_document_and_inference_contract", "sha256": "da0b1495393d8c699facf051542f9849ee4bd5335bd22aba1a8717e66334cca9"},
-    {"path": "docs/cross_sectional/RANK_EXPERIMENT_CATALOG.md", "role": "uniform_human_experiment_catalog", "sha256": "f34a5828a2d7956699ea7ad219c7b89dc084ae48b9f941b9028d579485fc994f"},
+    {"path": "docs/cross_sectional/RANK_EXPERIMENT_DOCUMENT_AND_INFERENCE_STANDARD.md", "role": "uniform_document_and_inference_contract", "sha256": "c1e818327f4749d765027418f9bbe88105db2eba38bb0fd7fd498a7b57a4073e"},
+    {"path": "docs/cross_sectional/RANK_EXPERIMENT_CATALOG.md", "role": "uniform_human_experiment_catalog", "sha256": "1e2b25913c82940a3b9d8699bde835a1689e0432c89ac6f631582466b2b813ed"},
     {"path": "examples/cross_sectional_rank_audit_v1/rank_experiment_surfaces.json", "role": "uniform_machine_experiment_registry", "sha256": "f44053d4cd63dabdeb7b296dcc3ad6415b3eb90298de56cd5737b9bdfb02e51d"},
-    {"path": "examples/cross_sectional_rank_audit_v1/verify_rank_experiment_surfaces.py", "role": "uniform_surface_verifier", "sha256": "2322dc67388de206a1e2846b2b1239eb01d65f2d030c331d7292ce980da2079a"}
+    {"path": "examples/cross_sectional_rank_audit_v1/verify_rank_experiment_surfaces.py", "role": "uniform_surface_verifier", "sha256": "3d11ea8407ee7b2fb48ad1c19f18f06e92a8cb9e05cf780361d44bd8b810978b"}
   ],
   "boundaries": {
     "latest_permitted_data": "2026-03-31",

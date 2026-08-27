@@ -14,4 +14,3 @@
 - [V8A--D 标准 Rank 评测](../cross_sectional_alpha_v8_objective_study/STANDARD_RANK_EVALUATION.md)
 - [V8A--D 最终比较](../cross_sectional_alpha_v8_objective_study/FINAL_COMPARISON.md)
 - [机器 surface registry](../../examples/cross_sectional_rank_audit_v1/rank_experiment_surfaces.json)
-

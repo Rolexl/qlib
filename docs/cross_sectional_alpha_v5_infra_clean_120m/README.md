@@ -14,4 +14,3 @@ V5 是当前 Rank 路线的最早阅读起点：它冻结完整 signal-time PIT 
 5. [诊断闭环](DIAGNOSTIC_CLOSURE.md)
 
 Artifact：`artifacts/cross_sectional_alpha_v5_infra_clean_120m/run_v1/training_120m/`。
-

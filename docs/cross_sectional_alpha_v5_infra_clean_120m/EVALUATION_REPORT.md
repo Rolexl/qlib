@@ -8,4 +8,3 @@
 
 V5 的三层结论是：raw point forecast `FAIL`、宽截面排序 `REAL_BUT_WEAK`、Top-tail selection `FAIL`。该文件只统一
 入口，不重新计算指标或改变冻结结论。
-

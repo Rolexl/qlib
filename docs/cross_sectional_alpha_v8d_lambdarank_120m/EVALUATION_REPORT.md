@@ -6,4 +6,3 @@
 - 与 V8A--C 及 Rank-Ridge 的统一冻结评测：[STANDARD_RANK_EVALUATION.md](../cross_sectional_alpha_v8_objective_study/STANDARD_RANK_EVALUATION.md)
 
 统一结论：宽截面排序 `REAL_BUT_WEAK`，Top-tail、return point forecast 和 nonlinear Ridge increment 均 `FAIL`。
-

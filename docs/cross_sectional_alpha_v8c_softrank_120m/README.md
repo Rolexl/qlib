@@ -8,4 +8,3 @@ V8C 固定 V7 人口、Feature、Label、模型容量和训练协议，只替换
 [训练报告](TRAINING_REPORT.md) → [统一评测](EVALUATION_REPORT.md) → [推理数据](INFERENCE_DATA.md)。
 
 Artifact：`artifacts/cross_sectional_alpha_v8c_softrank_120m/run_v1/training_120m/`。
-

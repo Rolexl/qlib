@@ -9,4 +9,3 @@ Canonical 根目录：`artifacts/cross_sectional_alpha_v8c_softrank_120m/run_v1/
 | March Development | `march_predictions.parquet` | 658,152 |
 
 `prediction`/`rank_prediction` 是 Rank score；return head 是辅助诊断。统一派生指标位于 V8 objective study artifact。
-

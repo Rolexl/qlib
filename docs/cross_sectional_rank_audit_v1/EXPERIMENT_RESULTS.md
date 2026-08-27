@@ -47,4 +47,3 @@ FAIL。四个弱 return head 的 RMSE skill 均为负，prediction dispersion �
 2. 缩小 PIT universe 能改变 tail 条件分布，但没有让 PatchTST 稳定超过 Ridge。
 3. Pointwise、listwise、SoftRank 和 LambdaRank 均未修复 February tail；不能再把问题归因于单一 Loss。
 4. 下一轮若继续，主动变量应是真正新增的 PIT 信息或明确的时变状态；先做 Ridge 条件增量探针，不直接训练 V9。
-

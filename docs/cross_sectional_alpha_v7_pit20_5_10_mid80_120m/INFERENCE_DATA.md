@@ -13,4 +13,3 @@ TopK 身份必须先在完整人口冻结，再用 `price_outcome_observed` 计�
 
 逐日、逐 signal、decile 和点预测摘要使用统一命名；同人口 Ridge 位于 `run_v1/comparators/ridge/`。
 `best_select_valid_predictions.parquet` 只是兼容副本。
-

@@ -15,7 +15,7 @@ import pyarrow as pa
 import pyarrow.parquet as pq
 
 from qlib.contrib.data.cross_sectional_alpha_v5_infra_clean_120m.materialization import compute_target_components
-from qlib.contrib.data.absolute_return_direct_v1.minute_absolute_return_c4_features_v1 import (
+from qlib.contrib.data.cross_sectional_alpha_v5_infra_clean_120m.feature_kernels import (
     SECTOR_FEATURES,
     STOCK_FEATURES,
     compute_sector_features_day_v1,

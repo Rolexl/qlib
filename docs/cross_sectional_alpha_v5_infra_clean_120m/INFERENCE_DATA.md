@@ -14,4 +14,3 @@ Canonical 根目录：`artifacts/cross_sectional_alpha_v5_infra_clean_120m/run_v
 对应逐日、逐 signal 和 decile 文件分别为 `{segment}_global_daily_metrics.csv`、
 `{segment}_global_signal_metrics.csv` 和 `{segment}_outcome_score_decile_signal_metrics.csv`。
 `best_select_valid_predictions.parquet` 只是兼容副本，不是独立推理时段。
-

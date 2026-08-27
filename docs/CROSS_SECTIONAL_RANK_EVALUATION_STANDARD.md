@@ -1,7 +1,7 @@
 # 横截面 Rank 模型统一评测标准
 
-版本：`cross_sectional_rank_evaluation_standard_v1.0.0`  
-状态：`ACCEPTED_REPOSITORY_WIDE_CROSS_SECTIONAL_EVALUATION_RULE`  
+版本：`cross_sectional_rank_evaluation_standard_v1.0.0`
+状态：`ACCEPTED_REPOSITORY_WIDE_CROSS_SECTIONAL_EVALUATION_RULE`
 适用范围：本仓库今后所有正式 `cross_sectional_*` 模型、基线与冻结迁移评测。
 
 本标准继承既有收益回归基线闭环、方向诊断、逐日稳定性、Sanity Check和训练产物规则，并增加
