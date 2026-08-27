@@ -1,0 +1,59 @@
+{
+  "april_or_later_read": false,
+  "checks": {
+    "all_nonboundary_signals_have_100_observed": true,
+    "minimum_period_coverage_90_percent": true,
+    "pair_capacity_on_supervised_signals": true,
+    "pre_april_only": true,
+    "sub_100_observability_confined_to_source_boundary_slots_115_235": true,
+    "train_select_target_end_purged": true
+  },
+  "decision": "PASS_V7_STAGE2_OUTCOME_AND_PURGE_AUDIT_READY_FOR_FEATURE_MATERIALIZATION",
+  "experiment_id": "cross_sectional_alpha_v7_pit20_5_10_mid80_120m",
+  "finalization_mode": "byte_verified_existing_outputs_no_market_source_reread",
+  "industry_identity_repair": {
+    "decision": "PASS_V7_SIGNAL_TIME_DETAILED_INDUSTRY_ID_REPAIR",
+    "known_row_rate": 0.9930330538658725,
+    "membership_changed": false,
+    "minute_source_reread": false,
+    "new_semantics": "effective_dated_daily_industry.industry_code_in_accepted_vocabulary",
+    "old_semantics": "sector_level2_code_in_detailed_industry_vocabulary_yielded_unknown"
+  },
+  "latest_target_time": "2026-03-31 14:59:00",
+  "model_training_executed": false,
+  "outputs": {
+    "industry_vocabulary.json": {
+      "bytes": 2891,
+      "sha256": "42bb16412e760df552025023c4c54ad52a7b42ec5fefbedfa5bdca562b0be9bd"
+    },
+    "period_outcome_metrics.csv": {
+      "bytes": 502,
+      "sha256": "0310db0e2ccab9b413dd88288511c4537a359b38725da2eebc81df064a438100"
+    },
+    "population_outcomes_120m.parquet": {
+      "bytes": 99830798,
+      "sha256": "2e054031095cb4964bc21f088bf9d224d96801db2c33b6b7ba7b9533cfcbaedb"
+    },
+    "signal_outcome_pair_metrics.csv": {
+      "bytes": 433290,
+      "sha256": "290002d56e68d3dae2fb411d0f454bd9dfb60b7688d34bce9cb85bd36dd466cd"
+    }
+  },
+  "population_rows": 5673648,
+  "purge": {
+    "first_select_signal_offset": 44640,
+    "removed_train_population_rows": 11544,
+    "removed_train_signal_slots": 24,
+    "rule": "max_train_label_end_time_strictly_before_first_select_signal_time"
+  },
+  "schema_version": "cross_sectional_alpha_v7_outcome_audit_manifest_v1",
+  "signals": 8640,
+  "source_classes": {
+    "canonical_bounded": 2483,
+    "governed_relocation": 41
+  },
+  "sub_100_signal_count": 181,
+  "sub_100_signal_policy": "retain_full_PIT_population_zero_target_supervision_no_threshold_reduction",
+  "symbols": 2524,
+  "target_minimum_pool_members": 100
+}

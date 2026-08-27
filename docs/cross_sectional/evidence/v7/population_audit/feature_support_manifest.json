@@ -1,0 +1,18 @@
+{
+  "april_or_later_read": false,
+  "dates": [
+    "2025-06-27",
+    "2025-06-30"
+  ],
+  "decision": "PASS_V7_CAUSAL_480M_FEATURE_SUPPORT_MEMBERSHIP",
+  "experiment_id": "cross_sectional_alpha_v7_pit20_5_10_mid80_120m",
+  "lookback_only_not_training_population": true,
+  "membership_sha256": "34270309fca3c9fb30e6695d746eacc24bbd0f6886bad679ef93f5e976bc1cfe",
+  "model_training_executed": false,
+  "population_contract_sha256": "3884822280b8c675fb15cbc0f407d20fa5db207c3649194fbe98bb242e827b30",
+  "provider_membership_rows": 120531,
+  "provider_membership_sha256": "ddbfc46893c211716e612f6be360b497a7db6736cf689cf16613c073f4a647b9",
+  "rows": 1032,
+  "schema_version": "cross_sectional_alpha_v7_feature_support_membership_v1",
+  "symbols": 555
+}

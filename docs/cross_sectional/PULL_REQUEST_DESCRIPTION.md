@@ -67,6 +67,7 @@ Top20 winner selection。下一轮主动变量应当是真正新增的 PIT 信�
 - `docs/cross_sectional_rank_audit_v1/SYSTEM_CONTRACT.md`
 - `docs/cross_sectional_rank_audit_v1/EXPERIMENT_RESULTS.md`
 - `docs/cross_sectional_rank_audit_v1/KNOWN_LIMITATIONS.md`
+- `docs/cross_sectional/evidence/README.md`
 
 机器审计 manifest 固定了权威审阅文件及其 SHA-256 身份。
 
@@ -79,5 +80,5 @@ Rank 范围直接 import absolute-return：0
 ```
 
 Skipped 测试依赖可选 CUDA/NCCL 或正式运行资源；CPU/Gloo DDP objective 等价性和 exact-resume
-测试已经通过。原始数据、checkpoint 和冻结 prediction 不提交到 Git；本地 artifact surface verifier
-需要配套的未提交实验产物。
+测试已经通过。V5/V7/V8 的轻量原始诊断 JSON/CSV/日志已经提交在 `docs/cross_sectional/evidence/`；
+原始数据、checkpoint 和冻结 prediction 不提交到 Git，本地 artifact surface verifier 仍需要配套的受治理实验产物。

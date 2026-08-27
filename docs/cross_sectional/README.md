@@ -29,3 +29,4 @@ V5 之前的历史版本、已停止的损失支线、旧 `courage_strict_*` 以
 - [统一 Rank 评测标准](../CROSS_SECTIONAL_RANK_EVALUATION_STANDARD.md)
 - [历史清理与恢复记录](../cross_sectional_rank_audit_v1/CLEANUP_AND_RECOVERY.md)
 - [V5 backbone 等价迁移证据](../cross_sectional_rank_audit_v1/V5_BACKBONE_MIGRATION.md)
+- [V5/V7/V8 原始诊断证据](evidence/README.md)

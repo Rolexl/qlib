@@ -1,0 +1,5 @@
+period,rows,period_mature_rows,action_crossing_rows,entry_suspended_rows,target_suspended_rows,entry_locked_rows,target_locked_rows,both_locked_rows,entry_price_valid_rows,target_price_valid_rows,price_outcome_observed_rows
+train,7301712,7276152,8424,0,0,152156,151574,72793,7067474,7088503,6874262
+january,1034064,1007304,528,0,0,32812,33378,16685,1003648,1007035,957255
+february,707328,707328,240,0,0,19506,18715,9698,686341,688559,670973
+march,1226880,1226880,72,0,0,24233,23745,10537,1191778,1195749,1165568
