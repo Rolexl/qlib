@@ -1,0 +1,68 @@
+{
+  "schema_version": "cross_sectional_rank_experiment_surfaces_v1",
+  "documentation_standard": "docs/cross_sectional/RANK_EXPERIMENT_DOCUMENT_AND_INFERENCE_STANDARD.md",
+  "canonical_segments": ["select_valid", "february", "march"],
+  "unread_cutoff": "2026-04-01",
+  "experiments": [
+    {
+      "experiment_id": "cross_sectional_alpha_v5_infra_clean_120m",
+      "score_semantics": "final_return_score_with_industry_and_residual_components",
+      "docs_dir": "docs/cross_sectional_alpha_v5_infra_clean_120m",
+      "artifact_dir": "artifacts/cross_sectional_alpha_v5_infra_clean_120m/run_v1/training_120m",
+      "decision": "FAIL_V5_INFRA_CLEAN_STOP_NO_MULTI_HORIZON_NO_APRIL",
+      "best_step": 2000,
+      "rows": {"select_valid": 1007304, "february": 707328, "march": 1226880},
+      "required_score_columns": ["prediction", "industry_prediction", "residual_prediction"]
+    },
+    {
+      "experiment_id": "cross_sectional_alpha_v7_pit20_5_10_mid80_120m",
+      "score_semantics": "final_return_score_with_industry_and_residual_components",
+      "docs_dir": "docs/cross_sectional_alpha_v7_pit20_5_10_mid80_120m",
+      "artifact_dir": "artifacts/cross_sectional_alpha_v7_pit20_5_10_mid80_120m/run_v1/training_120m",
+      "decision": "FAIL_V7_PIT_HYPOTHESIS_STOP_NO_SWEEP_NO_APRIL",
+      "best_step": 1000,
+      "rows": {"select_valid": 610896, "february": 524352, "march": 658152},
+      "required_score_columns": ["prediction", "industry_prediction", "residual_prediction"]
+    },
+    {
+      "experiment_id": "cross_sectional_alpha_v8a_rank_target_120m",
+      "score_semantics": "rank_score_with_auxiliary_return_head",
+      "docs_dir": "docs/cross_sectional_alpha_v8a_rank_target_120m",
+      "artifact_dir": "artifacts/cross_sectional_alpha_v8a_rank_target_120m/run_v1/training_120m",
+      "decision": "FAIL_V8A_RANK_TARGET_STOP_NO_WEIGHT_SEARCH_NO_APRIL",
+      "best_step": 2250,
+      "rows": {"select_valid": 610896, "february": 524352, "march": 658152},
+      "required_score_columns": ["prediction", "rank_prediction", "return_prediction", "return_prediction_scaled", "target_percentile"]
+    },
+    {
+      "experiment_id": "cross_sectional_alpha_v8b_listwise_120m",
+      "score_semantics": "rank_score_with_auxiliary_return_head",
+      "docs_dir": "docs/cross_sectional_alpha_v8b_listwise_120m",
+      "artifact_dir": "artifacts/cross_sectional_alpha_v8b_listwise_120m/run_v1/training_120m",
+      "decision": "FAIL_V8B_LISTWISE_STOP_NO_TEMPERATURE_OR_WEIGHT_SEARCH_NO_APRIL",
+      "best_step": 1250,
+      "rows": {"select_valid": 610896, "february": 524352, "march": 658152},
+      "required_score_columns": ["prediction", "rank_prediction", "return_prediction", "return_prediction_scaled", "target_percentile"]
+    },
+    {
+      "experiment_id": "cross_sectional_alpha_v8c_softrank_120m",
+      "score_semantics": "rank_score_with_auxiliary_return_head",
+      "docs_dir": "docs/cross_sectional_alpha_v8c_softrank_120m",
+      "artifact_dir": "artifacts/cross_sectional_alpha_v8c_softrank_120m/run_v1/training_120m",
+      "decision": "FAIL_V8C_SOFT_SPEARMAN_STOP_NO_APPROXIMATION_OR_WEIGHT_SEARCH_NO_APRIL",
+      "best_step": 250,
+      "rows": {"select_valid": 610896, "february": 524352, "march": 658152},
+      "required_score_columns": ["prediction", "rank_prediction", "return_prediction", "return_prediction_scaled", "target_percentile"]
+    },
+    {
+      "experiment_id": "cross_sectional_alpha_v8d_lambdarank_120m",
+      "score_semantics": "rank_score_with_auxiliary_return_head",
+      "docs_dir": "docs/cross_sectional_alpha_v8d_lambdarank_120m",
+      "artifact_dir": "artifacts/cross_sectional_alpha_v8d_lambdarank_120m/run_v1/training_120m",
+      "decision": "FAIL_V8D_LAMBDARANK_NDCG20_STOP_NO_SEMANTIC_OR_WEIGHT_SEARCH_NO_APRIL",
+      "best_step": 250,
+      "rows": {"select_valid": 610896, "february": 524352, "march": 658152},
+      "required_score_columns": ["prediction", "rank_prediction", "return_prediction", "return_prediction_scaled", "target_percentile"]
+    }
+  ]
+}
