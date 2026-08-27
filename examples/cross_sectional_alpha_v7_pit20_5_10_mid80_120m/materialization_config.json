@@ -1,0 +1,29 @@
+{
+  "schema_version": "cross_sectional_alpha_v7_materialization_config_v1",
+  "experiment_id": "cross_sectional_alpha_v7_pit20_5_10_mid80_120m",
+  "scope": {
+    "periods": {
+      "train": ["2025-07-01", "2026-01-05"],
+      "january": ["2026-01-05", "2026-02-02"],
+      "february": ["2026-02-02", "2026-03-02"],
+      "march": ["2026-03-02", "2026-04-01"]
+    },
+    "end_exclusive": "2026-04-01",
+    "april_or_later_read": false
+  },
+  "roots": {
+    "audit": "artifacts/cross_sectional_alpha_v7_pit20_5_10_mid80_120m/population_audit_v1",
+    "supplement": "data/cross_sectional_alpha_v7_pit20_5_10_mid80_120m/provider_supplement_v1",
+    "materialized": "data/cross_sectional_alpha_v7_pit20_5_10_mid80_120m/materialization_v1"
+  },
+  "provider": {
+    "base_catalog_sha256": "b1670f45e4edb9d5d777db61823d5c0d84387ebc1171377eb0cda3154ea56847"
+  },
+  "features": {
+    "lookback": 480,
+    "dynamic_order": ["stock_ret_1", "stock_ret_5", "stock_vwap_bias_20", "stock_high_low_range_20", "stock_realized_vol_20", "stock_volume_ratio_20", "stock_amount_ratio_20", "pool_ret_1_mean", "pool_positive_breadth_1", "sector_ret_5_median", "sector_positive_breadth_1", "sector_amount_ratio_20_median"],
+    "slow_order": ["daily_ret_5", "daily_ma20_bias", "daily_vol_20", "turnover_t1", "market_cap_log"]
+  },
+  "target": {"horizon": 120, "minimum_pool_members": 100, "minimum_industry_members": 5},
+  "authority": {"materialization": true, "training": false, "april_or_later_read": false, "strategy": false, "backtest": false, "trading": false, "remote_push": false}
+}
