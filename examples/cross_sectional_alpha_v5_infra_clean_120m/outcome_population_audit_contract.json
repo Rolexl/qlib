@@ -1,0 +1,117 @@
+{
+  "schema_version": "cross_sectional_alpha_v5_outcome_population_audit_v1",
+  "experiment_id": "cross_sectional_alpha_v5_infra_clean_120m",
+  "contract_role": "AUDIT_ONLY_NO_TRAINING",
+  "purpose": "NO_TRAINING_120M_SIGNAL_TIME_PIT_OUTCOME_POPULATION_AUDIT",
+  "accepted_outcome_contract": "PRICE_RETURN_ALPHA_EXISTENCE_WITH_OBSERVED_LIMIT_LOCKS_NON_EXECUTION_INTERPRETATION",
+  "inputs": {
+    "label_manifest": {
+      "path": "artifacts/absolute_return_direct_v1/stages/labels/authorization-b52bc1621b7456424e14673d/_c3_label_manifest.json",
+      "sha256": "2653b06ebacb8297204e56707e937c5729d7ee756eae8b0a151c17980cb6c669"
+    },
+    "source_semantics_v2_provider_catalog": {
+      "path": "data/absolute_return_direct_v1/qlib_provider_source_semantics_v2/_courage_strict_v1_qlib_catalog.json",
+      "sha256": "b1670f45e4edb9d5d777db61823d5c0d84387ebc1171377eb0cda3154ea56847"
+    },
+    "source_semantics_v2_status": {
+      "path": "artifacts/absolute_return_pit_10_15_v1/source_semantics_v2/effective_dated_status_v2_preapril.parquet",
+      "sha256": "83449e0d0d51d65d16dd0886c420a8edd4e785d88635f946a88e8198e7c33250"
+    },
+    "raw_minute_source_identity": {
+      "path": "data/absolute_return_direct_v1/source/minute_snapshot/_source_identity_manifest.json",
+      "sha256": "87bd5d642496ec08cffaeedb8545cb50cca40d7e26f8acac680f752403fe6763"
+    },
+    "canonical_bounded_minute_manifest": {
+      "path": "/data1/lxl/workspace/datasets/.tmp/dataset/xianyu/bounded_research_202406_202606_v1/_research_bounded_source_manifest.json",
+      "sha256": "12a090dc91d7f5d06cca1ad5a612e6e376c56968784ea310da458150a30241b4"
+    },
+    "official_minute_axis": {
+      "path": "data/absolute_return_direct_v1/source/official_axis/official_minute_axis.parquet",
+      "sha256": "582c6d85479cac8219f11ea33f41bd4d66753a7e6de5054467ce6956d9748243"
+    },
+    "accepted_actions": {
+      "path": "data/absolute_return_direct_v1/source/accepted_actions/accepted_effective_dated_corporate_actions.parquet",
+      "sha256": "c1e29658f577ac5ec52eb9d9f9be327e6c121d23dd7ad8d7fffaf76639e279b4"
+    },
+    "quarantined_actions": {
+      "path": "data/absolute_return_direct_v1/source/quarantined_actions/quarantined_factor_changes.parquet",
+      "sha256": "8e8d74a1fa356ec099a4cf673d591d3c1f2b968679c5242ed3a1275d611a9bfa"
+    },
+    "source_semantics_v2_module": {
+      "path": "qlib/contrib/data/absolute_return_direct_v1/feature_sequence_source_semantics_v2.py",
+      "sha256": "8af2eb820c6cd8e134ea1e1645ef35227d9d0ba96419f243cb3fd76dc1c10e62"
+    }
+  },
+  "roots": {
+    "project_root": "/data1/lxl/workspace/datasets/.tmp/qlib",
+    "sample_root_relative_to_label_manifest": "samples",
+    "provider_root": "data/absolute_return_direct_v1/qlib_provider_source_semantics_v2",
+    "canonical_bounded_minute_root": "/data1/lxl/workspace/datasets/.tmp/dataset/xianyu/bounded_research_202406_202606_v1/stock_1min",
+    "legacy_governed_relocation_minute_root": "data/absolute_return_direct_v1/source/minute_snapshot/stock_1min",
+    "artifact_root": "artifacts/cross_sectional_alpha_v5_infra_clean_120m/outcome_population_audit_v1",
+    "documentation_root": "docs/cross_sectional_alpha_v5_infra_clean_120m"
+  },
+  "scope": {
+    "start_inclusive": "2025-07-01",
+    "end_exclusive": "2026-04-01",
+    "horizon_official_minutes": 120,
+    "periods": {
+      "train": ["2025-07-01", "2026-01-05"],
+      "january": ["2026-01-05", "2026-02-02"],
+      "february": ["2026-02-02", "2026-03-02"],
+      "march": ["2026-03-02", "2026-04-01"]
+    },
+    "april_or_later_read": false
+  },
+  "population_contract": {
+    "signal_population_member": "sample_catalog_row_fixed_by_strict_T_minus_1_60_session_mean_turnover_inclusive_5_15_and_legal_5min_grid",
+    "future_label_status_does_not_remove_signal_population_member": true,
+    "period_maturity": "target_global_minute_offset_strictly_before_period_end",
+    "raw_price_outcome_observed": "positive_finite_raw_entry_and_target_VWAP1_before_any_execution_censoring",
+    "price_outcome_observed": "period_mature_and_execution_state_in_NORMAL_ENTRY_LIMIT_LOCKED_TARGET_LIMIT_LOCKED_and_raw_price_outcome_observed",
+    "survivor_population": "price_outcome_observed_and_execution_state_NORMAL_under_source_semantics_v2_status_and_recomputed_actions",
+    "expanded_observed_price_population": "survivor_plus_period_mature_ENTRY_LIMIT_LOCKED_or_TARGET_LIMIT_LOCKED_with_positive_finite_entry_and_target_VWAP1",
+    "corporate_action_crossing": "audit_raw_price_separately_but_exclude_from_expanded_center",
+    "missing_or_suspended": "retain_in_signal_population_and_never_impute_return"
+  },
+  "turnover_bands_percent": [5.0, 7.5, 10.0, 12.5, 15.0],
+  "minimum_pool_members": 100,
+  "source_resolution": {
+    "canonical_manifest_preferred": true,
+    "legacy_governed_relocation_fallback_exact_symbols": [
+      "001390.SZ",
+      "603211.SH",
+      "603213.SH",
+      "603214.SH",
+      "603215.SH",
+      "603216.SH",
+      "603217.SH",
+      "603219.SH",
+      "603220.SH",
+      "603221.SH",
+      "603222.SH",
+      "603226.SH",
+      "603227.SH",
+      "603406.SH"
+    ],
+    "legacy_absolute_path_resolution": false,
+    "cross_source_byte_equivalence_required": false,
+    "parquet_predicate_start_inclusive": "2025-04-01",
+    "parquet_predicate_end_exclusive": "2026-04-01"
+  },
+  "resources": {
+    "workers": 16
+  },
+  "authority": {
+    "pre_april_read": true,
+    "no_training_audit": true,
+    "feature_or_sequence_materialization": false,
+    "model_training": false,
+    "checkpoint_selection": false,
+    "april_or_later_read": false,
+    "strategy": false,
+    "backtest": false,
+    "trading": false,
+    "remote_push": false
+  }
+}

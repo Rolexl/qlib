@@ -1,0 +1,479 @@
+{
+  "schema_version": "cross_sectional_alpha_v5_infra_clean_120m_config_v1",
+  "experiment_id": "cross_sectional_alpha_v5_infra_clean_120m",
+  "purpose": "FULL_SIGNAL_PIT_CROSS_SECTIONAL_120M_INFRASTRUCTURE_CLEAN_TEST",
+  "contract_state": "FROZEN_FOR_EXECUTION",
+  "implementation_code_sha256": {
+    "sampler": {"path": "qlib/contrib/data/cross_sectional_alpha_v5_infra_clean/sampler.py", "sha256": "5c11c90ad067dbd6ccfe0c84350df1c59645dcb9660988ad0d9fece84d83f0cd"},
+    "model": {"path": "qlib/contrib/model/cross_sectional_alpha_v5.py", "sha256": "b53f3589ffb9c937c38bbe1062501230ec89cf5fe912cd15d924a3d12092900e"},
+    "backbone": {"path": "qlib/contrib/model/cross_sectional_alpha_v5_backbone.py", "sha256": "3c2dc9c36c999b7d84bb78acfba8f3dd647ab363ebde7edfd85987c6875f560a"},
+    "execution": {"path": "qlib/contrib/model/cross_sectional_alpha_v5_execution.py", "sha256": "5d43bef9daf31ad2b2ea9162f80df91611a0632e061972b73f7b0a5f38be9e2c"},
+    "evaluation": {"path": "qlib/contrib/data/cross_sectional_alpha_v5_infra_clean/evaluation.py", "sha256": "c6a52ef0acff1f861111e1efffd0de939d345d112a8adeeec751c7db8a355303"},
+    "verifier": {"path": "qlib/contrib/data/cross_sectional_alpha_v5_infra_clean/verifier.py", "sha256": "f9b4dcbc00180b2d2226e8e5052d983fceb8ffc4cf443d7eb780b385634ab75f"},
+    "dataset": {"path": "qlib/contrib/data/cross_sectional_alpha_v5_infra_clean_120m/dataset.py", "sha256": "79464a70ad11e3f57a42a921d28360f7c7851ab95efd0840170669234f3afba8"},
+    "provider": {"path": "qlib/contrib/data/cross_sectional_alpha_v5_infra_clean_120m/provider.py", "sha256": "2645243ba9d638ee0b1de95a73d883716204959bdcb81e6ee8fdea1052b8aab7"},
+    "materialization_implementation": {"path": "qlib/contrib/data/cross_sectional_alpha_v5_infra_clean_120m/materialization.py", "sha256": "ac516e54ec525c259ea5b48fd73063cad43aef1510ff03e986790da45cc2ab52"},
+    "population_implementation": {"path": "qlib/contrib/data/cross_sectional_alpha_v5_infra_clean_120m/population.py", "sha256": "c28b59746b831d21a0a7ae38324e9ef3c0f247b16ef665d4773c10e3c6058ec3"},
+    "preflight_runner": {"path": "examples/cross_sectional_alpha_v5_infra_clean_120m/run_preflight.py", "sha256": "b90fedf2215205d2b970e811273e7044f7e27b4396fac7eb88c037b1744aeb7c"},
+    "sanity_runner": {"path": "examples/cross_sectional_alpha_v5_infra_clean_120m/run_sanity.py", "sha256": "cc4174f054f916451491bcd163e5986fd807fa0a7535ab7a07a44a9c6773af32"},
+    "runtime_profile_runner": {"path": "examples/cross_sectional_alpha_v5_infra_clean_120m/profile_runtime.py", "sha256": "275a8df43bcb0562a44a01d1ec581e01659e2fb850a50f91787fc4eb90d4ab56"},
+    "fresh_resume_runner": {"path": "examples/cross_sectional_alpha_v5_infra_clean_120m/fresh_resume_probe.py", "sha256": "be1a412cc01e9939bc6154668b44711b01581ca61c504d16453157d9ec84ca3e"},
+    "baseline_model": {"path": "qlib/contrib/model/cross_sectional_alpha_v5_baseline.py", "sha256": "17e9d5f2a63f1d25e37714bb1167f8b3d0995732e62b905a1cafebd8a5f602e3"},
+    "baseline_runner": {"path": "examples/cross_sectional_alpha_v5_infra_clean_120m/evaluate_baselines.py", "sha256": "2cea761cc7e564575bfcfb8575d628d5a02c2681e17bdc31d5ff527959317ad6"},
+    "training_runner": {"path": "examples/cross_sectional_alpha_v5_infra_clean_120m/train.py", "sha256": "1108ed5611871a0a91d0b0660f112bca906cf7fe5fb72fa2a4dad373daf97096"},
+    "verification_runner": {"path": "examples/cross_sectional_alpha_v5_infra_clean_120m/verify.py", "sha256": "0802827f620ec020ddf966241c303f0a709b794592d4664aaedbccc14767d31e"}
+  },
+  "immutable_data_inputs": {
+    "materialization_config": {
+      "path": "examples/cross_sectional_alpha_v5_infra_clean_120m/materialization_config.json",
+      "sha256": "fefa2434a0436d7c6424cf8e65b887a07ef9149a9b85deaed0b6fd2d72be1f2b"
+    },
+    "materialization_manifest": {
+      "path": "data/cross_sectional_alpha_v5_infra_clean_120m/materialization_v1/manifest.json",
+      "sha256": "be77446295840b4adf67b77b691297c7b5cb82d01eaa9b04decd39a41c51cabc"
+    },
+    "preparation_manifest": {
+      "path": "artifacts/cross_sectional_alpha_v5_infra_clean_120m/run_v1/preparation/manifest.json",
+      "sha256": "1ddb03d8f6bba65a9531bef61150688059163be4d1b557d1f2fdbca11b2439ec"
+    },
+    "train_scalers": {
+      "path": "artifacts/cross_sectional_alpha_v5_infra_clean_120m/run_v1/preparation/train_scalers.json",
+      "sha256": "3571c015e2513a8e5d17d1595e62a0837dfd32d840b9654491e5ca111dab7518"
+    }
+  },
+  "roots": {
+    "project_root": "/data1/lxl/workspace/datasets/.tmp/qlib",
+    "artifact_root": "artifacts/cross_sectional_alpha_v5_infra_clean_120m/run_v1",
+    "documentation_root": "docs/cross_sectional_alpha_v5_infra_clean_120m"
+  },
+  "time_protocol": {
+    "train": ["2025-07-01", "2026-01-05"],
+    "select_valid": ["2026-01-05", "2026-02-02"],
+    "development_stress": {
+      "february": ["2026-02-02", "2026-03-02"],
+      "march": ["2026-03-02", "2026-04-01"]
+    },
+    "signal_stride": 5,
+    "checkpoint_selected_only_on_select_valid": true,
+    "same_frozen_checkpoint_for_transfer": true,
+    "april_or_later_read": false
+  },
+  "population": {
+    "signal_population_identity": "complete_segment_mature_signal_time_PIT_population_independent_of_future_execution_state",
+    "all_population_rows_receive_predictions": true,
+    "future_outcome_mask_never_changes_score_percentiles_or_tail_buckets": true,
+    "point_and_pair_targets": "observed_price_outcomes_only",
+    "minimum_industry_members_for_active_component": 5,
+    "zero_supervision_signal_contract": {
+      "train": 125,
+      "select_valid": 19,
+      "february": 13,
+      "march": 21,
+      "minute_slot": 236,
+      "reason": "ENTRY_MISSING_OR_INVALID_full_population_retained",
+      "execution_state_row_counts": {
+        "train": {"ENTRY_MISSING_OR_INVALID": 150703, "CORPORATE_ACTION_CROSSING": 351},
+        "select_valid": {"ENTRY_MISSING_OR_INVALID": 20406, "CORPORATE_ACTION_CROSSING": 22},
+        "february": {"ENTRY_MISSING_OR_INVALID": 14726, "CORPORATE_ACTION_CROSSING": 10},
+        "march": {"ENTRY_MISSING_OR_INVALID": 25557, "CORPORATE_ACTION_CROSSING": 3}
+      }
+    }
+  },
+  "target": {
+    "horizon_minutes": 120,
+    "research_outcome": "source_semantics_v2_VWAP1_price_return",
+    "final_estimand": "stock_price_return_minus_same_signal_observed_pool_median",
+    "industry_component": "same_signal_observed_industry_median_minus_observed_pool_median",
+    "stock_residual": "stock_price_return_minus_same_signal_observed_industry_median",
+    "component_sum_exact": true,
+    "execution_aware_net_return_claimed": false,
+    "limit_locked_with_observable_entry_and_exit_vwap_included": true,
+    "missing_suspended_or_action_crossing_supervision_excluded": true,
+    "execution_state_is_diagnostic_not_tradability_claim": true,
+    "research_price_return_not_executable_or_net": true,
+    "target_clipping": false
+  },
+  "features": {
+    "identity": "V2_core_source_semantics_v2_dynamic12_slow5_effective_dated_industry",
+    "dynamic_order": [
+      "stock_ret_1",
+      "stock_ret_5",
+      "stock_vwap_bias_20",
+      "stock_high_low_range_20",
+      "stock_realized_vol_20",
+      "stock_volume_ratio_20",
+      "stock_amount_ratio_20",
+      "pool_ret_1_mean",
+      "pool_positive_breadth_1",
+      "sector_ret_5_median",
+      "sector_positive_breadth_1",
+      "sector_amount_ratio_20_median"
+    ],
+    "slow_numeric_order": [
+      "daily_ret_5",
+      "daily_ma20_bias",
+      "daily_vol_20",
+      "turnover_t1",
+      "market_cap_log"
+    ],
+    "lookback": 480,
+    "v3_reconstructed_features_used": false,
+    "fresh_train_only_scalers": true
+  },
+  "model": {
+    "identity": "V5_HierarchicalTinyPatchTST_dynamic12_slow5_industry",
+    "lookback": 480,
+    "patch_length": 30,
+    "patch_stride": 15,
+    "d_model": 64,
+    "encoder_layers": 2,
+    "attention_heads": 4,
+    "dropout": 0.1,
+    "outputs": ["industry_component", "stock_residual"],
+    "final_score": "sum_of_two_outputs",
+    "v3_feature_or_model_reuse": false
+  },
+  "loss": {
+    "point_loss": {
+      "type": "huber",
+      "delta": 1.0
+    },
+    "weights": {
+      "final": 1.0,
+      "industry": 0.5,
+      "residual": 0.5,
+      "pairwise": 0.2
+    },
+    "pairwise": {
+      "minimum_rank_distance": 0.4,
+      "temperature": 1.0,
+      "pairs_per_signal": 4096,
+      "seed": 20260822
+    }
+  },
+  "training": {
+    "seed": 20260822,
+    "world_size": 8,
+    "workers_per_rank": 8,
+    "provider_symbol_cache_capacity": 1024,
+    "prefetch_factor": 3,
+    "eval_batch_size_per_rank": 256,
+    "precision": "BF16",
+    "epochs": 1,
+    "peak_learning_rate": 0.0001,
+    "warmup_fraction": 0.05,
+    "schedule": "linear_warmup_then_cosine_to_zero",
+    "weight_decay": 0.01,
+    "gradient_clip_norm": 1.0,
+    "logical_update": "one_complete_supervised_signal_time",
+    "consumed_signal_clock": "every_complete_full_PIT_signal_forward",
+    "supervised_update_clock": "only_signals_with_at_least_one_observed_target",
+    "zero_supervision_forward": "eval_mode_no_grad_full_population_finite_check_no_optimizer_no_scheduler",
+    "all_signal_population_rows_forwarded": true,
+    "point_and_pair_supervision_observed_only": true,
+    "validation_interval_logical_signal_steps": 250,
+    "full_fixed_january_validation_each_interval": true,
+    "save_best_and_latest_exact_resume": true,
+    "cublas_workspace_config": ":4096:8",
+    "torch_deterministic_algorithms": true,
+    "torch_deterministic_warn_only": false,
+    "cudnn_benchmark": false,
+    "bitwise_exact_resume": true,
+    "distributed_execution": {
+      "ddp": {
+        "broadcast_buffers": true,
+        "find_unused_parameters": false,
+        "gradient_as_bucket_view": false,
+        "static_graph": false,
+        "bucket_cap_mb": 25,
+        "init_sync": true
+      },
+      "fresh_resume_reducer_priming": {
+        "enabled": true,
+        "applicable_only_to": ["fresh_probe_replay", "formal_training_resume"],
+        "forbidden_for": ["fresh_probe_reference", "formal_training_fresh_start", "runtime_profile_same_process_rewind"],
+        "forward_backward_passes": 2,
+        "synthetic_rows_per_rank": 1,
+        "lookback": 480,
+        "dynamic_channels": 12,
+        "slow_channels": 5,
+        "precision": "BF16",
+        "train_mode": true,
+        "synthetic_input_identity": "zero_values_available_true_missing_false_padding_false_indices_zero_industry_zero",
+        "synthetic_backward_objective": "sum_all_two_head_outputs_fp32",
+        "optimizer_steps": 0,
+        "scheduler_steps": 0,
+        "sampler_advances": 0,
+        "consumed_signal_clock_advances": 0,
+        "supervised_update_clock_advances": 0,
+        "clear_grad_set_to_none": true,
+        "restore_checkpoint_and_rank_rng_after_priming": true,
+        "post_restore_full_checkpoint_tree_exact": true,
+        "require_rebuilt_buckets": true,
+        "require_model_state_unchanged": true,
+        "require_optimizer_state_empty": true,
+        "require_all_gradients_none": true
+      },
+      "optimizer": {
+        "name": "AdamW",
+        "foreach": false,
+        "fused": false
+      },
+      "gradient_clip_foreach": false,
+      "resumable_checkpoint_requires_mature_reducer": true
+    },
+    "selection": {
+      "primary_field": "valid_top20_minus_middle",
+      "rank_ic_constraint_field": "valid_daily_rank_ic",
+      "minimum_rank_ic": 0.0,
+      "constraint_operator": "gt",
+      "top10_tiebreak_field": "valid_top10_minus_middle",
+      "step_field": "supervised_update_step",
+      "fallback_when_no_checkpoint_satisfies_rank_ic": false
+    }
+  },
+  "baselines": {
+    "ridge": {
+      "identity": "same_full_PIT_population_streaming_endpoint_Ridge",
+      "fit_population": "Train_observed_price_targets_only",
+      "prediction_population": "all_mature_PIT_rows",
+      "alpha_objective": "mean_squared_error_plus_alpha_l2_no_intercept_penalty",
+      "alpha_grid_mean_objective": [0.000001, 0.00001, 0.0001, 0.001, 0.01, 0.1, 1.0],
+      "streaming_chunk_rows": 32768,
+      "selection_period": "January_only",
+      "selection": "same_Top20_primary_RankIC_constraint_Top10_earlier_tiebreak",
+      "no_positive_rank_ic_fallback": {
+        "enabled": true,
+        "primary_field": "valid_top20_minus_middle",
+        "top10_tiebreak_field": "valid_top10_minus_middle",
+        "final_tiebreak": "smaller_alpha",
+        "role": "baseline_identity_only_not_candidate_or_upstream_performance_gate"
+      }
+    },
+    "diagnostic_only": [
+      "zero",
+      "train_mean",
+      "train_median",
+      "stock_ret_5_momentum",
+      "stock_ret_5_reversal"
+    ]
+  },
+  "sanity": {
+    "outcome_audit_manifest": {
+      "path": "artifacts/cross_sectional_alpha_v5_infra_clean_120m/outcome_population_audit_v1/manifest.json",
+      "sha256": "1b5f119b025489f58bf0de74e214d4970b1f10dc353c96cdf517dca2552ba4d3",
+      "decision": "PASS_V5_NO_TRAINING_OUTCOME_POPULATION_AUDIT_PRICE_RETURN_CONTRACT_READY"
+    },
+    "small_sample_overfit": {
+      "fixed_observed_rows": 512,
+      "dropout": 0.0,
+      "maximum_steps": 2500,
+      "learning_rate": 0.001,
+      "weight_decay": 0.0,
+      "final_total_fraction_of_initial_maximum": 0.2,
+      "final_final_huber_maximum": 0.003,
+      "final_industry_huber_maximum": 0.001,
+      "final_residual_huber_maximum": 0.002
+    },
+    "shuffled_label_null": {
+      "training_rows": 1024,
+      "training_steps": 250,
+      "learning_rate": 0.0003,
+      "seeds": [20260831, 20260832, 20260833, 20260834, 20260835, 20260836, 20260837, 20260838],
+      "include_initialization_only": true,
+      "evaluation_period": "full_January",
+      "block_identity": "ordinary_noncircular_moving_block_by_trading_day",
+      "repeatable_leakage_minimum_seeds_same_direction": 3,
+      "one_sided_alpha": 0.05
+    }
+  },
+  "runtime_profile": {
+    "required_world_size": 8,
+    "required_precision": "BF16",
+    "minimum_workers_per_rank": 2,
+    "warmup_logical_signals": 128,
+    "measured_logical_signals": 32,
+    "minimum_train_batches_per_worker_before_measurement": 16,
+    "profile_one_full_fixed_january_validation": true,
+    "require_train_and_validation_worker_pools_alive": true,
+    "maximum_process_vma_fraction": 0.85,
+    "maximum_process_fd_fraction": 0.80,
+    "minimum_host_available_bytes": 68719476736,
+    "minimum_host_available_to_profiled_tree_pss_ratio": 2.0,
+    "exact_resume_probe_next_signals": 2,
+    "exact_resume_probe_sequence": ["zero_supervision", "supervised"],
+    "fresh_process_resume_probe": {
+        "path": "artifacts/cross_sectional_alpha_v5_infra_clean_120m/run_v1/fresh_resume_probe_v2/manifest.json",
+      "decision": "PASS_V5_FRESH_PROCESS_EXACT_RESUME_PROBE"
+    }
+  },
+  "upstream_gates": {
+    "preflight": {
+      "path": "artifacts/cross_sectional_alpha_v5_infra_clean_120m/run_v1/preflight/manifest.json",
+      "decision": "PASS_V5_FORMAL_PREFLIGHT"
+    },
+    "sanity": {
+      "path": "artifacts/cross_sectional_alpha_v5_infra_clean_120m/run_v1/sanity/manifest.json",
+      "decision": "PASS_V5_SANITY"
+    },
+    "runtime_profile": {
+      "path": "artifacts/cross_sectional_alpha_v5_infra_clean_120m/run_v1/runtime_profile/manifest.json",
+      "decision": "PASS_V5_8GPU_BF16_RUNTIME_PROFILE"
+    },
+    "same_population_ridge": {
+      "path": "artifacts/cross_sectional_alpha_v5_infra_clean_120m/run_v1/comparators/ridge/manifest.json",
+      "decision": "PASS_V5_EXACT_FULL_PIT_RIDGE_BASELINE"
+    }
+  },
+  "evaluation": {
+    "segments": ["select_valid", "february", "march"],
+    "unread_cutoff": "2026-04-01",
+    "training_subdirectory": "training_120m",
+    "training_manifest": "manifest.json",
+    "loss_curve": "loss_curve.json",
+    "prediction_files": {
+      "select_valid": "select_valid_predictions.parquet",
+      "february": "february_predictions.parquet",
+      "march": "march_predictions.parquet"
+    },
+    "population_references": {
+      "select_valid": {
+        "path": "artifacts/cross_sectional_alpha_v5_infra_clean_120m/outcome_population_audit_v1/population_outcomes_120m.parquet",
+        "filters": [["period", "==", "january"], ["period_mature", "==", true]],
+        "identity_mapping": {"calendar_index": "signal_offset", "symbol_position": "symbol_position"},
+        "signal_reference_column": "signal_offset"
+      },
+      "february": {
+        "path": "artifacts/cross_sectional_alpha_v5_infra_clean_120m/outcome_population_audit_v1/population_outcomes_120m.parquet",
+        "filters": [["period", "==", "february"], ["period_mature", "==", true]],
+        "identity_mapping": {"calendar_index": "signal_offset", "symbol_position": "symbol_position"},
+        "signal_reference_column": "signal_offset"
+      },
+      "march": {
+        "path": "artifacts/cross_sectional_alpha_v5_infra_clean_120m/outcome_population_audit_v1/population_outcomes_120m.parquet",
+        "filters": [["period", "==", "march"], ["period_mature", "==", true]],
+        "identity_mapping": {"calendar_index": "signal_offset", "symbol_position": "symbol_position"},
+        "signal_reference_column": "signal_offset"
+      }
+    },
+    "bootstrap": {
+      "identity": "ordinary_noncircular_moving_block",
+      "block_length_sessions": 5,
+      "replicates": 5000,
+      "seed": 20260822,
+      "lower_quantile": 0.05,
+      "interval_quantiles": [0.025, 0.975]
+    },
+    "minimum_rows_per_industry_cell": 5,
+    "within_industry_score_column": "residual_prediction",
+    "within_industry_target_column": "residual_target",
+    "normal_execution_states": ["NORMAL"],
+    "blocked_execution_states": ["ENTRY_LIMIT_LOCKED", "TARGET_LIMIT_LOCKED"],
+    "metric_tolerance": 1e-10,
+    "comparators": {
+      "same_population_Ridge": {
+        "score_column": "streaming_Ridge",
+        "population_policy": "exact",
+        "outcome_target_policy": "exact_same_population_candidate_target",
+        "role": "formal_gate_same_full_PIT_population",
+        "gate_eligible": true,
+        "prediction_files": {
+          "select_valid": "artifacts/cross_sectional_alpha_v5_infra_clean_120m/run_v1/comparators/ridge/select_valid_predictions.parquet",
+          "february": "artifacts/cross_sectional_alpha_v5_infra_clean_120m/run_v1/comparators/ridge/february_predictions.parquet",
+          "march": "artifacts/cross_sectional_alpha_v5_infra_clean_120m/run_v1/comparators/ridge/march_predictions.parquet"
+        }
+      }
+    }
+  },
+  "prediction_parquet_required_columns": [
+    "calendar_index",
+    "symbol_position",
+    "date",
+    "industry_id",
+    "prediction",
+    "residual_prediction",
+    "target",
+    "residual_target",
+    "raw_target",
+    "signal_population_member",
+    "price_outcome_observed",
+    "execution_state"
+  ],
+  "terminal_gate": {
+    "pass_decision": "PASS_V5_INFRA_CLEAN_DEVELOPMENT_EVIDENCE",
+    "fail_decision": "FAIL_V5_INFRA_CLEAN_STOP_NO_MULTI_HORIZON_NO_APRIL",
+    "requirements": [
+      {
+        "name": "all_segments_rank_lower_positive",
+        "source": "candidate",
+        "component": "global",
+        "field": "daily_rank_ic_block_lower_95",
+        "segments": ["select_valid", "february", "march"],
+        "operator": "gt",
+        "threshold": 0.0,
+        "minimum_passes": 3
+      },
+      {
+        "name": "all_segments_full_population_top20_positive",
+        "source": "candidate",
+        "component": "global",
+        "field": "top20_minus_middle",
+        "segments": ["select_valid", "february", "march"],
+        "operator": "gt",
+        "threshold": 0.0,
+        "minimum_passes": 3
+      },
+      {
+        "name": "rank_increment_vs_exact_population_ridge",
+        "source": "comparison",
+        "comparator": "same_population_Ridge",
+        "metric": "rank_ic",
+        "field": "block_lower_95",
+        "segments": ["select_valid", "february", "march"],
+        "operator": "gt",
+        "threshold": 0.0,
+        "minimum_passes": 2
+      },
+      {
+        "name": "top20_increment_vs_exact_population_ridge",
+        "source": "comparison",
+        "comparator": "same_population_Ridge",
+        "metric": "top20_minus_middle",
+        "field": "block_lower_95",
+        "segments": ["select_valid", "february", "march"],
+        "operator": "gt",
+        "threshold": 0.0,
+        "minimum_passes": 2
+      },
+      {
+        "name": "all_segments_top20_observed_coverage_safe",
+        "source": "candidate",
+        "component": "global",
+        "field": "top20_coverage",
+        "segments": ["select_valid", "february", "march"],
+        "operator": "ge",
+        "threshold": 0.8,
+        "minimum_passes": 3
+      }
+    ]
+  },
+  "mandatory_training_artifacts": [
+    "loss_curve.json",
+    "TRAIN_VALID_LOSS_CURVE.png",
+    "PER_HEAD_TRAIN_VALID_LOSS_CURVES.png",
+    "best.pt",
+    "latest.pt"
+  ],
+  "authority": {
+    "preflight": true,
+    "same_population_baselines": true,
+    "sanity": true,
+    "runtime_profile": true,
+    "fresh_resume_probe": true,
+    "single_120m_training": true,
+    "february_march_frozen_transfer": true,
+    "multi_horizon": false,
+    "april_or_later_read": false,
+    "refit_strategy_backtest_trading_remote_push": false
+  }
+}
