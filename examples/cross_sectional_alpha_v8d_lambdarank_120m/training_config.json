@@ -1,0 +1,222 @@
+{
+  "schema_version": "cross_sectional_alpha_v8d_lambdarank_120m_training_config_v1",
+  "experiment_id": "cross_sectional_alpha_v8d_lambdarank_120m",
+  "materialization_config": "examples/cross_sectional_alpha_v7_pit20_5_10_mid80_120m/materialization_config.json",
+  "artifact_root": "artifacts/cross_sectional_alpha_v8d_lambdarank_120m/run_v1/training_120m",
+  "documentation_root": "docs/cross_sectional_alpha_v8d_lambdarank_120m",
+  "time_protocol": {
+    "train": [
+      "2025-07-01",
+      "2026-01-05"
+    ],
+    "select_valid": [
+      "2026-01-05",
+      "2026-02-02"
+    ],
+    "february": [
+      "2026-02-02",
+      "2026-03-02"
+    ],
+    "march": [
+      "2026-03-02",
+      "2026-04-01"
+    ],
+    "signal_stride": 5,
+    "target_end_purge_required": true,
+    "april_or_later_read": false
+  },
+  "population": {
+    "identity": "V7_PIT20_turnover_5_10_candidate_mid80",
+    "reuse_frozen_v7_materialization": true
+  },
+  "features": {
+    "identity": "V5_dynamic12_slow5_recomputed_on_V7_PIT_population",
+    "dynamic_order": [
+      "stock_ret_1",
+      "stock_ret_5",
+      "stock_vwap_bias_20",
+      "stock_high_low_range_20",
+      "stock_realized_vol_20",
+      "stock_volume_ratio_20",
+      "stock_amount_ratio_20",
+      "pool_ret_1_mean",
+      "pool_positive_breadth_1",
+      "sector_ret_5_median",
+      "sector_positive_breadth_1",
+      "sector_amount_ratio_20_median"
+    ],
+    "slow_numeric_order": [
+      "daily_ret_5",
+      "daily_ma20_bias",
+      "daily_vol_20",
+      "turnover_t1",
+      "market_cap_log"
+    ],
+    "reuse_frozen_v7_train_scalers": true
+  },
+  "model": {
+    "identity": "V5_HierarchicalTinyPatchTST_same_capacity_heads_relabelled_rank_and_return",
+    "lookback": 480,
+    "patch_length": 30,
+    "patch_stride": 15,
+    "d_model": 64,
+    "encoder_layers": 2,
+    "attention_heads": 4,
+    "dropout": 0.1,
+    "parameter_count_change_vs_v7": 0
+  },
+  "loss": {
+    "type": "full_signal_lambdarank_ndcg_at_20_with_weak_return",
+    "heads": {
+      "head_0": "lambdarank_ndcg_at_20_score",
+      "head_1": "standardized_pool_relative_return"
+    },
+    "weights": {
+      "lambdarank": 1,
+      "return": 0.1
+    },
+    "lambda_rank": {
+      "relevance": "complete_signal_target_percentile",
+      "gain": "two_power_relevance_minus_one",
+      "discount": "inverse_log2_position_plus_two",
+      "cutoff_fraction": 0.2,
+      "score_temperature": 1,
+      "normalization": "sum_absolute_delta_ndcg",
+      "pair_direction": "strictly_higher_relevance_over_lower",
+      "pair_sampling": false,
+      "pairwise_chunk_rows": 128,
+      "predicted_position_tie_break": "row_id_ascending"
+    },
+    "target_transform": {
+      "source": "complete_signal_target_percentile",
+      "center": 0.5,
+      "winsorization": false,
+      "outcome_observable_only_for_supervision": true
+    },
+    "return_huber_delta": 1
+  },
+  "training": {
+    "seed": 20260822,
+    "world_size": 8,
+    "workers_per_rank": 8,
+    "provider_symbol_cache_capacity": 1024,
+    "prefetch_factor": 3,
+    "eval_batch_size_per_rank": 256,
+    "precision": "BF16",
+    "epochs": 1,
+    "peak_learning_rate": 0.0001,
+    "warmup_fraction": 0.05,
+    "schedule": "linear_warmup_then_cosine_to_zero",
+    "weight_decay": 0.01,
+    "gradient_clip_norm": 1,
+    "logical_update": "one_complete_supervised_signal_time",
+    "consumed_signal_clock": "every_complete_full_PIT_signal_forward",
+    "supervised_update_clock": "only_signals_with_at_least_one_observed_target",
+    "zero_supervision_forward": "eval_mode_no_grad_full_population_finite_check_no_optimizer_no_scheduler",
+    "all_signal_population_rows_forwarded": true,
+    "rank_and_return_supervision_observed_only": true,
+    "validation_interval_logical_signal_steps": 250,
+    "full_fixed_january_validation_each_interval": true,
+    "save_best_and_latest_exact_resume": true,
+    "cublas_workspace_config": ":4096:8",
+    "torch_deterministic_algorithms": true,
+    "torch_deterministic_warn_only": false,
+    "cudnn_benchmark": false,
+    "bitwise_exact_resume": true,
+    "distributed_execution": {
+      "ddp": {
+        "broadcast_buffers": true,
+        "find_unused_parameters": false,
+        "gradient_as_bucket_view": false,
+        "static_graph": false,
+        "bucket_cap_mb": 25,
+        "init_sync": true
+      },
+      "optimizer": {
+        "name": "AdamW",
+        "foreach": false,
+        "fused": false
+      },
+      "gradient_clip_foreach": false,
+      "resumable_checkpoint_requires_mature_reducer": true,
+      "fresh_resume_reducer_priming": {
+        "enabled": true,
+        "applicable_only_to": [
+          "fresh_probe_replay",
+          "formal_training_resume"
+        ],
+        "forbidden_for": [
+          "fresh_probe_reference",
+          "formal_training_fresh_start",
+          "runtime_profile_same_process_rewind"
+        ],
+        "forward_backward_passes": 2,
+        "synthetic_rows_per_rank": 1,
+        "lookback": 480,
+        "dynamic_channels": 12,
+        "slow_channels": 5,
+        "precision": "BF16",
+        "train_mode": true,
+        "synthetic_input_identity": "zero_values_available_true_missing_false_padding_false_indices_zero_industry_zero",
+        "synthetic_backward_objective": "sum_all_two_head_outputs_fp32",
+        "optimizer_steps": 0,
+        "scheduler_steps": 0,
+        "sampler_advances": 0,
+        "consumed_signal_clock_advances": 0,
+        "supervised_update_clock_advances": 0,
+        "clear_grad_set_to_none": true,
+        "restore_checkpoint_and_rank_rng_after_priming": true,
+        "post_restore_full_checkpoint_tree_exact": true,
+        "require_rebuilt_buckets": true,
+        "require_model_state_unchanged": true,
+        "require_optimizer_state_empty": true,
+        "require_all_gradients_none": true
+      }
+    },
+    "selection": {
+      "primary_field": "valid_top20_minus_middle",
+      "rank_ic_constraint_field": "valid_daily_rank_ic",
+      "minimum_rank_ic": 0,
+      "constraint_operator": "gt",
+      "top10_tiebreak_field": "valid_top10_minus_middle",
+      "step_field": "supervised_update_step",
+      "fallback_when_no_checkpoint_satisfies_rank_ic": false
+    }
+  },
+  "evaluation": {
+    "bootstrap": {
+      "block_length": 5,
+      "replicates": 5000,
+      "seed": 20260822,
+      "lower_quantile": 0.05,
+      "interval_lower_quantile": 0.025,
+      "interval_upper_quantile": 0.975
+    },
+    "same_population_return_ridge_manifest": "artifacts/cross_sectional_alpha_v7_pit20_5_10_mid80_120m/run_v1/comparators/ridge/manifest.json",
+    "same_population_rank_ridge_manifest": "artifacts/cross_sectional_alpha_v8a_rank_target_120m/run_v1/comparators/rank_ridge/manifest.json",
+    "frozen_v7_manifest": "artifacts/cross_sectional_alpha_v7_pit20_5_10_mid80_120m/run_v1/training_120m/manifest.json",
+    "frozen_v8a_manifest": "artifacts/cross_sectional_alpha_v8a_rank_target_120m/run_v1/training_120m/manifest.json",
+    "frozen_v8b_manifest": "artifacts/cross_sectional_alpha_v8b_listwise_120m/run_v1/training_120m/manifest.json",
+    "frozen_v8c_manifest": "artifacts/cross_sectional_alpha_v8c_softrank_120m/run_v1/training_120m/manifest.json"
+  },
+  "terminal_rule": {
+    "rank_ic_positive_all_three_periods": true,
+    "top20_minus_middle_positive_all_three_periods": true,
+    "stable_increment_vs_same_population_ridge": true,
+    "february_tail_must_be_positive": true,
+    "failure_stops_lambdarank_route_without_relevance_gain_discount_or_weight_search": true
+  },
+  "authority": {
+    "single_120m_training": true,
+    "april_or_later_read": false,
+    "multi_horizon": false,
+    "loss_weight_search": false,
+    "refit": false,
+    "strategy": false,
+    "backtest": false,
+    "trading": false,
+    "remote_push": false,
+    "temperature_search": false,
+    "relevance_gain_discount_search": false
+  }
+}

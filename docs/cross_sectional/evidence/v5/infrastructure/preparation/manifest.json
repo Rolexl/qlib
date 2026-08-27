@@ -1,0 +1,26 @@
+{
+  "april_or_later_read": false,
+  "dataset_loader_sha256": "79464a70ad11e3f57a42a921d28360f7c7851ab95efd0840170669234f3afba8",
+  "decision": "PASS_V5_FRESH_TRAIN_ONLY_SCALERS",
+  "experiment_id": "cross_sectional_alpha_v5_infra_clean_120m",
+  "file_set_sha256": "8993e2a63a2cc729e8751a67969943dcc761eaccb23388b891610f2b0941ef16",
+  "files": [
+    {
+      "bytes": 5636,
+      "path": "train_scalers.json",
+      "sha256": "3571c015e2513a8e5d17d1595e62a0837dfd32d840b9654491e5ca111dab7518"
+    }
+  ],
+  "materialization_config_sha256": "fefa2434a0436d7c6424cf8e65b887a07ef9149a9b85deaed0b6fd2d72be1f2b",
+  "materialization_manifest_sha256": "be77446295840b4adf67b77b691297c7b5cb82d01eaa9b04decd39a41c51cabc",
+  "model_training_executed": false,
+  "preparation_runner_sha256": "d7108df5077219a27e94218ec3e15da279f81a103a63e260074415333ddd95ed",
+  "prior_scaler_reused": false,
+  "schema_version": "cross_sectional_alpha_v5_preparation_manifest_v1",
+  "train_observed_target_rows": 6874262,
+  "train_outcome_sha256": "1a4950a0d837b3fab01053bd56d0c38a3e1ff278520c3a6f066dc594a6c88766",
+  "train_population_rows": 7276152,
+  "train_reference_sha256": "2b96a1c905c8e1b1388c576d5a288a3557db9e70ac06908f45e2654916088794",
+  "train_scalers_path": "train_scalers.json",
+  "train_scalers_sha256": "3571c015e2513a8e5d17d1595e62a0837dfd32d840b9654491e5ca111dab7518"
+}

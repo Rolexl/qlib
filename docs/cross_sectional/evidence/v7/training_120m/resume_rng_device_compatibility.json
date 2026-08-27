@@ -1,0 +1,11 @@
+{
+  "april_or_later_read": false,
+  "consumed_signal_count": 513,
+  "current_implementation_digest": "e3a93e6a149e6ba5a1fa7332331afe217652c39fcb72c424225340cb9bfb066c",
+  "global_step": 500,
+  "input_latest_sha256": "02a8c2e8e1399970dbb0be080d0f9b529ef097e7e6338c027d149be4eb47efa2",
+  "legacy_implementation_digest": "882b5e28c465a2485b8fdf3c4fdfc6fafa8cb07f7f6c23bcb367d79ecb277143",
+  "optimizer_steps_advanced": 0,
+  "reason": "map_location_cuda_requires_rng_bytetensor_cpu_normalization",
+  "schema_version": "cross_sectional_alpha_v7_rng_device_resume_compatibility_v1"
+}

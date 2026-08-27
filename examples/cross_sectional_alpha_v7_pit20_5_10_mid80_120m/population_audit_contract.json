@@ -1,0 +1,73 @@
+{
+  "schema_version": "cross_sectional_alpha_v7_population_audit_contract_v1",
+  "experiment_id": "cross_sectional_alpha_v7_pit20_5_10_mid80_120m",
+  "status": "FROZEN_POPULATION_AUDIT_ONLY",
+  "hypothesis": "recent_narrow_homogeneous_turnover_universe",
+  "membership": {
+    "calendar": "previous_20_exchange_sessions_ending_T_minus_1",
+    "required_valid_observations": 20,
+    "backfill_before_fixed_window": false,
+    "turnover_field": "turnover_rate_f_percent",
+    "candidate_lower_inclusive_percent": 5.0,
+    "candidate_upper_inclusive_percent": 10.0,
+    "percentile_method": "average_rank_minus_one_div_n_minus_one",
+    "keep_percentile_lower_inclusive": 0.1,
+    "keep_percentile_upper_inclusive": 0.9,
+    "refresh": "daily",
+    "scope": "SSE_SZSE_mainboard_effective_dated_only"
+  },
+  "scope": {
+    "start_inclusive": "2025-07-01",
+    "end_exclusive": "2026-04-01",
+    "april_or_later_read": false,
+    "periods": {
+      "train": ["2025-07-01", "2026-01-05"],
+      "january": ["2026-01-05", "2026-02-02"],
+      "february": ["2026-02-02", "2026-03-02"],
+      "march": ["2026-03-02", "2026-04-01"]
+    }
+  },
+  "target_purge": {
+    "horizon_official_minutes": 120,
+    "entry_offset_from_signal": 2,
+    "target_offset_from_signal": 122,
+    "rule": "max_train_label_end_time_strictly_before_first_select_signal_time"
+  },
+  "inputs": {
+    "normalized_daily": "data/absolute_return_direct_v1/source/normalized_daily/normalized_daily.parquet",
+    "mainboard_scope": "data/absolute_return_direct_v1/source/mainboard_scope/mainboard_security_scope.parquet",
+    "daily_industry": "data/absolute_return_direct_v1/source/daily_industry/daily_industry.parquet",
+    "v5_population": "artifacts/cross_sectional_alpha_v5_infra_clean_120m/outcome_population_audit_v1/population_outcomes_120m.parquet",
+    "official_minute_axis": "data/absolute_return_direct_v1/source/official_axis/official_minute_axis.parquet",
+    "effective_dated_status": "artifacts/absolute_return_pit_10_15_v1/source_semantics_v2/effective_dated_status_v2_preapril.parquet",
+    "accepted_actions": "data/absolute_return_direct_v1/source/accepted_actions/accepted_effective_dated_corporate_actions.parquet",
+    "quarantined_actions": "data/absolute_return_direct_v1/source/quarantined_actions/quarantined_factor_changes.parquet",
+    "minute_source_identity": "data/absolute_return_direct_v1/source/minute_snapshot/_source_identity_manifest.json",
+    "canonical_bounded_manifest": "/data1/lxl/workspace/datasets/.tmp/dataset/xianyu/bounded_research_202406_202606_v1/_research_bounded_source_manifest.json"
+    ,"industry_vocabulary": "data/absolute_return_direct_v1/qlib_provider_source_semantics_v2/industry_vocabulary.json"
+  },
+  "outputs": {
+    "root": "artifacts/cross_sectional_alpha_v7_pit20_5_10_mid80_120m/population_audit_v1",
+    "canonical_bounded_minute_root": "/data1/lxl/workspace/datasets/.tmp/dataset/xianyu/bounded_research_202406_202606_v1/stock_1min",
+    "governed_relocation_minute_root": "data/absolute_return_direct_v1/source/minute_snapshot/stock_1min"
+  },
+  "gates": {
+    "minimum_candidate_count": 100,
+    "minimum_final_count": 80,
+    "minimum_mid80_ratio": 0.75,
+    "maximum_mid80_ratio": 0.85,
+    "maximum_industry_hhi": 0.15,
+    "minimum_daily_retention": 0.25
+  },
+  "authority": {
+    "population_audit": true,
+    "feature_materialization": false,
+    "model_training": false,
+    "checkpoint_selection": false,
+    "april_or_later_read": false,
+    "strategy": false,
+    "backtest": false,
+    "trading": false,
+    "remote_push": false
+  }
+}

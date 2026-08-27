@@ -1,0 +1,5 @@
+model,broad_ranking,top_tail_selection,return_point_forecast,nonlinear_model_increment,rank_all_three_positive,rank_all_three_block_lower_positive,top20_all_three_positive,top20_all_three_block_lower_positive,return_skill_all_three_positive,increment_rank_and_top20_all_three_supported
+V8A,REAL_BUT_WEAK,FAIL,FAIL,FAIL,True,False,False,False,False,False
+V8B,REAL_BUT_WEAK,FAIL,FAIL,FAIL,True,False,False,False,False,False
+V8C,REAL_BUT_WEAK,FAIL,FAIL,FAIL,True,False,False,False,False,False
+V8D,FAIL,FAIL,FAIL,FAIL,False,False,False,False,False,False

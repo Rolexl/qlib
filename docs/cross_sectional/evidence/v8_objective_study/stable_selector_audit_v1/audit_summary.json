@@ -1,0 +1,40 @@
+{
+  "schema_version": "cross_sectional_alpha_v8_stable_selector_audit_v1",
+  "status": "READ_ONLY_PARTIAL_SELECTOR_AUDIT_COMPLETE",
+  "selector_spec": {
+    "block_count": 4,
+    "minimum_positive_rank_blocks": 3,
+    "minimum_overall_rank_ic": 0.0,
+    "minimum_overall_top20_minus_middle": 0.0,
+    "mad_penalty": 0.5,
+    "near_best_rule": "exact_block_resample_one_se",
+    "fallback_when_no_checkpoint_is_eligible": false
+  },
+  "formal_v8_results_overwritten": false,
+  "optimizer_updates": 0,
+  "february_or_later_read": false,
+  "april_or_later_read": false,
+  "full_stable_rank_reselection": "NOT_IDENTIFIABLE_INTERMEDIATE_DAILY_PREDICTIONS_AND_WEIGHTS_NOT_SAVED",
+  "available_conclusions": {
+    "V8A": {
+      "formal_best_step": 2250,
+      "formal_best_passes_stable_gate": true,
+      "formal_best_robust_rank_score": 0.03691706160389965
+    },
+    "V8B": {
+      "formal_best_step": 1250,
+      "formal_best_passes_stable_gate": true,
+      "formal_best_robust_rank_score": 0.022106659123088897
+    },
+    "V8C": {
+      "formal_best_step": 250,
+      "formal_best_passes_stable_gate": false,
+      "formal_best_robust_rank_score": 0.030699706263653148
+    },
+    "V8D": {
+      "formal_best_step": 250,
+      "formal_best_passes_stable_gate": true,
+      "formal_best_robust_rank_score": 0.02308406433254924
+    }
+  }
+}

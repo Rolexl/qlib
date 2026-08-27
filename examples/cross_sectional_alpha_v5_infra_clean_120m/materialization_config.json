@@ -1,0 +1,175 @@
+{
+  "schema_version": "cross_sectional_alpha_v5_materialization_config_v1",
+  "experiment_id": "cross_sectional_alpha_v5_infra_clean_120m",
+  "purpose": "INDEPENDENT_FULL_MATURE_SIGNAL_POPULATION_SOURCE_SEMANTICS_V2_MATERIALIZATION",
+  "inputs": {
+    "outcome_population_audit_contract": {
+      "path": "examples/cross_sectional_alpha_v5_infra_clean_120m/outcome_population_audit_contract.json",
+      "sha256": "5d4c0af2bce96d51d825fa82901d8a21ff623b76a970bb01286ea2e6c0c0a912"
+    },
+    "outcome_population_audit_runner": {
+      "path": "examples/cross_sectional_alpha_v5_infra_clean_120m/outcome_population_audit.py",
+      "sha256": "32c0b5688d200a1eff7641e5a8e06e96f620c252d67e633c13ea2858e3b80613"
+    },
+    "outcome_population_audit_manifest": {
+      "path": "artifacts/cross_sectional_alpha_v5_infra_clean_120m/outcome_population_audit_v1/manifest.json",
+      "sha256": "1b5f119b025489f58bf0de74e214d4970b1f10dc353c96cdf517dca2552ba4d3"
+    },
+    "outcome_population_parquet": {
+      "path": "artifacts/cross_sectional_alpha_v5_infra_clean_120m/outcome_population_audit_v1/population_outcomes_120m.parquet",
+      "sha256": "9e06411af3d3743e041387a8a68cb0bda9bb56540ad957f007a9cb7da9440300"
+    },
+    "source_semantics_v2_catalog": {
+      "path": "data/absolute_return_direct_v1/qlib_provider_source_semantics_v2/_courage_strict_v1_qlib_catalog.json",
+      "sha256": "b1670f45e4edb9d5d777db61823d5c0d84387ebc1171377eb0cda3154ea56847"
+    },
+    "normalized_daily": {
+      "path": "data/absolute_return_direct_v1/source/normalized_daily/normalized_daily.parquet",
+      "sha256": "d366e224d5df729f40e51321a29fada995684747ccc04cf4a0a2627ad1ad4155"
+    }
+  },
+  "roots": {
+    "project_root": "/data1/lxl/workspace/datasets/.tmp/qlib",
+    "provider_root": "data/absolute_return_direct_v1/qlib_provider_source_semantics_v2",
+    "materialized_root": "data/cross_sectional_alpha_v5_infra_clean_120m/materialization_v1",
+    "preparation_root": "artifacts/cross_sectional_alpha_v5_infra_clean_120m/run_v1/preparation",
+    "documentation_root": "docs/cross_sectional_alpha_v5_infra_clean_120m"
+  },
+  "scope": {
+    "start_inclusive": "2025-07-01",
+    "end_exclusive": "2026-04-01",
+    "april_or_later_read": false,
+    "periods": {
+      "train": [
+        "2025-07-01",
+        "2026-01-05"
+      ],
+      "january": [
+        "2026-01-05",
+        "2026-02-02"
+      ],
+      "february": [
+        "2026-02-02",
+        "2026-03-02"
+      ],
+      "march": [
+        "2026-03-02",
+        "2026-04-01"
+      ]
+    },
+    "population": "full_segment_mature_signal_time_PIT_population_independent_of_future_execution_state",
+    "maturity": "target_offset_strictly_before_each_segment_end",
+    "future_status_filtering": false
+  },
+  "target": {
+    "horizon": 120,
+    "price_identity": "source_semantics_v2_VWAP1_price_return_signal_plus_2_to_signal_plus_122",
+    "estimand": "stock_price_return_minus_same_signal_observed_pool_median",
+    "industry_component": "same_signal_observed_industry_median_minus_same_signal_observed_pool_median",
+    "stock_residual": "stock_price_return_minus_same_signal_observed_industry_median",
+    "minimum_pool_members": 100,
+    "minimum_industry_members": 5,
+    "observed_percentile": "average_rank_within_same_signal_observed_targets",
+    "limit_locked_price_outcomes_included": true,
+    "missing_suspended_action_crossing_imputed": false,
+    "execution_aware_net_return_claimed": false
+  },
+  "features": {
+    "identity": "V2_core_source_semantics_v2_dynamic12_slow5_effective_dated_industry",
+    "lookback": 480,
+    "minimum_pool_members": 100,
+    "dynamic_order": [
+      "stock_ret_1",
+      "stock_ret_5",
+      "stock_vwap_bias_20",
+      "stock_high_low_range_20",
+      "stock_realized_vol_20",
+      "stock_volume_ratio_20",
+      "stock_amount_ratio_20",
+      "pool_ret_1_mean",
+      "pool_positive_breadth_1",
+      "sector_ret_5_median",
+      "sector_positive_breadth_1",
+      "sector_amount_ratio_20_median"
+    ],
+    "slow_numeric_order": [
+      "daily_ret_5",
+      "daily_ma20_bias",
+      "daily_vol_20",
+      "turnover_t1",
+      "market_cap_log"
+    ],
+    "industry": "effective_dated_source_semantics_v2_industry_id",
+    "required_provider_fields": [
+      "daily_ma20_bias",
+      "daily_ma20_bias__available",
+      "daily_ma20_bias__data_missing",
+      "daily_ret_5",
+      "daily_ret_5__available",
+      "daily_ret_5__data_missing",
+      "daily_vol_20",
+      "daily_vol_20__available",
+      "daily_vol_20__data_missing",
+      "industry_id",
+      "industry_known",
+      "market_cap_log",
+      "market_cap_log__available",
+      "market_cap_log__data_missing",
+      "minute_slot",
+      "pit_member",
+      "sector_amount_ratio_20_median",
+      "sector_amount_ratio_20_median__available",
+      "sector_amount_ratio_20_median__data_missing",
+      "sector_positive_breadth_1",
+      "sector_positive_breadth_1__available",
+      "sector_positive_breadth_1__data_missing",
+      "sector_ret_5_median",
+      "sector_ret_5_median__available",
+      "sector_ret_5_median__data_missing",
+      "session_id",
+      "signal_legal",
+      "stock_amount_ratio_20",
+      "stock_amount_ratio_20__available",
+      "stock_amount_ratio_20__data_missing",
+      "stock_high_low_range_20",
+      "stock_high_low_range_20__available",
+      "stock_high_low_range_20__data_missing",
+      "stock_realized_vol_20",
+      "stock_realized_vol_20__available",
+      "stock_realized_vol_20__data_missing",
+      "stock_ret_1",
+      "stock_ret_1__available",
+      "stock_ret_1__data_missing",
+      "stock_ret_5",
+      "stock_ret_5__available",
+      "stock_ret_5__data_missing",
+      "stock_volume_ratio_20",
+      "stock_volume_ratio_20__available",
+      "stock_volume_ratio_20__data_missing",
+      "stock_vwap_bias_20",
+      "stock_vwap_bias_20__available",
+      "stock_vwap_bias_20__data_missing"
+    ]
+  },
+  "scalers": {
+    "feature_fit_population": "all_full_Train_reference_associated_observed_feature_cells",
+    "target_fit_population": "Train_target_observed_only",
+    "fresh_v5_only": true,
+    "prior_scaler_reused": false,
+    "target_clipping": false
+  },
+  "resources": {
+    "hash_workers": 16
+  },
+  "authority": {
+    "materialization": true,
+    "scaler_fit": true,
+    "model_training": false,
+    "checkpoint_selection": false,
+    "april_or_later_read": false,
+    "strategy": false,
+    "backtest": false,
+    "trading": false,
+    "remote_push": false
+  }
+}

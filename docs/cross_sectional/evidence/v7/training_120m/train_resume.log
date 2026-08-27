@@ -1,0 +1,468 @@
+ModuleNotFoundError. CatBoostModel are skipped. (optional: maybe installing CatBoostModel can fix it.)
+ModuleNotFoundError. CatBoostModel are skipped. (optional: maybe installing CatBoostModel can fix it.)
+ModuleNotFoundError. CatBoostModel are skipped. (optional: maybe installing CatBoostModel can fix it.)
+ModuleNotFoundError. CatBoostModel are skipped. (optional: maybe installing CatBoostModel can fix it.)
+ModuleNotFoundError. CatBoostModel are skipped. (optional: maybe installing CatBoostModel can fix it.)ModuleNotFoundError. CatBoostModel are skipped. (optional: maybe installing CatBoostModel can fix it.)
+
+ModuleNotFoundError. CatBoostModel are skipped. (optional: maybe installing CatBoostModel can fix it.)ModuleNotFoundError. CatBoostModel are skipped. (optional: maybe installing CatBoostModel can fix it.)
+
+ModuleNotFoundError. XGBModel is skipped(optional: maybe installing xgboost can fix it).
+ModuleNotFoundError. XGBModel is skipped(optional: maybe installing xgboost can fix it).
+ModuleNotFoundError. XGBModel is skipped(optional: maybe installing xgboost can fix it).
+ModuleNotFoundError. XGBModel is skipped(optional: maybe installing xgboost can fix it).
+ModuleNotFoundError. XGBModel is skipped(optional: maybe installing xgboost can fix it).
+ModuleNotFoundError. XGBModel is skipped(optional: maybe installing xgboost can fix it).
+ModuleNotFoundError. XGBModel is skipped(optional: maybe installing xgboost can fix it).
+ModuleNotFoundError. XGBModel is skipped(optional: maybe installing xgboost can fix it).
+/home/luoxiaolong/miniforge3/envs/acot/lib/python3.11/site-packages/torch/distributed/c10d_logger.py:83: UserWarning: barrier(): using the device under current context. You can specify `device_id` in `init_process_group` to mute this warning.
+  return func(*args, **kwargs)
+[rank0]:[W826 17:29:57.575861362 ProcessGroupNCCL.cpp:5276] Guessing device ID based on global rank. This can cause a hang if rank to GPU mapping is heterogeneous. You can specify device_id in init_process_group()
+/data1/lxl/workspace/datasets/.tmp/qlib/qlib/contrib/model/cross_sectional_alpha_v5_execution.py:688: FutureWarning: `broadcast_buffers` is deprecated. Use `forward_sync_buffers` instead. IMPORTANT: unlike `broadcast_buffers=False`, `forward_sync_buffers=False` still syncs buffers at init. If you rely on buffers NOT being synced at init (e.g. rank-local buffers), keep using `broadcast_buffers=False` until `init_sync_buffers` is available.
+  return DistributedDataParallel(
+/data1/lxl/workspace/datasets/.tmp/qlib/qlib/contrib/model/cross_sectional_alpha_v5_execution.py:688: FutureWarning: `broadcast_buffers` is deprecated. Use `forward_sync_buffers` instead. IMPORTANT: unlike `broadcast_buffers=False`, `forward_sync_buffers=False` still syncs buffers at init. If you rely on buffers NOT being synced at init (e.g. rank-local buffers), keep using `broadcast_buffers=False` until `init_sync_buffers` is available.
+  return DistributedDataParallel(
+/data1/lxl/workspace/datasets/.tmp/qlib/qlib/contrib/model/cross_sectional_alpha_v5_execution.py:688: FutureWarning: `broadcast_buffers` is deprecated. Use `forward_sync_buffers` instead. IMPORTANT: unlike `broadcast_buffers=False`, `forward_sync_buffers=False` still syncs buffers at init. If you rely on buffers NOT being synced at init (e.g. rank-local buffers), keep using `broadcast_buffers=False` until `init_sync_buffers` is available.
+  return DistributedDataParallel(
+/data1/lxl/workspace/datasets/.tmp/qlib/qlib/contrib/model/cross_sectional_alpha_v5_execution.py:688: FutureWarning: `broadcast_buffers` is deprecated. Use `forward_sync_buffers` instead. IMPORTANT: unlike `broadcast_buffers=False`, `forward_sync_buffers=False` still syncs buffers at init. If you rely on buffers NOT being synced at init (e.g. rank-local buffers), keep using `broadcast_buffers=False` until `init_sync_buffers` is available.
+  return DistributedDataParallel(
+/data1/lxl/workspace/datasets/.tmp/qlib/qlib/contrib/model/cross_sectional_alpha_v5_execution.py:688: FutureWarning: `broadcast_buffers` is deprecated. Use `forward_sync_buffers` instead. IMPORTANT: unlike `broadcast_buffers=False`, `forward_sync_buffers=False` still syncs buffers at init. If you rely on buffers NOT being synced at init (e.g. rank-local buffers), keep using `broadcast_buffers=False` until `init_sync_buffers` is available.
+  return DistributedDataParallel(
+/data1/lxl/workspace/datasets/.tmp/qlib/qlib/contrib/model/cross_sectional_alpha_v5_execution.py:688: FutureWarning: `broadcast_buffers` is deprecated. Use `forward_sync_buffers` instead. IMPORTANT: unlike `broadcast_buffers=False`, `forward_sync_buffers=False` still syncs buffers at init. If you rely on buffers NOT being synced at init (e.g. rank-local buffers), keep using `broadcast_buffers=False` until `init_sync_buffers` is available.
+  return DistributedDataParallel(
+/data1/lxl/workspace/datasets/.tmp/qlib/qlib/contrib/model/cross_sectional_alpha_v5_execution.py:688: FutureWarning: `broadcast_buffers` is deprecated. Use `forward_sync_buffers` instead. IMPORTANT: unlike `broadcast_buffers=False`, `forward_sync_buffers=False` still syncs buffers at init. If you rely on buffers NOT being synced at init (e.g. rank-local buffers), keep using `broadcast_buffers=False` until `init_sync_buffers` is available.
+  return DistributedDataParallel(
+/data1/lxl/workspace/datasets/.tmp/qlib/qlib/contrib/model/cross_sectional_alpha_v5_execution.py:688: FutureWarning: `broadcast_buffers` is deprecated. Use `forward_sync_buffers` instead. IMPORTANT: unlike `broadcast_buffers=False`, `forward_sync_buffers=False` still syncs buffers at init. If you rely on buffers NOT being synced at init (e.g. rank-local buffers), keep using `broadcast_buffers=False` until `init_sync_buffers` is available.
+  return DistributedDataParallel(
+/home/luoxiaolong/miniforge3/envs/acot/lib/python3.11/site-packages/torch/distributed/c10d_logger.py:83: UserWarning: barrier(): using the device under current context. You can specify `device_id` in `init_process_group` to mute this warning.
+  return func(*args, **kwargs)
+[rank2]: Traceback (most recent call last):
+[rank2]:   File "/data2/lxl/workspace/datasets/.tmp/qlib/examples/cross_sectional_alpha_v7_pit20_5_10_mid80_120m/train.py", line 427, in <module>
+[rank2]:     main()
+[rank2]:   File "/data2/lxl/workspace/datasets/.tmp/qlib/examples/cross_sectional_alpha_v7_pit20_5_10_mid80_120m/train.py", line 331, in main
+[rank2]:     for batch in train_loader:
+[rank2]:   File "/home/luoxiaolong/miniforge3/envs/acot/lib/python3.11/site-packages/torch/utils/data/dataloader.py", line 725, in __next__
+[rank2]:     data = self._next_data()
+[rank2]:            ^^^^^^^^^^^^^^^^^
+[rank2]:   File "/home/luoxiaolong/miniforge3/envs/acot/lib/python3.11/site-packages/torch/utils/data/dataloader.py", line 1529, in _next_data
+[rank2]:     return self._process_data(data, worker_id)
+[rank2]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank2]:   File "/home/luoxiaolong/miniforge3/envs/acot/lib/python3.11/site-packages/torch/utils/data/dataloader.py", line 1567, in _process_data
+[rank2]:     data.reraise()
+[rank2]:   File "/home/luoxiaolong/miniforge3/envs/acot/lib/python3.11/site-packages/torch/_utils.py", line 794, in reraise
+[rank2]:     raise exception
+[rank2]: OSError: Caught OSError in DataLoader worker process 0.
+[rank2]: Original Traceback (most recent call last):
+[rank2]:   File "/home/luoxiaolong/miniforge3/envs/acot/lib/python3.11/site-packages/torch/utils/data/_utils/worker.py", line 374, in _worker_loop
+[rank2]:     data = fetcher.fetch(index)  # type: ignore[possibly-undefined]
+[rank2]:            ^^^^^^^^^^^^^^^^^^^^
+[rank2]:   File "/home/luoxiaolong/miniforge3/envs/acot/lib/python3.11/site-packages/torch/utils/data/_utils/fetch.py", line 54, in fetch
+[rank2]:     data = [self.dataset[idx] for idx in possibly_batched_index]
+[rank2]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank2]:   File "/home/luoxiaolong/miniforge3/envs/acot/lib/python3.11/site-packages/torch/utils/data/_utils/fetch.py", line 54, in <listcomp>
+[rank2]:     data = [self.dataset[idx] for idx in possibly_batched_index]
+[rank2]:             ~~~~~~~~~~~~^^^^^
+[rank2]:   File "/data1/lxl/workspace/datasets/.tmp/qlib/qlib/contrib/data/cross_sectional_alpha_v5_infra_clean_120m/dataset.py", line 670, in __getitem__
+[rank2]:     value = self.raw[int(item)]
+[rank2]:             ~~~~~~~~^^^^^^^^^^^
+[rank2]:   File "/data1/lxl/workspace/datasets/.tmp/qlib/qlib/contrib/data/cross_sectional_alpha_v5_infra_clean_120m/dataset.py", line 408, in __getitem__
+[rank2]:     arrays = self._arrays(position)
+[rank2]:              ^^^^^^^^^^^^^^^^^^^^^^
+[rank2]:   File "/data1/lxl/workspace/datasets/.tmp/qlib/qlib/contrib/data/cross_sectional_alpha_v7_pit20_5_10_mid80_120m/dataset.py", line 115, in _arrays
+[rank2]:     value = {field: self.provider.array(int(position), field) for field in fields}
+[rank2]:             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank2]:   File "/data1/lxl/workspace/datasets/.tmp/qlib/qlib/contrib/data/cross_sectional_alpha_v7_pit20_5_10_mid80_120m/dataset.py", line 115, in <dictcomp>
+[rank2]:     value = {field: self.provider.array(int(position), field) for field in fields}
+[rank2]:                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank2]:   File "/data1/lxl/workspace/datasets/.tmp/qlib/qlib/contrib/data/cross_sectional_alpha_v7_pit20_5_10_mid80_120m/provider.py", line 200, in array
+[rank2]:     return self.base.array(self.base_position[symbol], field)
+[rank2]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank2]:   File "/data1/lxl/workspace/datasets/.tmp/qlib/qlib/contrib/data/cross_sectional_alpha_v5_infra_clean_120m/provider.py", line 124, in array
+[rank2]:     return np.memmap(
+[rank2]:            ^^^^^^^^^^
+[rank2]:   File "/home/luoxiaolong/miniforge3/envs/acot/lib/python3.11/site-packages/numpy/_core/memmap.py", line 291, in __new__
+[rank2]:     mm = mmap.mmap(fid.fileno(), bytes, access=acc, offset=start)
+[rank2]:          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank2]: OSError: [Errno 24] Too many open files
+
+[rank7]: Traceback (most recent call last):
+[rank7]:   File "/data2/lxl/workspace/datasets/.tmp/qlib/examples/cross_sectional_alpha_v7_pit20_5_10_mid80_120m/train.py", line 427, in <module>
+[rank7]:     main()
+[rank7]:   File "/data2/lxl/workspace/datasets/.tmp/qlib/examples/cross_sectional_alpha_v7_pit20_5_10_mid80_120m/train.py", line 331, in main
+[rank7]:     for batch in train_loader:
+[rank7]:   File "/home/luoxiaolong/miniforge3/envs/acot/lib/python3.11/site-packages/torch/utils/data/dataloader.py", line 725, in __next__
+[rank7]:     data = self._next_data()
+[rank7]:            ^^^^^^^^^^^^^^^^^
+[rank7]:   File "/home/luoxiaolong/miniforge3/envs/acot/lib/python3.11/site-packages/torch/utils/data/dataloader.py", line 1529, in _next_data
+[rank7]:     return self._process_data(data, worker_id)
+[rank7]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank7]:   File "/home/luoxiaolong/miniforge3/envs/acot/lib/python3.11/site-packages/torch/utils/data/dataloader.py", line 1567, in _process_data
+[rank7]:     data.reraise()
+[rank7]:   File "/home/luoxiaolong/miniforge3/envs/acot/lib/python3.11/site-packages/torch/_utils.py", line 794, in reraise
+[rank7]:     raise exception
+[rank7]: OSError: Caught OSError in DataLoader worker process 0.
+[rank7]: Original Traceback (most recent call last):
+[rank7]:   File "/home/luoxiaolong/miniforge3/envs/acot/lib/python3.11/site-packages/torch/utils/data/_utils/worker.py", line 374, in _worker_loop
+[rank7]:     data = fetcher.fetch(index)  # type: ignore[possibly-undefined]
+[rank7]:            ^^^^^^^^^^^^^^^^^^^^
+[rank7]:   File "/home/luoxiaolong/miniforge3/envs/acot/lib/python3.11/site-packages/torch/utils/data/_utils/fetch.py", line 54, in fetch
+[rank7]:     data = [self.dataset[idx] for idx in possibly_batched_index]
+[rank7]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank7]:   File "/home/luoxiaolong/miniforge3/envs/acot/lib/python3.11/site-packages/torch/utils/data/_utils/fetch.py", line 54, in <listcomp>
+[rank7]:     data = [self.dataset[idx] for idx in possibly_batched_index]
+[rank7]:             ~~~~~~~~~~~~^^^^^
+[rank7]:   File "/data1/lxl/workspace/datasets/.tmp/qlib/qlib/contrib/data/cross_sectional_alpha_v5_infra_clean_120m/dataset.py", line 670, in __getitem__
+[rank7]:     value = self.raw[int(item)]
+[rank7]:             ~~~~~~~~^^^^^^^^^^^
+[rank7]:   File "/data1/lxl/workspace/datasets/.tmp/qlib/qlib/contrib/data/cross_sectional_alpha_v5_infra_clean_120m/dataset.py", line 408, in __getitem__
+[rank7]:     arrays = self._arrays(position)
+[rank7]:              ^^^^^^^^^^^^^^^^^^^^^^
+[rank7]:   File "/data1/lxl/workspace/datasets/.tmp/qlib/qlib/contrib/data/cross_sectional_alpha_v7_pit20_5_10_mid80_120m/dataset.py", line 115, in _arrays
+[rank7]:     value = {field: self.provider.array(int(position), field) for field in fields}
+[rank7]:             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank7]:   File "/data1/lxl/workspace/datasets/.tmp/qlib/qlib/contrib/data/cross_sectional_alpha_v7_pit20_5_10_mid80_120m/dataset.py", line 115, in <dictcomp>
+[rank7]:     value = {field: self.provider.array(int(position), field) for field in fields}
+[rank7]:                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank7]:   File "/data1/lxl/workspace/datasets/.tmp/qlib/qlib/contrib/data/cross_sectional_alpha_v7_pit20_5_10_mid80_120m/provider.py", line 200, in array
+[rank7]:     return self.base.array(self.base_position[symbol], field)
+[rank7]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank7]:   File "/data1/lxl/workspace/datasets/.tmp/qlib/qlib/contrib/data/cross_sectional_alpha_v5_infra_clean_120m/provider.py", line 124, in array
+[rank7]:     return np.memmap(
+[rank7]:            ^^^^^^^^^^
+[rank7]:   File "/home/luoxiaolong/miniforge3/envs/acot/lib/python3.11/site-packages/numpy/_core/memmap.py", line 291, in __new__
+[rank7]:     mm = mmap.mmap(fid.fileno(), bytes, access=acc, offset=start)
+[rank7]:          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank7]: OSError: [Errno 24] Too many open files
+
+[rank6]: Traceback (most recent call last):
+[rank6]:   File "/data2/lxl/workspace/datasets/.tmp/qlib/examples/cross_sectional_alpha_v7_pit20_5_10_mid80_120m/train.py", line 427, in <module>
+[rank6]:     main()
+[rank6]:   File "/data2/lxl/workspace/datasets/.tmp/qlib/examples/cross_sectional_alpha_v7_pit20_5_10_mid80_120m/train.py", line 331, in main
+[rank6]:     for batch in train_loader:
+[rank6]:   File "/home/luoxiaolong/miniforge3/envs/acot/lib/python3.11/site-packages/torch/utils/data/dataloader.py", line 725, in __next__
+[rank6]:     data = self._next_data()
+[rank6]:            ^^^^^^^^^^^^^^^^^
+[rank6]:   File "/home/luoxiaolong/miniforge3/envs/acot/lib/python3.11/site-packages/torch/utils/data/dataloader.py", line 1529, in _next_data
+[rank6]:     return self._process_data(data, worker_id)
+[rank6]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank6]:   File "/home/luoxiaolong/miniforge3/envs/acot/lib/python3.11/site-packages/torch/utils/data/dataloader.py", line 1567, in _process_data
+[rank6]:     data.reraise()
+[rank6]:   File "/home/luoxiaolong/miniforge3/envs/acot/lib/python3.11/site-packages/torch/_utils.py", line 794, in reraise
+[rank6]:     raise exception
+[rank6]: OSError: Caught OSError in DataLoader worker process 0.
+[rank6]: Original Traceback (most recent call last):
+[rank6]:   File "/home/luoxiaolong/miniforge3/envs/acot/lib/python3.11/site-packages/torch/utils/data/_utils/worker.py", line 374, in _worker_loop
+[rank6]:     data = fetcher.fetch(index)  # type: ignore[possibly-undefined]
+[rank6]:            ^^^^^^^^^^^^^^^^^^^^
+[rank6]:   File "/home/luoxiaolong/miniforge3/envs/acot/lib/python3.11/site-packages/torch/utils/data/_utils/fetch.py", line 54, in fetch
+[rank6]:     data = [self.dataset[idx] for idx in possibly_batched_index]
+[rank6]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank6]:   File "/home/luoxiaolong/miniforge3/envs/acot/lib/python3.11/site-packages/torch/utils/data/_utils/fetch.py", line 54, in <listcomp>
+[rank6]:     data = [self.dataset[idx] for idx in possibly_batched_index]
+[rank6]:             ~~~~~~~~~~~~^^^^^
+[rank6]:   File "/data1/lxl/workspace/datasets/.tmp/qlib/qlib/contrib/data/cross_sectional_alpha_v5_infra_clean_120m/dataset.py", line 670, in __getitem__
+[rank6]:     value = self.raw[int(item)]
+[rank6]:             ~~~~~~~~^^^^^^^^^^^
+[rank6]:   File "/data1/lxl/workspace/datasets/.tmp/qlib/qlib/contrib/data/cross_sectional_alpha_v5_infra_clean_120m/dataset.py", line 408, in __getitem__
+[rank6]:     arrays = self._arrays(position)
+[rank6]:              ^^^^^^^^^^^^^^^^^^^^^^
+[rank6]:   File "/data1/lxl/workspace/datasets/.tmp/qlib/qlib/contrib/data/cross_sectional_alpha_v7_pit20_5_10_mid80_120m/dataset.py", line 115, in _arrays
+[rank6]:     value = {field: self.provider.array(int(position), field) for field in fields}
+[rank6]:             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank6]:   File "/data1/lxl/workspace/datasets/.tmp/qlib/qlib/contrib/data/cross_sectional_alpha_v7_pit20_5_10_mid80_120m/dataset.py", line 115, in <dictcomp>
+[rank6]:     value = {field: self.provider.array(int(position), field) for field in fields}
+[rank6]:                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank6]:   File "/data1/lxl/workspace/datasets/.tmp/qlib/qlib/contrib/data/cross_sectional_alpha_v7_pit20_5_10_mid80_120m/provider.py", line 200, in array
+[rank6]:     return self.base.array(self.base_position[symbol], field)
+[rank6]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank6]:   File "/data1/lxl/workspace/datasets/.tmp/qlib/qlib/contrib/data/cross_sectional_alpha_v5_infra_clean_120m/provider.py", line 124, in array
+[rank6]:     return np.memmap(
+[rank6]:            ^^^^^^^^^^
+[rank6]:   File "/home/luoxiaolong/miniforge3/envs/acot/lib/python3.11/site-packages/numpy/_core/memmap.py", line 291, in __new__
+[rank6]:     mm = mmap.mmap(fid.fileno(), bytes, access=acc, offset=start)
+[rank6]:          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank6]: OSError: [Errno 24] Too many open files
+
+[rank5]: Traceback (most recent call last):
+[rank5]:   File "/data2/lxl/workspace/datasets/.tmp/qlib/examples/cross_sectional_alpha_v7_pit20_5_10_mid80_120m/train.py", line 427, in <module>
+[rank5]:     main()
+[rank5]:   File "/data2/lxl/workspace/datasets/.tmp/qlib/examples/cross_sectional_alpha_v7_pit20_5_10_mid80_120m/train.py", line 331, in main
+[rank5]:     for batch in train_loader:
+[rank5]:   File "/home/luoxiaolong/miniforge3/envs/acot/lib/python3.11/site-packages/torch/utils/data/dataloader.py", line 725, in __next__
+[rank5]:     data = self._next_data()
+[rank5]:            ^^^^^^^^^^^^^^^^^
+[rank5]:   File "/home/luoxiaolong/miniforge3/envs/acot/lib/python3.11/site-packages/torch/utils/data/dataloader.py", line 1529, in _next_data
+[rank5]:     return self._process_data(data, worker_id)
+[rank5]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank5]:   File "/home/luoxiaolong/miniforge3/envs/acot/lib/python3.11/site-packages/torch/utils/data/dataloader.py", line 1567, in _process_data
+[rank5]:     data.reraise()
+[rank5]:   File "/home/luoxiaolong/miniforge3/envs/acot/lib/python3.11/site-packages/torch/_utils.py", line 794, in reraise
+[rank5]:     raise exception
+[rank5]: OSError: Caught OSError in DataLoader worker process 0.
+[rank5]: Original Traceback (most recent call last):
+[rank5]:   File "/home/luoxiaolong/miniforge3/envs/acot/lib/python3.11/site-packages/torch/utils/data/_utils/worker.py", line 374, in _worker_loop
+[rank5]:     data = fetcher.fetch(index)  # type: ignore[possibly-undefined]
+[rank5]:            ^^^^^^^^^^^^^^^^^^^^
+[rank5]:   File "/home/luoxiaolong/miniforge3/envs/acot/lib/python3.11/site-packages/torch/utils/data/_utils/fetch.py", line 54, in fetch
+[rank5]:     data = [self.dataset[idx] for idx in possibly_batched_index]
+[rank5]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank5]:   File "/home/luoxiaolong/miniforge3/envs/acot/lib/python3.11/site-packages/torch/utils/data/_utils/fetch.py", line 54, in <listcomp>
+[rank5]:     data = [self.dataset[idx] for idx in possibly_batched_index]
+[rank5]:             ~~~~~~~~~~~~^^^^^
+[rank5]:   File "/data1/lxl/workspace/datasets/.tmp/qlib/qlib/contrib/data/cross_sectional_alpha_v5_infra_clean_120m/dataset.py", line 670, in __getitem__
+[rank5]:     value = self.raw[int(item)]
+[rank5]:             ~~~~~~~~^^^^^^^^^^^
+[rank5]:   File "/data1/lxl/workspace/datasets/.tmp/qlib/qlib/contrib/data/cross_sectional_alpha_v5_infra_clean_120m/dataset.py", line 408, in __getitem__
+[rank5]:     arrays = self._arrays(position)
+[rank5]:              ^^^^^^^^^^^^^^^^^^^^^^
+[rank5]:   File "/data1/lxl/workspace/datasets/.tmp/qlib/qlib/contrib/data/cross_sectional_alpha_v7_pit20_5_10_mid80_120m/dataset.py", line 115, in _arrays
+[rank5]:     value = {field: self.provider.array(int(position), field) for field in fields}
+[rank5]:             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank5]:   File "/data1/lxl/workspace/datasets/.tmp/qlib/qlib/contrib/data/cross_sectional_alpha_v7_pit20_5_10_mid80_120m/dataset.py", line 115, in <dictcomp>
+[rank5]:     value = {field: self.provider.array(int(position), field) for field in fields}
+[rank5]:                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank5]:   File "/data1/lxl/workspace/datasets/.tmp/qlib/qlib/contrib/data/cross_sectional_alpha_v7_pit20_5_10_mid80_120m/provider.py", line 200, in array
+[rank5]:     return self.base.array(self.base_position[symbol], field)
+[rank5]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank5]:   File "/data1/lxl/workspace/datasets/.tmp/qlib/qlib/contrib/data/cross_sectional_alpha_v5_infra_clean_120m/provider.py", line 124, in array
+[rank5]:     return np.memmap(
+[rank5]:            ^^^^^^^^^^
+[rank5]:   File "/home/luoxiaolong/miniforge3/envs/acot/lib/python3.11/site-packages/numpy/_core/memmap.py", line 291, in __new__
+[rank5]:     mm = mmap.mmap(fid.fileno(), bytes, access=acc, offset=start)
+[rank5]:          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank5]: OSError: [Errno 24] Too many open files
+
+[rank4]: Traceback (most recent call last):
+[rank4]:   File "/data2/lxl/workspace/datasets/.tmp/qlib/examples/cross_sectional_alpha_v7_pit20_5_10_mid80_120m/train.py", line 427, in <module>
+[rank4]:     main()
+[rank4]:   File "/data2/lxl/workspace/datasets/.tmp/qlib/examples/cross_sectional_alpha_v7_pit20_5_10_mid80_120m/train.py", line 331, in main
+[rank4]:     for batch in train_loader:
+[rank4]:   File "/home/luoxiaolong/miniforge3/envs/acot/lib/python3.11/site-packages/torch/utils/data/dataloader.py", line 725, in __next__
+[rank4]:     data = self._next_data()
+[rank4]:            ^^^^^^^^^^^^^^^^^
+[rank4]:   File "/home/luoxiaolong/miniforge3/envs/acot/lib/python3.11/site-packages/torch/utils/data/dataloader.py", line 1529, in _next_data
+[rank4]:     return self._process_data(data, worker_id)
+[rank4]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank4]:   File "/home/luoxiaolong/miniforge3/envs/acot/lib/python3.11/site-packages/torch/utils/data/dataloader.py", line 1567, in _process_data
+[rank4]:     data.reraise()
+[rank4]:   File "/home/luoxiaolong/miniforge3/envs/acot/lib/python3.11/site-packages/torch/_utils.py", line 794, in reraise
+[rank4]:     raise exception
+[rank4]: OSError: Caught OSError in DataLoader worker process 0.
+[rank4]: Original Traceback (most recent call last):
+[rank4]:   File "/home/luoxiaolong/miniforge3/envs/acot/lib/python3.11/site-packages/torch/utils/data/_utils/worker.py", line 374, in _worker_loop
+[rank4]:     data = fetcher.fetch(index)  # type: ignore[possibly-undefined]
+[rank4]:            ^^^^^^^^^^^^^^^^^^^^
+[rank4]:   File "/home/luoxiaolong/miniforge3/envs/acot/lib/python3.11/site-packages/torch/utils/data/_utils/fetch.py", line 54, in fetch
+[rank4]:     data = [self.dataset[idx] for idx in possibly_batched_index]
+[rank4]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank4]:   File "/home/luoxiaolong/miniforge3/envs/acot/lib/python3.11/site-packages/torch/utils/data/_utils/fetch.py", line 54, in <listcomp>
+[rank4]:     data = [self.dataset[idx] for idx in possibly_batched_index]
+[rank4]:             ~~~~~~~~~~~~^^^^^
+[rank4]:   File "/data1/lxl/workspace/datasets/.tmp/qlib/qlib/contrib/data/cross_sectional_alpha_v5_infra_clean_120m/dataset.py", line 670, in __getitem__
+[rank4]:     value = self.raw[int(item)]
+[rank4]:             ~~~~~~~~^^^^^^^^^^^
+[rank4]:   File "/data1/lxl/workspace/datasets/.tmp/qlib/qlib/contrib/data/cross_sectional_alpha_v5_infra_clean_120m/dataset.py", line 408, in __getitem__
+[rank4]:     arrays = self._arrays(position)
+[rank4]:              ^^^^^^^^^^^^^^^^^^^^^^
+[rank4]:   File "/data1/lxl/workspace/datasets/.tmp/qlib/qlib/contrib/data/cross_sectional_alpha_v7_pit20_5_10_mid80_120m/dataset.py", line 115, in _arrays
+[rank4]:     value = {field: self.provider.array(int(position), field) for field in fields}
+[rank4]:             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank4]:   File "/data1/lxl/workspace/datasets/.tmp/qlib/qlib/contrib/data/cross_sectional_alpha_v7_pit20_5_10_mid80_120m/dataset.py", line 115, in <dictcomp>
+[rank4]:     value = {field: self.provider.array(int(position), field) for field in fields}
+[rank4]:                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank4]:   File "/data1/lxl/workspace/datasets/.tmp/qlib/qlib/contrib/data/cross_sectional_alpha_v7_pit20_5_10_mid80_120m/provider.py", line 200, in array
+[rank4]:     return self.base.array(self.base_position[symbol], field)
+[rank4]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank4]:   File "/data1/lxl/workspace/datasets/.tmp/qlib/qlib/contrib/data/cross_sectional_alpha_v5_infra_clean_120m/provider.py", line 124, in array
+[rank4]:     return np.memmap(
+[rank4]:            ^^^^^^^^^^
+[rank4]:   File "/home/luoxiaolong/miniforge3/envs/acot/lib/python3.11/site-packages/numpy/_core/memmap.py", line 291, in __new__
+[rank4]:     mm = mmap.mmap(fid.fileno(), bytes, access=acc, offset=start)
+[rank4]:          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank4]: OSError: [Errno 24] Too many open files
+
+[rank3]: Traceback (most recent call last):
+[rank3]:   File "/data2/lxl/workspace/datasets/.tmp/qlib/examples/cross_sectional_alpha_v7_pit20_5_10_mid80_120m/train.py", line 427, in <module>
+[rank3]:     main()
+[rank3]:   File "/data2/lxl/workspace/datasets/.tmp/qlib/examples/cross_sectional_alpha_v7_pit20_5_10_mid80_120m/train.py", line 331, in main
+[rank3]:     for batch in train_loader:
+[rank3]:   File "/home/luoxiaolong/miniforge3/envs/acot/lib/python3.11/site-packages/torch/utils/data/dataloader.py", line 725, in __next__
+[rank3]:     data = self._next_data()
+[rank3]:            ^^^^^^^^^^^^^^^^^
+[rank3]:   File "/home/luoxiaolong/miniforge3/envs/acot/lib/python3.11/site-packages/torch/utils/data/dataloader.py", line 1529, in _next_data
+[rank3]:     return self._process_data(data, worker_id)
+[rank3]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank3]:   File "/home/luoxiaolong/miniforge3/envs/acot/lib/python3.11/site-packages/torch/utils/data/dataloader.py", line 1567, in _process_data
+[rank3]:     data.reraise()
+[rank3]:   File "/home/luoxiaolong/miniforge3/envs/acot/lib/python3.11/site-packages/torch/_utils.py", line 794, in reraise
+[rank3]:     raise exception
+[rank3]: OSError: Caught OSError in DataLoader worker process 0.
+[rank3]: Original Traceback (most recent call last):
+[rank3]:   File "/home/luoxiaolong/miniforge3/envs/acot/lib/python3.11/site-packages/torch/utils/data/_utils/worker.py", line 374, in _worker_loop
+[rank3]:     data = fetcher.fetch(index)  # type: ignore[possibly-undefined]
+[rank3]:            ^^^^^^^^^^^^^^^^^^^^
+[rank3]:   File "/home/luoxiaolong/miniforge3/envs/acot/lib/python3.11/site-packages/torch/utils/data/_utils/fetch.py", line 54, in fetch
+[rank3]:     data = [self.dataset[idx] for idx in possibly_batched_index]
+[rank3]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank3]:   File "/home/luoxiaolong/miniforge3/envs/acot/lib/python3.11/site-packages/torch/utils/data/_utils/fetch.py", line 54, in <listcomp>
+[rank3]:     data = [self.dataset[idx] for idx in possibly_batched_index]
+[rank3]:             ~~~~~~~~~~~~^^^^^
+[rank3]:   File "/data1/lxl/workspace/datasets/.tmp/qlib/qlib/contrib/data/cross_sectional_alpha_v5_infra_clean_120m/dataset.py", line 670, in __getitem__
+[rank3]:     value = self.raw[int(item)]
+[rank3]:             ~~~~~~~~^^^^^^^^^^^
+[rank3]:   File "/data1/lxl/workspace/datasets/.tmp/qlib/qlib/contrib/data/cross_sectional_alpha_v5_infra_clean_120m/dataset.py", line 408, in __getitem__
+[rank3]:     arrays = self._arrays(position)
+[rank3]:              ^^^^^^^^^^^^^^^^^^^^^^
+[rank3]:   File "/data1/lxl/workspace/datasets/.tmp/qlib/qlib/contrib/data/cross_sectional_alpha_v7_pit20_5_10_mid80_120m/dataset.py", line 115, in _arrays
+[rank3]:     value = {field: self.provider.array(int(position), field) for field in fields}
+[rank3]:             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank3]:   File "/data1/lxl/workspace/datasets/.tmp/qlib/qlib/contrib/data/cross_sectional_alpha_v7_pit20_5_10_mid80_120m/dataset.py", line 115, in <dictcomp>
+[rank3]:     value = {field: self.provider.array(int(position), field) for field in fields}
+[rank3]:                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank3]:   File "/data1/lxl/workspace/datasets/.tmp/qlib/qlib/contrib/data/cross_sectional_alpha_v7_pit20_5_10_mid80_120m/provider.py", line 200, in array
+[rank3]:     return self.base.array(self.base_position[symbol], field)
+[rank3]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank3]:   File "/data1/lxl/workspace/datasets/.tmp/qlib/qlib/contrib/data/cross_sectional_alpha_v5_infra_clean_120m/provider.py", line 124, in array
+[rank3]:     return np.memmap(
+[rank3]:            ^^^^^^^^^^
+[rank3]:   File "/home/luoxiaolong/miniforge3/envs/acot/lib/python3.11/site-packages/numpy/_core/memmap.py", line 291, in __new__
+[rank3]:     mm = mmap.mmap(fid.fileno(), bytes, access=acc, offset=start)
+[rank3]:          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank3]: OSError: [Errno 24] Too many open files
+
+[rank1]: Traceback (most recent call last):
+[rank1]:   File "/data2/lxl/workspace/datasets/.tmp/qlib/examples/cross_sectional_alpha_v7_pit20_5_10_mid80_120m/train.py", line 427, in <module>
+[rank1]:     main()
+[rank1]:   File "/data2/lxl/workspace/datasets/.tmp/qlib/examples/cross_sectional_alpha_v7_pit20_5_10_mid80_120m/train.py", line 331, in main
+[rank1]:     for batch in train_loader:
+[rank1]:   File "/home/luoxiaolong/miniforge3/envs/acot/lib/python3.11/site-packages/torch/utils/data/dataloader.py", line 725, in __next__
+[rank1]:     data = self._next_data()
+[rank1]:            ^^^^^^^^^^^^^^^^^
+[rank1]:   File "/home/luoxiaolong/miniforge3/envs/acot/lib/python3.11/site-packages/torch/utils/data/dataloader.py", line 1529, in _next_data
+[rank1]:     return self._process_data(data, worker_id)
+[rank1]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank1]:   File "/home/luoxiaolong/miniforge3/envs/acot/lib/python3.11/site-packages/torch/utils/data/dataloader.py", line 1567, in _process_data
+[rank1]:     data.reraise()
+[rank1]:   File "/home/luoxiaolong/miniforge3/envs/acot/lib/python3.11/site-packages/torch/_utils.py", line 794, in reraise
+[rank1]:     raise exception
+[rank1]: OSError: Caught OSError in DataLoader worker process 0.
+[rank1]: Original Traceback (most recent call last):
+[rank1]:   File "/home/luoxiaolong/miniforge3/envs/acot/lib/python3.11/site-packages/torch/utils/data/_utils/worker.py", line 374, in _worker_loop
+[rank1]:     data = fetcher.fetch(index)  # type: ignore[possibly-undefined]
+[rank1]:            ^^^^^^^^^^^^^^^^^^^^
+[rank1]:   File "/home/luoxiaolong/miniforge3/envs/acot/lib/python3.11/site-packages/torch/utils/data/_utils/fetch.py", line 54, in fetch
+[rank1]:     data = [self.dataset[idx] for idx in possibly_batched_index]
+[rank1]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank1]:   File "/home/luoxiaolong/miniforge3/envs/acot/lib/python3.11/site-packages/torch/utils/data/_utils/fetch.py", line 54, in <listcomp>
+[rank1]:     data = [self.dataset[idx] for idx in possibly_batched_index]
+[rank1]:             ~~~~~~~~~~~~^^^^^
+[rank1]:   File "/data1/lxl/workspace/datasets/.tmp/qlib/qlib/contrib/data/cross_sectional_alpha_v5_infra_clean_120m/dataset.py", line 670, in __getitem__
+[rank1]:     value = self.raw[int(item)]
+[rank1]:             ~~~~~~~~^^^^^^^^^^^
+[rank1]:   File "/data1/lxl/workspace/datasets/.tmp/qlib/qlib/contrib/data/cross_sectional_alpha_v5_infra_clean_120m/dataset.py", line 408, in __getitem__
+[rank1]:     arrays = self._arrays(position)
+[rank1]:              ^^^^^^^^^^^^^^^^^^^^^^
+[rank1]:   File "/data1/lxl/workspace/datasets/.tmp/qlib/qlib/contrib/data/cross_sectional_alpha_v7_pit20_5_10_mid80_120m/dataset.py", line 115, in _arrays
+[rank1]:     value = {field: self.provider.array(int(position), field) for field in fields}
+[rank1]:             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank1]:   File "/data1/lxl/workspace/datasets/.tmp/qlib/qlib/contrib/data/cross_sectional_alpha_v7_pit20_5_10_mid80_120m/dataset.py", line 115, in <dictcomp>
+[rank1]:     value = {field: self.provider.array(int(position), field) for field in fields}
+[rank1]:                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank1]:   File "/data1/lxl/workspace/datasets/.tmp/qlib/qlib/contrib/data/cross_sectional_alpha_v7_pit20_5_10_mid80_120m/provider.py", line 200, in array
+[rank1]:     return self.base.array(self.base_position[symbol], field)
+[rank1]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank1]:   File "/data1/lxl/workspace/datasets/.tmp/qlib/qlib/contrib/data/cross_sectional_alpha_v5_infra_clean_120m/provider.py", line 124, in array
+[rank1]:     return np.memmap(
+[rank1]:            ^^^^^^^^^^
+[rank1]:   File "/home/luoxiaolong/miniforge3/envs/acot/lib/python3.11/site-packages/numpy/_core/memmap.py", line 291, in __new__
+[rank1]:     mm = mmap.mmap(fid.fileno(), bytes, access=acc, offset=start)
+[rank1]:          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank1]: OSError: [Errno 24] Too many open files
+
+W0826 17:30:02.852000 3501346 /data2/lxl/miniforge3/envs/acot/lib/python3.11/site-packages/torch/distributed/elastic/multiprocessing/api.py:1028] Sending process 3501411 closing signal SIGTERM
+W0826 17:30:02.854000 3501346 /data2/lxl/miniforge3/envs/acot/lib/python3.11/site-packages/torch/distributed/elastic/multiprocessing/api.py:1028] Sending process 3501412 closing signal SIGTERM
+W0826 17:30:02.854000 3501346 /data2/lxl/miniforge3/envs/acot/lib/python3.11/site-packages/torch/distributed/elastic/multiprocessing/api.py:1028] Sending process 3501413 closing signal SIGTERM
+W0826 17:30:02.854000 3501346 /data2/lxl/miniforge3/envs/acot/lib/python3.11/site-packages/torch/distributed/elastic/multiprocessing/api.py:1028] Sending process 3501414 closing signal SIGTERM
+W0826 17:30:02.854000 3501346 /data2/lxl/miniforge3/envs/acot/lib/python3.11/site-packages/torch/distributed/elastic/multiprocessing/api.py:1028] Sending process 3501415 closing signal SIGTERM
+W0826 17:30:02.854000 3501346 /data2/lxl/miniforge3/envs/acot/lib/python3.11/site-packages/torch/distributed/elastic/multiprocessing/api.py:1028] Sending process 3501416 closing signal SIGTERM
+W0826 17:30:02.855000 3501346 /data2/lxl/miniforge3/envs/acot/lib/python3.11/site-packages/torch/distributed/elastic/multiprocessing/api.py:1028] Sending process 3501418 closing signal SIGTERM
+E0826 17:30:03.885000 3501346 /data2/lxl/miniforge3/envs/acot/lib/python3.11/site-packages/torch/distributed/elastic/multiprocessing/api.py:1002] failed (exitcode: 1) local_rank: 6 (pid: 3501417) of binary: /home/luoxiaolong/miniforge3/envs/acot/bin/python
+Traceback (most recent call last):
+  File "/home/luoxiaolong/miniforge3/envs/acot/bin/torchrun", line 6, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/home/luoxiaolong/miniforge3/envs/acot/lib/python3.11/site-packages/torch/distributed/elastic/multiprocessing/errors/__init__.py", line 367, in wrapper
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/luoxiaolong/miniforge3/envs/acot/lib/python3.11/site-packages/torch/distributed/run.py", line 1028, in main
+    run(args)
+  File "/home/luoxiaolong/miniforge3/envs/acot/lib/python3.11/site-packages/torch/distributed/run.py", line 1019, in run
+    elastic_launch(
+  File "/home/luoxiaolong/miniforge3/envs/acot/lib/python3.11/site-packages/torch/distributed/launcher/api.py", line 194, in __call__
+    return launch_agent(
+           ^^^^^^^^^^^^^
+  File "/home/luoxiaolong/miniforge3/envs/acot/lib/python3.11/site-packages/torch/distributed/launcher/api.py", line 383, in launch_agent
+    raise ChildFailedError(
+torch.distributed.elastic.multiprocessing.errors.ChildFailedError: 
+============================================================
+examples/cross_sectional_alpha_v7_pit20_5_10_mid80_120m/train.py FAILED
+------------------------------------------------------------
+Failures:
+[1]:
+  time      : 2026-08-26_17:30:03
+  host      : localhost.localdomain
+  rank      : 0 (local_rank: 0)
+  exitcode  : -15 (pid: 3501411)  (SIGTERM)
+  error_file: <N/A>
+  traceback : Signal 15 (SIGTERM) received by PID 3501411
+[2]:
+  time      : 2026-08-26_17:30:03
+  host      : localhost.localdomain
+  rank      : 1 (local_rank: 1)
+  exitcode  : -15 (pid: 3501412)  (SIGTERM)
+  error_file: <N/A>
+  traceback : Signal 15 (SIGTERM) received by PID 3501412
+[3]:
+  time      : 2026-08-26_17:30:03
+  host      : localhost.localdomain
+  rank      : 2 (local_rank: 2)
+  exitcode  : 1 (pid: 3501413) 
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+[4]:
+  time      : 2026-08-26_17:30:03
+  host      : localhost.localdomain
+  rank      : 3 (local_rank: 3)
+  exitcode  : -15 (pid: 3501414)  (SIGTERM)
+  error_file: <N/A>
+  traceback : Signal 15 (SIGTERM) received by PID 3501414
+[5]:
+  time      : 2026-08-26_17:30:03
+  host      : localhost.localdomain
+  rank      : 4 (local_rank: 4)
+  exitcode  : 1 (pid: 3501415) 
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+[6]:
+  time      : 2026-08-26_17:30:03
+  host      : localhost.localdomain
+  rank      : 5 (local_rank: 5)
+  exitcode  : -15 (pid: 3501416)  (SIGTERM)
+  error_file: <N/A>
+  traceback : Signal 15 (SIGTERM) received by PID 3501416
+[7]:
+  time      : 2026-08-26_17:30:03
+  host      : localhost.localdomain
+  rank      : 7 (local_rank: 7)
+  exitcode  : -15 (pid: 3501418)  (SIGTERM)
+  error_file: <N/A>
+  traceback : Signal 15 (SIGTERM) received by PID 3501418
+------------------------------------------------------------
+Root Cause (first observed failure):
+[0]:
+  time      : 2026-08-26_17:30:02
+  host      : localhost.localdomain
+  rank      : 6 (local_rank: 6)
+  exitcode  : 1 (pid: 3501417) 
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+============================================================

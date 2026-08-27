@@ -1,0 +1,405 @@
+{
+  "config_sha256": "5d4c0af2bce96d51d825fa82901d8a21ff623b76a970bb01286ea2e6c0c0a912",
+  "coverage": {
+    "period_rows": {
+      "february": 707328,
+      "january": 1034064,
+      "march": 1226880,
+      "train": 7301712
+    },
+    "sample_partitions": 2162,
+    "signal_population_rows": 10269984,
+    "signal_times": 8640
+  },
+  "decision": "PASS_V5_NO_TRAINING_OUTCOME_POPULATION_AUDIT_PRICE_RETURN_CONTRACT_READY",
+  "execution": {
+    "april_or_later_read": false,
+    "checkpoint_selection": false,
+    "feature_or_sequence_materialization": false,
+    "model_training": false,
+    "remote_push": false,
+    "strategy_backtest_trading": false
+  },
+  "execution_state_priority": [
+    "SEGMENT_CUTOFF",
+    "CORPORATE_ACTION_CROSSING",
+    "SUSPENDED_OR_MISSING",
+    "LIMIT_LOCKED",
+    "NORMAL"
+  ],
+  "experiment_id": "cross_sectional_alpha_v5_infra_clean_120m",
+  "files": [
+    {
+      "bytes": 512,
+      "path": "independent_flags_by_period.csv",
+      "rows": 4,
+      "sha256": "5d43a4ddad8a1bb1f8e43c70d059f22b410bd9c98d3201acb0e8eee99b3340a4"
+    },
+    {
+      "bytes": 1273,
+      "path": "locked_price_outcome_position.csv",
+      "rows": 8,
+      "sha256": "8e65cd48741237b7acb60d80f2039c9404801a547f344c9e3dea70d691357e9a"
+    },
+    {
+      "bytes": 4065,
+      "path": "old_label_vs_v5_outcome_diagnostic.csv",
+      "rows": 56,
+      "sha256": "73919e4c0233b156f572f7751495c77878b21f3db99dbaa5bc81ba6c91f68a00"
+    },
+    {
+      "bytes": 987,
+      "path": "pool_center_summary.csv",
+      "rows": 4,
+      "sha256": "cc4d3244455c92477142aad874ed7fbde06235b11c34851dff062eddd5b1b01c"
+    },
+    {
+      "bytes": 693206410,
+      "path": "population_outcomes_120m.parquet",
+      "rows": 10269984,
+      "sha256": "9e06411af3d3743e041387a8a68cb0bda9bb56540ad957f007a9cb7da9440300"
+    },
+    {
+      "bytes": 81762,
+      "path": "population_status_by_date.csv",
+      "rows": 1026,
+      "sha256": "ce407a048b25e2190afde66cf61165cc113da9e04e7757bc6d1e4452e92ed699"
+    },
+    {
+      "bytes": 229375,
+      "path": "population_status_by_industry.csv",
+      "rows": 3082,
+      "sha256": "1eecf1e25667ba26f5508410d2a198f869e22dde06b9965912c0ef6ea30837bf"
+    },
+    {
+      "bytes": 78966,
+      "path": "population_status_by_minute.csv",
+      "rows": 1088,
+      "sha256": "c996f8ef1b41ec359f229639e6e3a5283a301767ddd49057ef71529bdd419c57"
+    },
+    {
+      "bytes": 2491,
+      "path": "population_status_by_period.csv",
+      "rows": 26,
+      "sha256": "cc24bee215af70cb34970edcbbbf288a6d377a0537152fa5b57e3b2f2aa80954"
+    },
+    {
+      "bytes": 8292,
+      "path": "population_status_by_turnover.csv",
+      "rows": 102,
+      "sha256": "58b55003186e7871f60b6b6ad13f951e4610854a6d692f10b8e6e8a7aa27a76e"
+    },
+    {
+      "bytes": 16780281,
+      "path": "signal_industry_center_comparison.parquet",
+      "rows": 1206864,
+      "sha256": "09d9cf3d47923bd95b0f36fb8df3048132fe4fb64595a7e7694083c54791ca46"
+    },
+    {
+      "bytes": 988693,
+      "path": "signal_pool_center_comparison.csv",
+      "rows": 8592,
+      "sha256": "761b76479d230832ce12b436a0fb52490f15277a822df674b69ef3af2fc2bc5a"
+    }
+  ],
+  "input_identities": {
+    "accepted_actions": {
+      "path": "data/absolute_return_direct_v1/source/accepted_actions/accepted_effective_dated_corporate_actions.parquet",
+      "sha256": "c1e29658f577ac5ec52eb9d9f9be327e6c121d23dd7ad8d7fffaf76639e279b4"
+    },
+    "canonical_bounded_minute_manifest": {
+      "path": "/data1/lxl/workspace/datasets/.tmp/dataset/xianyu/bounded_research_202406_202606_v1/_research_bounded_source_manifest.json",
+      "sha256": "12a090dc91d7f5d06cca1ad5a612e6e376c56968784ea310da458150a30241b4"
+    },
+    "label_manifest": {
+      "path": "artifacts/absolute_return_direct_v1/stages/labels/authorization-b52bc1621b7456424e14673d/_c3_label_manifest.json",
+      "sha256": "2653b06ebacb8297204e56707e937c5729d7ee756eae8b0a151c17980cb6c669"
+    },
+    "official_minute_axis": {
+      "path": "data/absolute_return_direct_v1/source/official_axis/official_minute_axis.parquet",
+      "sha256": "582c6d85479cac8219f11ea33f41bd4d66753a7e6de5054467ce6956d9748243"
+    },
+    "quarantined_actions": {
+      "path": "data/absolute_return_direct_v1/source/quarantined_actions/quarantined_factor_changes.parquet",
+      "sha256": "8e8d74a1fa356ec099a4cf673d591d3c1f2b968679c5242ed3a1275d611a9bfa"
+    },
+    "raw_minute_source_identity": {
+      "path": "data/absolute_return_direct_v1/source/minute_snapshot/_source_identity_manifest.json",
+      "sha256": "87bd5d642496ec08cffaeedb8545cb50cca40d7e26f8acac680f752403fe6763"
+    },
+    "source_semantics_v2_module": {
+      "path": "qlib/contrib/data/absolute_return_direct_v1/feature_sequence_source_semantics_v2.py",
+      "sha256": "8af2eb820c6cd8e134ea1e1645ef35227d9d0ba96419f243cb3fd76dc1c10e62"
+    },
+    "source_semantics_v2_provider_catalog": {
+      "path": "data/absolute_return_direct_v1/qlib_provider_source_semantics_v2/_courage_strict_v1_qlib_catalog.json",
+      "sha256": "b1670f45e4edb9d5d777db61823d5c0d84387ebc1171377eb0cda3154ea56847"
+    },
+    "source_semantics_v2_status": {
+      "path": "artifacts/absolute_return_pit_10_15_v1/source_semantics_v2/effective_dated_status_v2_preapril.parquet",
+      "sha256": "83449e0d0d51d65d16dd0886c420a8edd4e785d88635f946a88e8198e7c33250"
+    },
+    "v4_training_manifest_provenance_only": {
+      "path": "artifacts/cross_sectional_alpha_v4_pairwise_correction/run_v1/training_120m/manifest.json",
+      "sha256": "a71b3009ce502d6e7c2a6c608f1b20bed13193514c7de56cb31f23ac133268a7"
+    }
+  },
+  "invariants": {
+    "minimum_observation_violations": 0,
+    "pit_band_violations": 0,
+    "provider_finite_raw_cells": 730095636,
+    "provider_raw_float32_bit_mismatches": 0,
+    "provider_raw_maximum_absolute_delta": 0.0,
+    "raw_aligned_official_rows": 124718160,
+    "raw_merged_official_rows": 124718160,
+    "raw_predicate_source_rows": 125237819,
+    "rows": 10269984,
+    "signal_time_mismatches": 0,
+    "strict_t_minus_1_violations": 0,
+    "survivor_parity_mismatches": 0,
+    "valid_price_parity_max_abs": 0.0,
+    "valid_price_parity_mean_abs": 0.0,
+    "valid_price_parity_missing": 0,
+    "valid_price_parity_p95_abs": 0.0,
+    "valid_price_parity_rows": 9356981
+  },
+  "legacy_source_note": "the legacy filtered snapshot manifest is provenance-only; its historical absolute paths were not resolved and its files were not byte-compared with the multi-year canonical source; 14 canonical-manifest-missing symbols used the governed repository relocation explicitly",
+  "old_label_parity_is_diagnostic_not_gate": true,
+  "physical_source_note": "canonical bounded files contain dates outside the audit window; every parquet read used predicate filters trade_date >= 2025-04-01 and trade_date < 2026-04-01",
+  "population_contract": {
+    "corporate_action_crossing": "audit_raw_price_separately_but_exclude_from_expanded_center",
+    "expanded_observed_price_population": "survivor_plus_period_mature_ENTRY_LIMIT_LOCKED_or_TARGET_LIMIT_LOCKED_with_positive_finite_entry_and_target_VWAP1",
+    "future_label_status_does_not_remove_signal_population_member": true,
+    "missing_or_suspended": "retain_in_signal_population_and_never_impute_return",
+    "period_maturity": "target_global_minute_offset_strictly_before_period_end",
+    "price_outcome_observed": "period_mature_and_execution_state_in_NORMAL_ENTRY_LIMIT_LOCKED_TARGET_LIMIT_LOCKED_and_raw_price_outcome_observed",
+    "raw_price_outcome_observed": "positive_finite_raw_entry_and_target_VWAP1_before_any_execution_censoring",
+    "signal_population_member": "sample_catalog_row_fixed_by_strict_T_minus_1_60_session_mean_turnover_inclusive_5_15_and_legal_5min_grid",
+    "survivor_population": "price_outcome_observed_and_execution_state_NORMAL_under_source_semantics_v2_status_and_recomputed_actions"
+  },
+  "price_outcome_semantics": {
+    "limit_locked_is_executable": false,
+    "price_outcome_observed": "period mature, raw observed, and execution state NORMAL or entry/target limit-locked",
+    "price_return": "raw price return on price_outcome_observed rows; null on all censored rows",
+    "raw_price_outcome_observed": "positive finite raw entry and target VWAP1 before execution censoring"
+  },
+  "raw_source_classes": {
+    "canonical_bounded": {
+      "manifest_path": "/data1/lxl/workspace/datasets/.tmp/dataset/xianyu/bounded_research_202406_202606_v1/_research_bounded_source_manifest.json",
+      "manifest_sha256": "12a090dc91d7f5d06cca1ad5a612e6e376c56968784ea310da458150a30241b4",
+      "physical_bytes": 31222281365,
+      "predicate_source_rows": 125131297,
+      "sample_rows": 10209696,
+      "symbols": 2148
+    },
+    "legacy_governed_relocation_fallback": {
+      "files": [
+        {
+          "bytes": 976760,
+          "predicate_source_rows": 49164,
+          "relative_path": "001390.SZ.parquet",
+          "sample_rows": 1824,
+          "sha256": "df73b74e009f0ee193cc1da1b9b2e200bcfd3e2ad688d4d6323fed7d0b2d7e0a"
+        },
+        {
+          "bytes": 136007,
+          "predicate_source_rows": 1687,
+          "relative_path": "603211.SH.parquet",
+          "sample_rows": 8016,
+          "sha256": "3bc0de4ea027fb25d1163fbdf00564c28b3d33bbe267f3fc6ada48484d25598d"
+        },
+        {
+          "bytes": 110913,
+          "predicate_source_rows": 1687,
+          "relative_path": "603213.SH.parquet",
+          "sample_rows": 4128,
+          "sha256": "28cca99796d41853507634838f049bf5bb664e62b872718bcde5c764a8855ece"
+        },
+        {
+          "bytes": 119531,
+          "predicate_source_rows": 1687,
+          "relative_path": "603214.SH.parquet",
+          "sample_rows": 6528,
+          "sha256": "c2e01ae7f75ae7c63401fc4f43f1b9f3af5c0f47c980cf9f7b466ab757602f90"
+        },
+        {
+          "bytes": 119359,
+          "predicate_source_rows": 1687,
+          "relative_path": "603215.SH.parquet",
+          "sample_rows": 6912,
+          "sha256": "a93362bd23c23603f1b13ac41ee0b7f13d4cb25b41531ffd3de134ae29b81300"
+        },
+        {
+          "bytes": 131759,
+          "predicate_source_rows": 1687,
+          "relative_path": "603216.SH.parquet",
+          "sample_rows": 4368,
+          "sha256": "0ccc0101ae82f8f0dae251a8228a826bc3264f39e8e1a9c41c96d921bb0dd046"
+        },
+        {
+          "bytes": 131707,
+          "predicate_source_rows": 1687,
+          "relative_path": "603217.SH.parquet",
+          "sample_rows": 2448,
+          "sha256": "267ebac162600b644f1166a2e175f85f9b38bf5eb94d81f24936f62cde1876be"
+        },
+        {
+          "bytes": 123997,
+          "predicate_source_rows": 1687,
+          "relative_path": "603219.SH.parquet",
+          "sample_rows": 3840,
+          "sha256": "ec6ee3d5ecc6efa1fabdb609ecfad236d97058c27c94ad76e31a8be1cd07d93f"
+        },
+        {
+          "bytes": 147456,
+          "predicate_source_rows": 1687,
+          "relative_path": "603220.SH.parquet",
+          "sample_rows": 3504,
+          "sha256": "d5af5805c2748a8a2947d24f24e13324ee2d9ae1a946645e3175d5ffc09448dd"
+        },
+        {
+          "bytes": 115947,
+          "predicate_source_rows": 1687,
+          "relative_path": "603221.SH.parquet",
+          "sample_rows": 8640,
+          "sha256": "a8c420ff408b8046d2d2c1b49d35107d6211a3dd9d874fdba393520c5a0b556b"
+        },
+        {
+          "bytes": 126474,
+          "predicate_source_rows": 1687,
+          "relative_path": "603222.SH.parquet",
+          "sample_rows": 3360,
+          "sha256": "525f3e23b3a56e5d595257cab41996e2a9848ba2a1581db1b16e5f98ac89576a"
+        },
+        {
+          "bytes": 138809,
+          "predicate_source_rows": 1687,
+          "relative_path": "603226.SH.parquet",
+          "sample_rows": 6192,
+          "sha256": "5d846375e93a8cc713af62563558e68545a09a68429ae1b35610efb41f8b189c"
+        },
+        {
+          "bytes": 122504,
+          "predicate_source_rows": 1687,
+          "relative_path": "603227.SH.parquet",
+          "sample_rows": 432,
+          "sha256": "5869696092c4456fe014f32558fcb5698e4c4507a2e90d543cbfa383ba77c210"
+        },
+        {
+          "bytes": 760840,
+          "predicate_source_rows": 37114,
+          "relative_path": "603406.SH.parquet",
+          "sample_rows": 96,
+          "sha256": "767390d5f9b408840e525efa287fd8d67ad46af61ead64c1e17e0350b724808a"
+        }
+      ],
+      "manifest_path": "data/absolute_return_direct_v1/source/minute_snapshot/_source_identity_manifest.json",
+      "manifest_sha256": "87bd5d642496ec08cffaeedb8545cb50cca40d7e26f8acac680f752403fe6763",
+      "physical_bytes": 3262063,
+      "predicate_source_rows": 106522,
+      "relocation_root": "data/absolute_return_direct_v1/source/minute_snapshot/stock_1min",
+      "sample_rows": 60288,
+      "symbol_list": [
+        "001390.SZ",
+        "603211.SH",
+        "603213.SH",
+        "603214.SH",
+        "603215.SH",
+        "603216.SH",
+        "603217.SH",
+        "603219.SH",
+        "603220.SH",
+        "603221.SH",
+        "603222.SH",
+        "603226.SH",
+        "603227.SH",
+        "603406.SH"
+      ],
+      "symbols": 14
+    }
+  },
+  "row_level_artifact": {
+    "calendar_index_semantics": "alias of canonical signal_offset for prediction joins",
+    "columns": [
+      "instrument",
+      "symbol_position",
+      "period",
+      "signal_date",
+      "signal_time",
+      "calendar_index",
+      "signal_offset",
+      "entry_offset",
+      "target_offset",
+      "minute_slot",
+      "industry_id",
+      "industry_code",
+      "turnover_mean_60_percent",
+      "turnover_band",
+      "signal_time_population_member",
+      "period_mature",
+      "execution_state",
+      "original_label_status",
+      "action_crossing",
+      "entry_status_available",
+      "target_status_available",
+      "entry_suspended",
+      "target_suspended",
+      "entry_locked",
+      "target_locked",
+      "entry_price_valid",
+      "target_price_valid",
+      "raw_price_outcome_observed",
+      "price_outcome_observed",
+      "entry_vwap1",
+      "target_vwap1",
+      "raw_price_return",
+      "price_return",
+      "original_label_valid",
+      "original_label_return",
+      "survivor_outcome_member",
+      "expanded_price_outcome_member",
+      "corporate_action_raw_price_observed",
+      "survivor_pool_count",
+      "survivor_pool_center",
+      "expanded_pool_count",
+      "expanded_pool_center",
+      "survivor_pool_relative_return",
+      "expanded_pool_relative_return",
+      "survivor_industry_count",
+      "survivor_industry_center",
+      "expanded_industry_count",
+      "expanded_industry_center",
+      "survivor_industry_relative_return",
+      "expanded_industry_relative_return"
+    ],
+    "path": "population_outcomes_120m.parquet",
+    "rows": 10269984,
+    "signal_offset_semantics": "canonical signal offset; entry_offset = signal_offset + 2"
+  },
+  "runner_sha256": "32c0b5688d200a1eff7641e5a8e06e96f620c252d67e633c13ea2858e3b80613",
+  "schema_version": "cross_sectional_alpha_v5_outcome_population_audit_manifest_v1",
+  "scope": {
+    "april_or_later_read": false,
+    "end_exclusive": "2026-04-01",
+    "horizon_official_minutes": 120,
+    "periods": {
+      "february": [
+        "2026-02-02",
+        "2026-03-02"
+      ],
+      "january": [
+        "2026-01-05",
+        "2026-02-02"
+      ],
+      "march": [
+        "2026-03-02",
+        "2026-04-01"
+      ],
+      "train": [
+        "2025-07-01",
+        "2026-01-05"
+      ]
+    },
+    "start_inclusive": "2025-07-01"
+  }
+}

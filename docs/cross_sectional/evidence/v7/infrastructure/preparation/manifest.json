@@ -1,0 +1,11 @@
+{
+  "april_or_later_read": false,
+  "decision": "PASS_V7_FRESH_TRAIN_ONLY_SCALERS",
+  "model_training_executed": false,
+  "observed_rows": 3660080,
+  "outcome_sha256": "1d1919c1b41ef13216ada348fbf8ba00561d1a9caca9245776d18f95a734367c",
+  "reference_sha256": "447733874f8bf9809d60e697e867d3ea6bad91e6ee5170655e2b421d6e54e92f",
+  "rows": 3880248,
+  "scalers_sha256": "9fb37e81be011a3cc73c99226740577c880160152f0d56ad247c57a6bd21da2d",
+  "schema_version": "cross_sectional_alpha_v7_preparation_manifest_v1"
+}

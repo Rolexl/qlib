@@ -1,0 +1,80 @@
+{
+  "april_or_later_read": false,
+  "checks": {
+    "band_and_mid80": true,
+    "candidate_minimum": true,
+    "exact_20_of_20": true,
+    "final_minimum": true,
+    "industry_hhi": true,
+    "mid80_ratio": true,
+    "retention": true
+  },
+  "contract_sha256": "3884822280b8c675fb15cbc0f407d20fa5db207c3649194fbe98bb242e827b30",
+  "days": 182,
+  "decision": "PASS_V7_STAGE1_PIT_POPULATION_AUDIT_READY_FOR_OUTCOME_AUDIT",
+  "experiment_id": "cross_sectional_alpha_v7_pit20_5_10_mid80_120m",
+  "inputs": {
+    "accepted_actions": {
+      "path": "data/absolute_return_direct_v1/source/accepted_actions/accepted_effective_dated_corporate_actions.parquet",
+      "sha256": "c1e29658f577ac5ec52eb9d9f9be327e6c121d23dd7ad8d7fffaf76639e279b4"
+    },
+    "canonical_bounded_manifest": {
+      "path": "/data2/lxl/workspace/datasets/.tmp/dataset/xianyu/bounded_research_202406_202606_v1/_research_bounded_source_manifest.json",
+      "sha256": "12a090dc91d7f5d06cca1ad5a612e6e376c56968784ea310da458150a30241b4"
+    },
+    "daily_industry": {
+      "path": "data/absolute_return_direct_v1/source/daily_industry/daily_industry.parquet",
+      "sha256": "2bebfc8dd4a981998e96b18c56854f30168ec01da626bc86b2cb6e15336307d1"
+    },
+    "effective_dated_status": {
+      "path": "artifacts/absolute_return_pit_10_15_v1/source_semantics_v2/effective_dated_status_v2_preapril.parquet",
+      "sha256": "83449e0d0d51d65d16dd0886c420a8edd4e785d88635f946a88e8198e7c33250"
+    },
+    "industry_vocabulary": {
+      "path": "data/absolute_return_direct_v1/qlib_provider_source_semantics_v2/industry_vocabulary.json",
+      "sha256": "42bb16412e760df552025023c4c54ad52a7b42ec5fefbedfa5bdca562b0be9bd"
+    },
+    "mainboard_scope": {
+      "path": "data/absolute_return_direct_v1/source/mainboard_scope/mainboard_security_scope.parquet",
+      "sha256": "6a93b99f7008b403e0fff23e581d5e581c2a01234527b26958177fe865b138f9"
+    },
+    "minute_source_identity": {
+      "path": "data/absolute_return_direct_v1/source/minute_snapshot/_source_identity_manifest.json",
+      "sha256": "87bd5d642496ec08cffaeedb8545cb50cca40d7e26f8acac680f752403fe6763"
+    },
+    "normalized_daily": {
+      "path": "data/absolute_return_direct_v1/source/normalized_daily/normalized_daily.parquet",
+      "sha256": "d366e224d5df729f40e51321a29fada995684747ccc04cf4a0a2627ad1ad4155"
+    },
+    "official_minute_axis": {
+      "path": "data/absolute_return_direct_v1/source/official_axis/official_minute_axis.parquet",
+      "sha256": "582c6d85479cac8219f11ea33f41bd4d66753a7e6de5054467ce6956d9748243"
+    },
+    "quarantined_actions": {
+      "path": "data/absolute_return_direct_v1/source/quarantined_actions/quarantined_factor_changes.parquet",
+      "sha256": "8e8d74a1fa356ec099a4cf673d591d3c1f2b968679c5242ed3a1275d611a9bfa"
+    },
+    "v5_population": {
+      "path": "artifacts/cross_sectional_alpha_v5_infra_clean_120m/outcome_population_audit_v1/population_outcomes_120m.parquet",
+      "sha256": "9e06411af3d3743e041387a8a68cb0bda9bb56540ad957f007a9cb7da9440300"
+    }
+  },
+  "model_training_executed": false,
+  "outputs": {
+    "daily_population_metrics.csv": {
+      "bytes": 39847,
+      "sha256": "edb539f4a978a9c834f44194437bd4f658574b25a181642970ed11959f7a3906"
+    },
+    "membership_daily.parquet": {
+      "bytes": 2967648,
+      "sha256": "62e0d28fcea4e3e0211919456ef5796bc7e9276fab6d9667ff18fbf5a3684a54"
+    },
+    "period_population_metrics.csv": {
+      "bytes": 737,
+      "sha256": "43a0970db24121b114f19fc357418090c90e88cec735043d2fd45fd467877315"
+    }
+  },
+  "rows": 119499,
+  "schema_version": "cross_sectional_alpha_v7_population_audit_manifest_v1",
+  "unique_symbols": 2524
+}
