@@ -4,12 +4,19 @@
 
 本规则适用于此仓库之后的每一次正式模型训练，不限于某个历史版本。参考图为 [Absolute Return V1 step curve](absolute_return_step_curve_v1/TRAIN_VALID_LOSS_CURVE.png)。
 
+所有`cross_sectional_*`正式训练和冻结评测还必须遵守
+[横截面 Rank 模型统一评测标准](CROSS_SECTIONAL_RANK_EVALUATION_STANDARD.md)。该标准规定完整PIT人口、
+Rank IC/Top-tail、同人口Rank-Ridge、Stable-Rank selector、方向/收益辅助诊断和机器产物；本文件继续负责
+所有模型共有的step级训练曲线要求。
+
 ## 必须记录
 
 - 在配置冻结的每个 validation step 同时记录当前 Train window loss 与完整固定 Valid loss。
 - Train loss 必须是刚结束窗口的损失，不能用从step 1开始的累计平均值冒充局部训练曲线。
 - Valid population、Label mask、scaler和选择loss在一次运行中必须固定。
 - `loss_curve.json` 必须保留原始逐点值、global step、学习率、样本覆盖和best checkpoint选择指标。
+- 每个validation step还必须按每个输出头保存完整固定Valid的Huber、prediction均值/标准差/bias/up rate与
+  target均值/标准差/up rate；这些轻量统计不得只在epoch结束时记录。
 
 ## 必须绘图
 
